@@ -14,3 +14,7 @@ P05 합성 Colab은 실행 PASS이나 실제 자동 판정 coverage 0(유효성 
 | P06-Q04 | 팀 산출물+시연+개별 설명, 형성평가와 공식 시험 분리 |
 | P06-Q05 | 기본 공통 기준, 선택 심화 가산점 없이 피드백 |
 | P06-Q06 | 오답 피드백 후 기관 기준 허용 범위 내 재평가 |
+
+
+## R01 수행 결과
+사용자 Q01~06 모두 확정. [결정 원장](P06_DECISION_REGISTER_KO.md), [청사진](P06_ASSESSMENT_BLUEPRINT_KO.md), [NCS 추적성](P06_NCS_ASSESSMENT_TRACEABILITY_KO.md), [루브릭](P06_RUBRIC_KO.md), [팀 형성평가](P06_PROJECT_ASSESSMENT_KO.md), [강사 운영](P06_INSTRUCTOR_EVALUATION_GUIDE_KO.md), [기관 확인표](P06_INSTITUTION_REQUEST_KO.md), [메일 초안](P06_INSTITUTION_EMAIL_KO.md), [검수](P06_ACCEPTANCE_REPORT_KO.md), [P07 인계](P07_TASK_PROMPT_KO.md). 비공개 문항 후보·정답·채점표는 개인 저장 공간에 작성. 기관 회신/공식 시험 확정 HOLD이고 메일은 미발송. P05 결과 유지.
