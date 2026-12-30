@@ -1,0 +1,156 @@
+{
+  "source_commit": "a330c1abbe3d62e2c978a5312495fb68c967854a",
+  "gate": "HOLD",
+  "final_allowlist": [],
+  "candidate_files": [
+    {
+      "path": "P08_DAY1_LECTURE_KO.md",
+      "blob_sha": "39cd491748cff8888ebef76e5315abb5fa793cbb",
+      "student": "CANDIDATE_ONLY",
+      "instructor": "CANDIDATE_ONLY",
+      "rights": "REVIEW_BEFORE_RELEASE"
+    },
+    {
+      "path": "P08_DAY2_LECTURE_KO.md",
+      "blob_sha": "d5c974480c32ccd7e5c665ed535230fb76b030f3",
+      "student": "CANDIDATE_ONLY",
+      "instructor": "CANDIDATE_ONLY",
+      "rights": "REVIEW_BEFORE_RELEASE"
+    },
+    {
+      "path": "P08_DAY3_LECTURE_KO.md",
+      "blob_sha": "eaa03024534aadde05e9dffdbece42db58f38ec9",
+      "student": "CANDIDATE_ONLY",
+      "instructor": "CANDIDATE_ONLY",
+      "rights": "REVIEW_BEFORE_RELEASE"
+    },
+    {
+      "path": "p08_slides/P08_VISION_AI_24_PERIODS_KO_R01.pptx",
+      "blob_sha": "82a9a3ae977c28733811c7707b3d701ce6eb65f5",
+      "student": "CANDIDATE_ONLY",
+      "instructor": "CANDIDATE_ONLY",
+      "rights": "REVIEW_BEFORE_RELEASE"
+    },
+    {
+      "path": "p08_slides/visual_map.json",
+      "blob_sha": "7c5c66f0b5b6dfea6c5390c1af0f5a2e9579f98a",
+      "student": "CANDIDATE_ONLY",
+      "instructor": "CANDIDATE_ONLY",
+      "rights": "REVIEW_BEFORE_RELEASE"
+    },
+    {
+      "path": "p08_slides/design.json",
+      "blob_sha": "c9947972cd7048a7e83f46378238166cec4eb977",
+      "student": "CANDIDATE_ONLY",
+      "instructor": "CANDIDATE_ONLY",
+      "rights": "REVIEW_BEFORE_RELEASE"
+    },
+    {
+      "path": "p08_slides/build_reference.mjs",
+      "blob_sha": "b1d94066f7b8207158f75abc30bd0707d5030c87",
+      "student": "CANDIDATE_ONLY",
+      "instructor": "CANDIDATE_ONLY",
+      "rights": "REVIEW_BEFORE_RELEASE"
+    },
+    {
+      "path": "P07_STUDENT_LAB_GUIDE_KO.md",
+      "blob_sha": "9247ef54d4042832d15f872856db702ba0f80dd9",
+      "student": "CANDIDATE_ONLY",
+      "instructor": "CANDIDATE_ONLY",
+      "rights": "REVIEW_BEFORE_RELEASE"
+    },
+    {
+      "path": "p07_lab/cpu_workshop.py",
+      "blob_sha": "c9514c7c3f07e80b34833d515f524a5429357291",
+      "student": "CANDIDATE_ONLY",
+      "instructor": "CANDIDATE_ONLY",
+      "rights": "REVIEW_BEFORE_RELEASE"
+    },
+    {
+      "path": "p07_lab/cpu_workshop_colab.ipynb",
+      "blob_sha": "a59a4b5d0f924e20bec70f66b170d3d02c6ffc41",
+      "student": "CANDIDATE_ONLY",
+      "instructor": "CANDIDATE_ONLY",
+      "rights": "REVIEW_BEFORE_RELEASE"
+    },
+    {
+      "path": "p05_lab/core.py",
+      "blob_sha": "f761dac9303b757dd145f4f31241affa8ef461ee",
+      "student": "CANDIDATE_ONLY",
+      "instructor": "CANDIDATE_ONLY",
+      "rights": "REVIEW_BEFORE_RELEASE"
+    },
+    {
+      "path": "p05_lab/train.py",
+      "blob_sha": "824ead97d417aadca3fdd7542f11a8ba1bfcfa6a",
+      "student": "CANDIDATE_ONLY",
+      "instructor": "CANDIDATE_ONLY",
+      "rights": "REVIEW_BEFORE_RELEASE"
+    },
+    {
+      "path": "p05_lab/test_core.py",
+      "blob_sha": "6d41e790f9fcf2425afa838bddd8dcce7bf1b303",
+      "student": "CANDIDATE_ONLY",
+      "instructor": "CANDIDATE_ONLY",
+      "rights": "REVIEW_BEFORE_RELEASE"
+    },
+    {
+      "path": "p05_lab/windows_webcam.py",
+      "blob_sha": "b70992530a531ea47cc0d47e7d1052945c933735",
+      "student": "CANDIDATE_ONLY",
+      "instructor": "CANDIDATE_ONLY",
+      "rights": "REVIEW_BEFORE_RELEASE"
+    },
+    {
+      "path": "p05_lab/student/GUIDE_KO.md",
+      "blob_sha": "de8b899c70905bc502b779720276c278c1ffabe4",
+      "student": "CANDIDATE_ONLY",
+      "instructor": "CANDIDATE_ONLY",
+      "rights": "REVIEW_BEFORE_RELEASE"
+    },
+    {
+      "path": "p05_lab/student/AI_VERIFY_KO.md",
+      "blob_sha": "d90042a8c25185ce702fd827f9cbf7ec717c1105",
+      "student": "CANDIDATE_ONLY",
+      "instructor": "CANDIDATE_ONLY",
+      "rights": "REVIEW_BEFORE_RELEASE"
+    },
+    {
+      "path": "p05_lab/student/synthetic_colab.ipynb",
+      "blob_sha": "1894539b8bacd0cb9dfafa3e225b4a67bc2091e1",
+      "student": "CANDIDATE_ONLY",
+      "instructor": "CANDIDATE_ONLY",
+      "rights": "REVIEW_BEFORE_RELEASE"
+    },
+    {
+      "path": "p05_lab/student/actual_colab.ipynb",
+      "blob_sha": "b4e632ba9a74b77016d365ddd564c09b3956341e",
+      "student": "CANDIDATE_ONLY",
+      "instructor": "CANDIDATE_ONLY",
+      "rights": "REVIEW_BEFORE_RELEASE"
+    },
+    {
+      "path": "P06_ASSESSMENT_BLUEPRINT_KO.md",
+      "blob_sha": "286df1014179a8b1c3a6d2ef7d3983aefb5c460f",
+      "student": "CANDIDATE_ONLY",
+      "instructor": "CANDIDATE_ONLY",
+      "rights": "REVIEW_BEFORE_RELEASE"
+    },
+    {
+      "path": "P06_PROJECT_ASSESSMENT_KO.md",
+      "blob_sha": "9e05103d75f11d3a82c3766418b0cbb92642d4fc",
+      "student": "CANDIDATE_ONLY",
+      "instructor": "CANDIDATE_ONLY",
+      "rights": "REVIEW_BEFORE_RELEASE"
+    }
+  ],
+  "prohibited": [
+    "raw datasets",
+    "weight/checkpoints",
+    "official exams/answers",
+    "tokens/private URLs",
+    "personal data"
+  ],
+  "instructor_ci": false,
+  "windows_actual_run": "NOT_RUN_EXCLUDED"
+}
