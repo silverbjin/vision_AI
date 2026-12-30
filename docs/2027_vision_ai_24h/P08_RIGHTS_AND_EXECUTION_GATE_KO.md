@@ -14,3 +14,7 @@
 4. val로 모델/threshold 고정 후 test 독립 평가. coverage, TP/TN/FP/FN, REVIEW, ERROR, 분모 0은 N/A. 파일 UI 실행과 오류 검증. 웹캠 FPS 실측은 Windows 제외로 NOT_RUN.
 5. BOLTS 후보 승인 후 동일성 검증, bbox/수량 규칙과 실제 YOLO 추론을 구분. Colab의 실제 모델 검증을 기록하고 허용된 증거만 게시한다.
 현재 실제 M0/M1/M2·BOLTS NOT_RUN, P05 HOLD. 기존 합성 실행 PASS/자동 판정 coverage 0 FAIL을 보존. 합성 실험 재실행으로 실제 게이트를 해제하지 않는다.
+
+
+## P08-R02 신규 실측 갱신
+VisA 공식 아카이브 전체 SHA256 및 candle 1,100/1,100 일치/주석 대조 PASS, 바이트 동일 교차 split 0. MobileNetV3-Small 공식 checkpoint SHA P03 일치 PASS(사용권 별개). 실제 annotation과 split CSV에 제품/촬영 group ID 없음: HOLD. weight 사용권 및 기관 반입 조건 HOLD. 실제 학습/평가 NOT_RUN. [검수 보고서](P08_R02_PROVENANCE_REPORT_KO.md), [관측 원장](p08_qa/visa_provenance_observed.json). P05/P08 인수 및 최종 배포 HOLD 유지.

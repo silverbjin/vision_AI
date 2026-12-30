@@ -1,0 +1,86 @@
+{
+  "as_of": "2026-12-30 KST",
+  "runtime": {
+    "provider": "Google Colab CPU, reused P07 runtime",
+    "python": "3.13.18",
+    "new_runtime": "BLOCKED_TOO_MANY_SESSIONS",
+    "training": false,
+    "utc_head": "2026-12-30T11:18:18.030493+00:00"
+  },
+  "archive": {
+    "url": "https://amazon-visual-anomaly.s3.us-west-2.amazonaws.com/VisA_20220922.tar",
+    "http_head": 200,
+    "bytes": 1929840640,
+    "etag": "05c830591a1172938cb714895c9e0cfb-113",
+    "last_modified": "Thu, 22 Sep 2022 19:23:39 GMT",
+    "accept_ranges": "bytes",
+    "sha256": "2eb8690c803ab37de0324772964100169ec8ba1fa3f7e94291c9ca673f40f362",
+    "download_seconds": 53.13
+  },
+  "split": {
+    "url": "https://github.com/amazon-science/spot-diff/blob/main/split_csv/2cls_highshot.csv",
+    "git_blob_sha1": "434135f822bd8771d956838c03e417047136b508",
+    "columns": [
+      "object",
+      "split",
+      "label",
+      "image",
+      "mask"
+    ],
+    "candle_rows": 1100,
+    "train": {
+      "normal": 600,
+      "anomaly": 60
+    },
+    "test": {
+      "normal": 400,
+      "anomaly": 40
+    },
+    "validation": "not supplied",
+    "matched": 1100,
+    "missing": 0,
+    "duplicate_members": 0,
+    "byte_duplicate_groups": 0,
+    "cross_split_byte_duplicate_groups": 0
+  },
+  "annotation": {
+    "path": "candle/image_anno.csv",
+    "columns": [
+      "image",
+      "label",
+      "mask"
+    ],
+    "rows": 1100,
+    "unique_paths": 1100,
+    "join_count": 1100,
+    "normal_matches": 1000,
+    "anomaly_non_normal_matches": 100,
+    "sha256": "b36840f2ac00f2ed22718a32a14bd246ec1080a194b4b4a3bc9c7178c00328be",
+    "physical_group": "UNAVAILABLE_IN_INSPECTED_FIELDS"
+  },
+  "weight": {
+    "url": "https://download.pytorch.org/models/mobilenet_v3_small-047dcff4.pth",
+    "name": "MobileNet_V3_Small_Weights.IMAGENET1K_V1",
+    "bytes": 10306551,
+    "sha256": "047dcff4addef86ea5bc2eff13c9614dc11f47ab1160d0a71a25e7db994f4e1f",
+    "matches_P03": true,
+    "loaded": false,
+    "training": false,
+    "rights": "HOLD"
+  },
+  "gates": {
+    "dataset_license": "PASS_PUBLIC_CC_BY_4_0",
+    "archive_identity": "PASS",
+    "physical_group": "HOLD",
+    "weight_identity": "PASS",
+    "weight_training_and_distribution_permission": "HOLD",
+    "institution_data_policy": "HOLD",
+    "m0": "NOT_RUN",
+    "m1": "NOT_RUN",
+    "m2": "NOT_RUN",
+    "test": "NOT_RUN",
+    "file_inspection": "NOT_RUN",
+    "p05_acceptance": "HOLD",
+    "p08_acceptance": "HOLD"
+  }
+}

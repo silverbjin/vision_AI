@@ -18,3 +18,7 @@
 | P08 최종 인수 | **HOLD** |
 ## 다음 작업
 기관 I01~I10 회신, 정확한 MobileNetV3-Small weight 조건 및 VisA 원본/촬영 그룹 증거, BOLTS 정확한 버전/원출처·YOLO 조건 확보. 승인된 실제 학습/독립 평가/파일 검사 및 대표 실습 전체 Colab 검증 후 실제 시간 리허설 진행. 강의록 장표는 교시당 개념·실습 2장 구성의 R01 초안으로 실제 결과와 추가 설명/시각자료를 보완할 수 있음. 기관 승인 후 P10/P24 및 평가 자료 확정. 최종 인수 전 배포하지 않는다. [PR #8](https://github.com/silverbjin/vision_AI/pull/8) draft 유지.
+
+
+## P08-R02 추가 증거
+공식 VisA 원본 전체 다운로드·SHA256, 공식 candle split 1,100/1,100 대조, 원본 주석 1,100/1,100 join, MobileNetV3-Small 정확한 weight SHA 대조: PASS(실제 무료 Colab CPU). 원본/가중치 공개 미게시. 물리 그룹·weight 사용권·기관 반입 승인 HOLD; M0/M1/M2 및 독립 test NOT_RUN. 상세 [P08_R02_PROVENANCE_REPORT_KO.md](P08_R02_PROVENANCE_REPORT_KO.md). 기존 P05/P06 및 최종 인수 HOLD 유지.
