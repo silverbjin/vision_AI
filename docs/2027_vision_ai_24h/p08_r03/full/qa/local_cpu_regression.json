@@ -1,0 +1,63 @@
+{
+  "environment": "local linux CPU, not Colab",
+  "python": "3.12.16",
+  "command": "python p07_lab/cpu_workshop.py",
+  "elapsed_seconds": 0.128,
+  "returncode": 0,
+  "observed": {
+    "scope": "SYNTHETIC_FIXTURES_AND_MOCK_SCORES_ONLY",
+    "manifest_rows": 6,
+    "group_leak": "REJECTED",
+    "fixed_test": "PASS",
+    "changed_test": "REJECTED",
+    "image": [
+      "RGB",
+      [
+        32,
+        24
+      ],
+      [
+        224,
+        224
+      ]
+    ],
+    "boundaries": [
+      "OK",
+      "REVIEW",
+      "NG",
+      "ERROR"
+    ],
+    "metrics": {
+      "TP": 1,
+      "TN": 1,
+      "FP": 1,
+      "FN": 1,
+      "review": 1,
+      "error": 1,
+      "coverage": 0.6666666666666666,
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1": 0.5,
+      "miss_rate": 0.5,
+      "false_alarm_rate": 0.5
+    },
+    "bbox": [
+      "OK",
+      "NG",
+      "NG"
+    ],
+    "file": [
+      "OK",
+      "REVIEW",
+      "NG",
+      "ERROR",
+      "ERROR"
+    ]
+  },
+  "unit_test_command": "python -m unittest discover -s p05_lab -p test_core.py",
+  "unit_returncode": 0,
+  "unit_output": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.010s\n\nOK\n",
+  "manufacturing": "NOT_RUN",
+  "windows": "NOT_RUN",
+  "colab_this_revision": "NOT_RUN"
+}

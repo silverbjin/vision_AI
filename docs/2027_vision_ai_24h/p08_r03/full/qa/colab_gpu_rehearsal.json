@@ -1,0 +1,150 @@
+{
+  "date_kst": "2026-12-31",
+  "notebook": "p05_lab/student/synthetic_colab.ipynb",
+  "blob_sha": "1894539b8bacd0cb9dfafa3e225b4a67bc2091e1",
+  "scope": "SYNTHETIC_SMOKE_ONLY_RANDOM_INIT_NO_EXTERNAL_DATA_WEIGHTS",
+  "runtime": "ENV 3.13.18 2.14.1+cu130 0.29.1+cu130 Tesla T4",
+  "manifest_and_initial": "MANIFEST 6e05d9d6fe7f5dcedf8215ff59260b2388fbeab2ea183b5fea0ddc24021b693e INITIAL d2530a7af23518334be6178e624069e73e261931642800a3f0e528eb3441c63d SPLIT 64 16 16",
+  "train": [
+    {
+      "name": "S0",
+      "lr": 0.001,
+      "started_utc": "2026-12-30T20:07:51.484739+00:00",
+      "ended_utc": "2026-12-30T20:07:54.813041+00:00",
+      "seconds": 3.254,
+      "checkpoint": "99f8d1b0b0eb95427ff8e14fa439b1868ec9111065f3039d053592684bd0a4ca",
+      "history": [
+        [
+          0.5758753716945648,
+          0.5
+        ],
+        [
+          0.13888106122612953,
+          0.5
+        ],
+        [
+          0.007244911161251366,
+          0.5
+        ],
+        [
+          0.0003865945473080501,
+          0.5
+        ],
+        [
+          0.00011351954162819311,
+          0.5
+        ]
+      ],
+      "threshold": [
+        0.45,
+        0.55
+      ],
+      "val": {
+        "TP": 0,
+        "TN": 0,
+        "FP": 0,
+        "FN": 0,
+        "review": 16,
+        "error": 0,
+        "coverage": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "miss_rate": null,
+        "false_alarm_rate": null
+      }
+    },
+    {
+      "name": "S1",
+      "lr": 0.0003,
+      "started_utc": "2026-12-30T20:07:54.921902+00:00",
+      "ended_utc": "2026-12-30T20:07:55.528394+00:00",
+      "seconds": 0.519,
+      "checkpoint": "889c787a3739bad6e679a6d480961986553116b9491d949aa6998a8b59f9975a",
+      "history": [
+        [
+          0.6307651400566101,
+          0.5
+        ],
+        [
+          0.41859525442123413,
+          0.5
+        ],
+        [
+          0.21051794290542603,
+          0.5
+        ],
+        [
+          0.08686808496713638,
+          0.5
+        ],
+        [
+          0.03220440819859505,
+          0.5
+        ]
+      ],
+      "threshold": [
+        0.45,
+        0.55
+      ],
+      "val": {
+        "TP": 0,
+        "TN": 0,
+        "FP": 0,
+        "FN": 0,
+        "review": 16,
+        "error": 0,
+        "coverage": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "miss_rate": null,
+        "false_alarm_rate": null
+      }
+    }
+  ],
+  "test": {
+    "S0": {
+      "TP": 0,
+      "TN": 0,
+      "FP": 0,
+      "FN": 0,
+      "review": 16,
+      "error": 0,
+      "coverage": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "miss_rate": null,
+      "false_alarm_rate": null
+    },
+    "S1": {
+      "TP": 0,
+      "TN": 0,
+      "FP": 0,
+      "FN": 0,
+      "review": 16,
+      "error": 0,
+      "coverage": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "miss_rate": null,
+      "false_alarm_rate": null
+    }
+  },
+  "file": {
+    "count": 16,
+    "seconds": 0.223,
+    "decisions": {
+      "REVIEW": 16
+    },
+    "missing": "ERROR"
+  },
+  "completed_marker": "SYNTHETIC_SMOKE_DONE",
+  "execution": "PASS",
+  "inspection_effectiveness": "FAIL",
+  "manufacturing": "NOT_RUN",
+  "windows": "NOT_RUN",
+  "raw_output": "ENV 3.13.18 2.14.1+cu130 0.29.1+cu130 Tesla T4\nMANIFEST 6e05d9d6fe7f5dcedf8215ff59260b2388fbeab2ea183b5fea0ddc24021b693e INITIAL d2530a7af23518334be6178e624069e73e261931642800a3f0e528eb3441c63d SPLIT 64 16 16\nTRAIN {\"name\": \"S0\", \"lr\": 0.001, \"started_utc\": \"2026-12-30T20:07:51.484739+00:00\", \"ended_utc\": \"2026-12-30T20:07:54.813041+00:00\", \"seconds\": 3.254, \"checkpoint\": \"99f8d1b0b0eb95427ff8e14fa439b1868ec9111065f3039d053592684bd0a4ca\", \"history\": [[0.5758753716945648, 0.5], [0.13888106122612953, 0.5], [0.007244911161251366, 0.5], [0.0003865945473080501, 0.5], [0.00011351954162819311, 0.5]], \"threshold\": [0.45, 0.55], \"val\": {\"TP\": 0, \"TN\": 0, \"FP\": 0, \"FN\": 0, \"review\": 16, \"error\": 0, \"coverage\": 0.0, \"precision\": null, \"recall\": null, \"f1\": null, \"miss_rate\": null, \"false_alarm_rate\": null}}\nTRAIN {\"name\": \"S1\", \"lr\": 0.0003, \"started_utc\": \"2026-12-30T20:07:54.921902+00:00\", \"ended_utc\": \"2026-12-30T20:07:55.528394+00:00\", \"seconds\": 0.519, \"checkpoint\": \"889c787a3739bad6e679a6d480961986553116b9491d949aa6998a8b59f9975a\", \"history\": [[0.6307651400566101, 0.5], [0.41859525442123413, 0.5], [0.21051794290542603, 0.5], [0.08686808496713638, 0.5], [0.03220440819859505, 0.5]], \"threshold\": [0.45, 0.55], \"val\": {\"TP\": 0, \"TN\": 0, \"FP\": 0, \"FN\": 0, \"review\": 16, \"error\": 0, \"coverage\": 0.0, \"precision\": null, \"recall\": null, \"f1\": null, \"miss_rate\": null, \"false_alarm_rate\": null}}\nTEST S0 {\"TP\": 0, \"TN\": 0, \"FP\": 0, \"FN\": 0, \"review\": 16, \"error\": 0, \"coverage\": 0.0, \"precision\": null, \"recall\": null, \"f1\": null, \"miss_rate\": null, \"false_alarm_rate\": null}\nTEST S1 {\"TP\": 0, \"TN\": 0, \"FP\": 0, \"FN\": 0, \"review\": 16, \"error\": 0, \"coverage\": 0.0, \"precision\": null, \"recall\": null, \"f1\": null, \"miss_rate\": null, \"false_alarm_rate\": null}\nFILE {'count': 16, 'seconds': 0.223, 'decisions': {'REVIEW': 16}, 'missing': 'ERROR'}\nSYNTHETIC_SMOKE_DONE\n"
+}

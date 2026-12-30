@@ -1,0 +1,11 @@
+{
+  "date_kst": "2026-12-31",
+  "status": "NOT_RUN",
+  "notebook": "p05_lab/student/synthetic_colab.ipynb",
+  "blob_sha": "1894539b8bacd0cb9dfafa3e225b4a67bc2091e1",
+  "attempt": "Run all accepted, requested T4 runtime; browser repeatedly showed connecting, code cell execution count [ ], output empty; no completed run observed",
+  "prior_synthetic_execution_evidence": "retained",
+  "prior_inspection_effectiveness": "FAIL coverage 0",
+  "manufacturing": "NOT_RUN",
+  "windows": "NOT_RUN"
+}

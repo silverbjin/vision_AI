@@ -1,0 +1,22 @@
+name: P08-R03 lecture candidate QA
+on:
+  push:
+    branches: [docs/p08-finalization-r01]
+    paths:
+      - 'docs/2027_vision_ai_24h/**'
+      - '.github/workflows/p08-r03-qa.yml'
+  pull_request:
+    paths:
+      - 'docs/2027_vision_ai_24h/**'
+      - '.github/workflows/p08-r03-qa.yml'
+permissions:
+  contents: read
+jobs:
+  static-qa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python docs/2027_vision_ai_24h/p08_r03/full/validate_r03.py
