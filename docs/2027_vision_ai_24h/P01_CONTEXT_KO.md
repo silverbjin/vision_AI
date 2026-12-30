@@ -1,4 +1,6 @@
-# P01 — 교육 대상 및 환경 분석 (진행 중)
+# P01 — 교육 대상 및 환경 분석 (초기 이력 — 대체됨)
+
+현재 기준: [P01_CONTEXT_FINAL_KO.md](P01_CONTEXT_FINAL_KO.md) 및 [P01_DECISION_REGISTER_KO.md](P01_DECISION_REGISTER_KO.md). 아래 초기 문서는 이력 보존용이다.
 
 ## 사용자 확정 사항
 - 교육 대상: **소프트웨어 및 AI 개발자(C)**. Python 프로그래밍 경험을 가진 학습자를 중심으로 설계하되 개별 숙련도는 미확인.
