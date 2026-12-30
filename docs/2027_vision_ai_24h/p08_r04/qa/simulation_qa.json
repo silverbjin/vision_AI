@@ -1,0 +1,15 @@
+{
+  "model": "PASS",
+  "literal_cases": 18,
+  "invalid_cases": 5,
+  "extra_checks": [
+    "disjoint IoU",
+    "deterministic NMS",
+    "static external dependency"
+  ],
+  "browser": "NOT_RUN",
+  "browser_blocker": "Chromium wrapper launched but /usr/lib/chromium/chromium missing (exit 127)",
+  "network_runtime": "NOT_RUN",
+  "keyboard_accessibility": "NOT_RUN",
+  "full_size_human_review": "NOT_RUN"
+}

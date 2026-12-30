@@ -1,0 +1,66 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>비전 AI 탐구 실험실 R04</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f0f4f7;font:16px/1.6 system-ui,sans-serif;color:#153044}header{background:#12334b;color:white;padding:24px 5vw}h1{font-size:clamp(24px,4vw,36px);margin:0 0 8px}main{max-width:1140px;margin:auto;padding:24px;display:grid;grid-template-columns:minmax(260px,1fr) minmax(320px,1.5fr);gap:20px}section{background:white;border:1px solid #ccdbe4;border-radius:12px;padding:22px}h2{margin:0 0 8px}label{display:block;font-weight:650;margin:12px 0 4px}select,input,textarea,button{font:inherit;border:1px solid #93a8b6;border-radius:7px;padding:8px;width:100%;background:white;color:#153044}button{cursor:pointer;background:#126b68;color:white;font-weight:650;border:0}button.secondary{background:#e4eff1;color:#164454}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #f39c33}#params{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px}#actions{display:flex;gap:8px;margin-top:14px}#actions button{flex:1}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#eaf2f6;padding:12px;border-radius:8px;font-size:14px}#visual{min-height:135px;background:#f6f9fb;border:1px solid #dce7eb;border-radius:8px;padding:12px;display:grid;gap:8px}.bar{height:24px;background:#177e89;border-radius:4px;min-width:0}.line{display:grid;grid-template-columns:95px 1fr 72px;align-items:center;gap:8px}.cell{background:#d2e9e8;border:1px solid #80adad;padding:8px;text-align:center}.matrix{display:grid;gap:2px}.notice{font-size:14px;color:#526779}#status{font-weight:700}#result{max-height:300px;overflow:auto}@media(max-width:760px){main{display:block;padding:12px}section{margin:0 0 12px}}
+</style>
+<header><h1>비전 AI 탐구 실험실</h1>가상·합성 수치로 원리를 탐구합니다. 제조 모델의 실측 성능이 아닙니다.</header>
+<main><section><h2>실험 설정</h2><label for="sim">실험 주제</label><select id="sim"></select><label for="level">학습 수준</label><select id="level"><option value="beginner">초급</option><option value="intermediate">중급</option><option value="advanced">고급</option></select><p id="goal"></p><div id="params"></div>
+<label for="predict">실행 전 예측</label><textarea id="predict" rows="2" placeholder="어떤 값이 왜 변할까요?"></textarea><div id="actions"><button id="run">계산 및 기록</button><button class="secondary" id="reset">이 실험 초기화</button></div><p class="notice">숫자 0/1은 안내에 따른 선택값입니다. 입력 범위 위반은 ERROR를 표시합니다.</p></section>
+<section><h2 id="title"></h2><p id="step"></p><pre id="formula"></pre><div id="visual" aria-label="결과 시각화"></div><p id="status" role="status"></p><pre id="result" aria-live="polite"></pre><label for="interpret">관측 및 해석</label><textarea rows="2" id="interpret" placeholder="예측과 다르면 원인을 기록하세요."></textarea><div id="actions"><button id="export">실험 기록 JSON 내보내기</button><button class="secondary" id="resetAll">전체 초기화</button></div><p id="recordCount" class="notice"></p></section></main>
+<script id="model">
+const div=(a,b)=>b?a/b:null;
+const finite=(...x)=>x.every(Number.isFinite);
+const req=(yes,msg)=>{if(!yes)throw Error(msg)};
+const between=(x,a,b)=>finite(x)&&x>=a&&x<=b;
+function iou(a,b){req(a[2]>a[0]&&a[3]>a[1]&&b[2]>b[0]&&b[3]>b[1],'퇴화 box');const i=Math.max(0,Math.min(a[2],b[2])-Math.max(a[0],b[0]))*Math.max(0,Math.min(a[3],b[3])-Math.max(a[1],b[1]));return i/((a[2]-a[0])*(a[3]-a[1])+(b[2]-b[0])*(b[3]-b[1])-i)}
+function policy(s,l,h){req(between(l,0,1)&&between(h,l,1),'임계값 순서');return !between(s,0,1)?'ERROR':s<l?'OK':s>=h?'NG':'REVIEW'}
+function simulate(id,p){try{req(Object.values(p).every(Number.isFinite),'유한 숫자 필요');let r;switch(id){
+case 'SIM01': {let {r:a,g,b,swap}=p;req([a,g,b].every(x=>between(x,0,255))&&[0,1].includes(swap),'채널/범위');r={input:[a,g,b],chw:swap?[b,g,a]:[a,g,b],shape:[3,1,1]};break}
+case 'SIM02': {let {pixel,mean,std}=p;req(between(pixel,0,255)&&std>0,'pixel/std');r={scaled:pixel/255,normalized:(pixel/255-mean)/std};break}
+case 'SIM03': {let {stride,kernel}=p;req([1,2].includes(stride)&&finite(kernel),'stride 1/2');let a=[[1,2,3],[4,5,6],[7,8,9]],o=[];for(let y=0;y<2;y+=stride){let row=[];for(let x=0;x<2;x+=stride)row.push(kernel*(a[y][x]+a[y][x+1]+a[y+1][x]+a[y+1][x+1]));o.push(row)}r={input:a,output:o};break}
+case 'SIM04': {let {a,b,c,d,mode}=p;req([0,1].includes(mode),'mode 0/1');r={window:[[a,b],[c,d]],pooled:mode?(a+b+c+d)/4:Math.max(a,b,c,d)};break}
+case 'SIM05': {let {x,y,wx,wy,p:a,q}=p;r={depthwise:[x*wx,y*wy],output:x*wx*a+y*wy*q};break}
+case 'SIM06': {let {x,kind}=p;req([0,1].includes(kind),'kind 0/1');let s=1/(1+Math.exp(-x));r={activation:kind?s:Math.max(0,x),gradient:kind?s*(1-s):x>0?1:0};break}
+case 'SIM07': {let {p:a,y}=p;req(between(a,0,1)&&[0,1].includes(y),'확률/label');let c=y?a:1-a;r={target_probability:c,loss:c===0?null:-Math.log(c),infinite_loss:c===0};break}
+case 'SIM08': {let {x,lr,n}=p;req(between(lr,0,2)&&Number.isInteger(n)&&between(n,0,20),'LR/step');let trajectory=[x];for(let i=0;i<n;i++){x-=lr*2*x;trajectory.push(x)}r={x,loss:x*x,trajectory};break}
+case 'SIM09': {let {w,g,lr,freeze}=p;req([0,1].includes(freeze)&&between(lr,0,2),'freeze/LR');r={updated:freeze?w:w-lr*g,delta:freeze?0:-lr*g};break}
+case 'SIM10': {let {epoch}=p;req(Number.isInteger(epoch)&&between(epoch,0,20),'epoch');r={train:1/(epoch+1),val:.25+Math.abs(epoch-4)*.06,scope:'가상 곡선'};break}
+case 'SIM11': {req([0,1].includes(p.leak),'leak');let g=[['A','train'],[p.leak?'A':'B','val'],['C','test']];r={groups:g,valid:new Set(g.map(x=>x[0])).size===g.length};break}
+case 'SIM12': {let {x,width,flip}=p;req(Number.isInteger(width)&&width>0&&Number.isInteger(x)&&between(x,0,width-1)&&[0,1].includes(flip),'pixel coord');r={output:flip?width-1-x:x,scope:'수평 반전 좌표'};break}
+case 'SIM13': {let {tp,tn,fp,fn,review,error}=p;req([tp,tn,fp,fn,review,error].every(x=>Number.isInteger(x)&&x>=0),'nonnegative counts');r={counts:[[tn,fp],[fn,tp]],coverage:div(tp+tn+fp+fn,tp+tn+fp+fn+review+error),precision:div(tp,tp+fp),recall:div(tp,tp+fn),f1:div(2*tp,2*tp+fp+fn),review,error};break}
+case 'SIM14': {let {score,lo,hi,invalid}=p;req([0,1].includes(invalid),'invalid flag');r={decision:policy(invalid?NaN:score,lo,hi),score,lo,hi,scope:'R04 가상 정책; P05는 lo<hi'};break}
+case 'SIM15': {let {dx,width=10}=p;req(width>0&&between(dx,-20,20),'box');let a=[0,0,width,10],b=[dx,0,dx+width,10];r={boxA:a,boxB:b,iou:iou(a,b)};break}
+case 'SIM16': {let {threshold,shift}=p;req(between(threshold,0,1)&&between(shift,0,20),'threshold/shift');let a=[0,0,10,10],b=[shift,0,shift+10,10],overlap=iou(a,b);r={iou:overlap,kept:overlap>threshold?['A']:['A','B'],scope:'동점 A 우선; 같은 클래스'};break}
+case 'SIM17': {let {score,valid}=p;req([0,1].includes(valid),'valid flag');r={pipeline:['decode','preprocess','score','policy'],decision:policy(valid?score:NaN,.4,.6)};break}
+case 'SIM18': {let {shift,noise}=p;req(between(shift,-1,1)&&between(noise,0,1),'shift/noise');r={scores:[.1,.2,.8,.9].map((x,i)=>Math.max(0,Math.min(1,x+shift+(i%2?noise:-noise)))),scope:'가상 점수, 모델 추론 아님'};break}
+default:throw Error('unknown SIM')};return {status:r.decision==='ERROR'?'ERROR':'PASS',...r}}catch(e){return {status:'ERROR',message:e.message}}}
+</script>
+<script>
+const defs=[
+['RGB/CHW','채널 순서와 텐서 모양을 비교','RGB→[R,G,B]; BGR 오류는 swap=1', {r:200,g:80,b:30,swap:0}],
+['Resize와 정규화','픽셀 스케일·정규화의 차이','z=(pixel/255−mean)/std; resize는 별도 공간 연산', {pixel:128,mean:.5,std:.5}],
+['Convolution','2×2 동일 가중 kernel로 중간값 계산','output=Σ(input×kernel), padding 0', {stride:1,kernel:1}],
+['Pooling','최대값과 평균의 차이','mode 0=max, 1=avg', {a:1,b:2,c:3,d:4,mode:0}],
+['Depthwise + Pointwise','채널별 필터 후 채널 결합','[x wx,y wy] → p x wx+q y wy; 1픽셀 단순화', {x:2,y:3,wx:2,wy:1,p:1,q:2}],
+['활성화와 기울기','음수 영역/포화 구간 비교','kind 0=ReLU, 1=sigmoid; ReLU 0점은 관례상 gradient 0', {x:-1,kind:0}],
+['Cross entropy','정답 확률과 loss의 관계','−ln(p_y); p_y=0은 무한대(null)', {p:.7,y:1}],
+['Gradient descent','학습률과 발산 관찰','L=x², x←x−lr·2x', {x:4,lr:.1,n:5}],
+['Freeze','특징 추출기 갱신 여부','freeze=1이면 w 고정; BN 상태는 별개', {w:2,g:3,lr:.1,freeze:1}],
+['과적합','train/val 곡선의 관계','가상: train=1/(epoch+1), val=.25+.06|epoch−4|', {epoch:4}],
+['Group split','동일 물리 그룹 분리 여부','leak 1이면 train과 val의 그룹 중복', {leak:0}],
+['Augmentation','이미지와 결함 위치의 동기화','x′=width−1−x (수평반전 flip=1, 0-based)', {x:1,width:5,flip:1}],
+['혼동행렬','NG positive 및 조건부 지표','Precision=TP/(TP+FP), coverage=자동/전체', {tp:3,tn:4,fp:1,fn:2,review:2,error:1}],
+['임계값·보류','score와 OK/NG/REVIEW','p<lo OK; p≥hi NG; 중간 REVIEW; invalid 1 ERROR', {score:.5,lo:.4,hi:.6,invalid:0}],
+['IoU','bbox 겹침 비율','교집합 면적 / 합집합 면적; 10×10 box', {dx:3,width:10}],
+['NMS','같은 클래스 중복 검출 제거','IoU>threshold이면 B 제거, 점수 동점 A 우선', {threshold:.5,shift:3}],
+['검사 흐름','오류와 점수의 우선순위','decode→preprocess→score→policy; valid=0 ERROR', {score:.2,valid:1}],
+['Domain shift','가상 점수 이동과 분리도','clip(base+shift±noise,0,1); 실제 추론 아님', {shift:0,noise:0}]];
+const $=id=>document.getElementById(id);let records=[];
+defs.forEach((d,i)=>{let o=document.createElement('option');o.value='SIM'+String(i+1).padStart(2,'0');o.textContent=o.value+' '+d[0];$('sim').append(o)});
+const idx=()=>Number($('sim').value.slice(3))-1;
+function reset(){const d=defs[idx()];$('title').textContent=$('sim').value+' · '+d[0];$('goal').textContent=d[1];$('formula').textContent=d[2];$('params').replaceChildren();for(const [key,val] of Object.entries(d[3])){let div=document.createElement('div'),l=document.createElement('label'),inp=document.createElement('input');l.textContent=key;l.htmlFor='p_'+key;inp.id=l.htmlFor;inp.type='number';inp.step='any';inp.value=val;div.append(l,inp);$('params').append(div)}$('predict').value='';$('interpret').value='';lesson();render(simulate($('sim').value,d[3]))}
+function lesson(){const lev=$('level').value;$('step').textContent=lev==='beginner'?'① 기본값을 확인 ② 한 숫자의 효과를 예측 ③ 계산 ④ 결과와 예측 비교':lev==='intermediate'?'① 한 변수만 변경 ② 변화 전후의 중간값 저장 ③ 공식으로 확인':'① 경계값/오류를 설계 ② 결과 수치의 한계 및 실제 제조 적용 시 필요한 근거 기록'}
+function render(r){$('result').textContent=JSON.stringify(r,null,2);$('status').textContent=r.status==='ERROR'?'ERROR: 입력 또는 처리 오류':'계산 완료 — 학습자의 해석이 필요합니다';let el=$('visual');el.replaceChildren();const vals=Object.entries(r).flatMap(([k,v])=>typeof v==='number'?[{k,v}]:Array.isArray(v)&&v.every(x=>typeof x==='number')?v.map((x,i)=>({k:k+' '+i,v:x})):[]);let max=Math.max(1,...vals.map(x=>Math.abs(x.v)));for(const x of vals.slice(0,10)){let line=document.createElement('div');line.className='line';let l=document.createElement('span');l.textContent=x.k;let b=document.createElement('div');b.className='bar';b.style.width=Math.min(100,Math.abs(x.v)/max*100)+'%';let t=document.createElement('span');t.textContent=Number(x.v.toFixed(4));line.append(l,b,t);el.append(line)}for(const [k,v] of Object.entries(r)){if(Array.isArray(v)&&v.length&&v.every(a=>Array.isArray(a))){let lab=document.createElement('small');lab.textContent=k;el.append(lab);let box=document.createElement('div');box.className='matrix';box.style.gridTemplateColumns='repeat('+v[0].length+',1fr)';v.flat().forEach(x=>{let c=document.createElement('div');c.className='cell';c.textContent=x;box.append(c)});el.append(box)}}if(!el.children.length)el.textContent=r.decision||r.message||JSON.stringify(r)}
+function run(){let params={};for(const inp of $('params').querySelectorAll('input'))params[inp.id.slice(2)]=inp.value===''?NaN:Number(inp.value);let r=simulate($('sim').value,params);render(r);records.push({id:$('sim').value,level:$('level').value,params,prediction:$('predict').value,result:r,interpretation:$('interpret').value,scope:'concept/synthetic'});count()}
+function count(){$('recordCount').textContent='실험 기록 '+records.length+'건';}
+$('sim').onchange=reset;$('level').onchange=lesson;$('run').onclick=run;$('reset').onclick=reset;$('resetAll').onclick=()=>{records=[];$('sim').selectedIndex=0;$('level').selectedIndex=0;reset();count()};$('interpret').onchange=()=>{if(records.length&&records.at(-1).id===$('sim').value)records.at(-1).interpretation=$('interpret').value};$('export').onclick=()=>{let blob=new Blob([JSON.stringify(records,null,2)],{type:'application/json'}),u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download='vision_ai_experiments.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)};reset();count();
+</script></html>
