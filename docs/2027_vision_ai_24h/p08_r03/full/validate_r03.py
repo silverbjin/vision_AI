@@ -58,5 +58,9 @@ for p,h in manifest['candidate_sha256'].items(): assert hashfile(here/p)==h,(p,'
 assert set(manifest['candidate_sha256'])=={str(p.relative_to(here)) for p in here.rglob('*') if p.is_file() and p.name!='source_manifest.json'},'candidate allowlist mismatch'
 cpu=load(here/'qa/colab_cpu_rehearsal.json'); local=load(here/'qa/local_cpu_regression.json')
 assert cpu['observed']==local['observed'] and cpu['status']=='PASS' and cpu['manufacturing']=='NOT_RUN'
+gpu=load(here/'qa/colab_gpu_rehearsal.json')
+assert gpu['execution']=='PASS' and gpu['inspection_effectiveness']=='FAIL' and gpu['completed_marker']=='SYNTHETIC_SMOKE_DONE'
+assert all(x['coverage']==0 and x['review']==16 and x['precision'] is None for x in gpu['test'].values())
+assert gpu['manufacturing']=='NOT_RUN' and gpu['file']['missing']=='ERROR'
 assert not any('INSTRUCTOR' in p.name.upper() for p in here.rglob('*') if p.is_file())
 print('PASS: 24 sessions / 144 body slides / 145+3x49 / 144 visuals; source, mapping, links, notes, binary and public scope')
