@@ -25,3 +25,23 @@ jobs:
             echo "Unexpected release authorization while mandatory gates are incomplete"
             exit 1
           fi
+  offline-browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: docs/2027_vision_ai_24h/p08_r04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install browser test runtime
+        run: |
+          python3 -m pip install playwright==1.62.0
+          python3 -m playwright install --with-deps chromium
+      - name: Offline browser interaction and calculation
+        run: python3 qa/test_simulations.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r04-browser-evidence
+          path: docs/2027_vision_ai_24h/p08_r04/qa/simulation_browser_qa.json
+          if-no-files-found: warn

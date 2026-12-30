@@ -1,11 +1,11 @@
 """Run explicitly with python qa/test_simulations.py (requires installed Playwright+Chromium)."""
 from pathlib import Path
-import json,time
+import json,os
 R=Path(__file__).resolve().parents[1]
 def main():
  from playwright.sync_api import sync_playwright
  with sync_playwright() as p:
-  browser=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox'])
+  browser=p.chromium.launch(**({'executable_path':os.environ['CHROMIUM_PATH']} if os.environ.get('CHROMIUM_PATH') else {}),args=['--no-sandbox'])
   c=browser.new_context(offline=True,accept_downloads=True)
   page=c.new_page(); errors=[]; requests=[]
   page.on('pageerror',lambda e:errors.append(str(e)))
@@ -38,12 +38,11 @@ def main():
    v=sim(i,params); assert v[key]==want,(i,v,want)
    page.locator('#sim').select_option(i)
    page.locator('#predict').fill('변경 결과 예측')
-   first=page.locator('#params input').first
-   first.fill(str(float(first.input_value())+0.1))
-   page.locator('#run').click();assert page.locator('#result').inner_text()
+   for k,val in params.items(): page.locator('#p_'+k).fill(str(val))
+   page.locator('#run').click(); observed=json.loads(page.locator('#result').inner_text());assert observed[key]==want,(i,observed,want)
    page.locator('#reset').click()
    with page.expect_download() as d: page.locator('#export').click()
-   data=json.loads(Path(d.value.path()).read_text());assert data and data[-1]['id']==i
+   data=json.loads(Path(d.value.path()).read_text());assert data and data[-1]['id']==i and data[-1]['result'][key]==want
    out.append({'id':i,'model':'PASS','browser':'PASS','scope':'one literal calculation; input/run/reset/export'})
   for i,params in [('SIM15',{'dx':-1,'width':0}),('SIM14',{'score':.5,'lo':.8,'hi':.2,'invalid':0}),('SIM02',{'pixel':1,'mean':0,'std':0})]:
    assert sim(i,params)['status']=='ERROR'
@@ -51,7 +50,8 @@ def main():
   page.locator('#level').select_option('advanced');page.locator('#resetAll').click()
   with page.expect_download() as d:page.locator('#export').click()
   assert json.loads(Path(d.value.path()).read_text())==[]
-  (R/'qa/simulation_qa.json').write_text(json.dumps({'browser':browser.version,'scope':'Linux local Chromium offline, not Colab/Windows','tests':out,'external_requests':requests,'pageerrors':errors,'keyboard_accessibility':'NOT_RUN','full_size_human_review':'NOT_RUN'},ensure_ascii=False,indent=2))
+  (R/'qa/simulation_browser_qa.json').write_text(json.dumps({'browser':browser.version,'scope':'Linux Chromium offline, not Colab/Windows','tests':out,'external_requests':requests,'pageerrors':errors,'keyboard_accessibility':'NOT_RUN','full_size_human_review':'NOT_RUN'},ensure_ascii=False,indent=2))
+  print((R/'qa/simulation_browser_qa.json').read_text())
   print('18/18 calculation and browser interaction; 3 invalid cases; zero remote requests',browser.version)
   browser.close()
 if __name__=='__main__':main()
