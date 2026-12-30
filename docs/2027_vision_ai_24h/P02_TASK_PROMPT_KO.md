@@ -9,9 +9,9 @@
 - [P01_DECISION_REGISTER_KO.md](P01_DECISION_REGISTER_KO.md)
 - [P01_ENVIRONMENT_SPEC_KO.md](P01_ENVIRONMENT_SPEC_KO.md)
 - [P01_RISK_REGISTER_KO.md](P01_RISK_REGISTER_KO.md)
-- P02 일괄 응답(아직 미확정)
+- [P02_DECISION_REGISTER_KO.md](P02_DECISION_REGISTER_KO.md): 사용자 일괄 응답 5/5 확정
 
-## 일괄 의사결정 요청(권장안이며 승인 전)
+## 초기 일괄 의사결정 요청(이력 보존; 실제 확정은 P02_DECISION_REGISTER_KO.md 우선)
 | ID | 의사결정 | 권장안 | 기타 선택 |
 |---|---|---|---|
 | P02-Q01 | 조사 범위 | 분류·객체탐지·이상탐지·세그멘테이션을 열어 두고 실제 제조 데이터/모델의 가용성으로 좁힘 | 객체탐지 중심 / 이상탐지 중심 |
@@ -33,6 +33,9 @@
 - P02_RESEARCH_PROTOCOL_KO.md (근거 원장 양식 포함)
 - P02_ACCEPTANCE_REPORT_KO.md
 - P03_TASK_PROMPT_KO.md
+
+## 실행 결과
+[P02_ACCEPTANCE_REPORT_KO.md](P02_ACCEPTANCE_REPORT_KO.md): 설계 완료, P03 의사결정 대기. 주력 1개+비교용 미니 사례가 확정된 편성 방식이며 기존 표의 예비 프로젝트 권장안을 대체한다.
 
 ## 완료 기준
 P01 13개 결정을 준수, 원본 시간·평가 제약 보존, 후보·스코어·HOLD 및 실행 검증 기준 정의, P03 인계 가능, GitHub 검수 후 게시. 실제 자산 리서치·모델 선정 및 실행 검증은 P03에서 수행. 사용자 판단 질문은 해당 단계 시작 전에 일괄 제시한다.
