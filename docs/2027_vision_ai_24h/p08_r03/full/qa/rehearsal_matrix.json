@@ -36,7 +36,7 @@
     "static_plan": "PASS",
     "actual_rehearsal": "NOT_RUN",
     "runtime_this_revision": "PASS_LOCAL_CPU_FIXTURE_ONLY",
-    "colab_this_revision": "NOT_RUN",
+    "colab_this_revision": "PASS_CPU_FIXTURE_ONLY",
     "status_note": "기존 워크북/증거 참고; 실제 제조 실행 및 기관 평가 별도 HOLD/NOT_RUN"
   },
   {
@@ -236,7 +236,7 @@
     "static_plan": "PASS",
     "actual_rehearsal": "NOT_RUN",
     "runtime_this_revision": "PASS_LOCAL_CPU_FIXTURE_ONLY",
-    "colab_this_revision": "NOT_RUN",
+    "colab_this_revision": "PASS_CPU_FIXTURE_ONLY",
     "status_note": "기존 워크북/증거 참고; 실제 제조 실행 및 기관 평가 별도 HOLD/NOT_RUN"
   },
   {
@@ -256,7 +256,7 @@
     "static_plan": "PASS",
     "actual_rehearsal": "NOT_RUN",
     "runtime_this_revision": "PASS_LOCAL_CPU_FIXTURE_ONLY",
-    "colab_this_revision": "NOT_RUN",
+    "colab_this_revision": "PASS_CPU_FIXTURE_ONLY",
     "status_note": "기존 워크북/증거 참고; 실제 제조 실행 및 기관 평가 별도 HOLD/NOT_RUN"
   },
   {
@@ -296,7 +296,7 @@
     "static_plan": "PASS",
     "actual_rehearsal": "NOT_RUN",
     "runtime_this_revision": "PASS_LOCAL_CPU_FIXTURE_ONLY",
-    "colab_this_revision": "NOT_RUN",
+    "colab_this_revision": "PASS_CPU_FIXTURE_ONLY",
     "status_note": "기존 워크북/증거 참고; 실제 제조 실행 및 기관 평가 별도 HOLD/NOT_RUN"
   },
   {
@@ -336,7 +336,7 @@
     "static_plan": "PASS",
     "actual_rehearsal": "NOT_RUN",
     "runtime_this_revision": "PASS_LOCAL_CPU_FIXTURE_ONLY",
-    "colab_this_revision": "NOT_RUN",
+    "colab_this_revision": "PASS_CPU_FIXTURE_ONLY",
     "status_note": "기존 워크북/증거 참고; 실제 제조 실행 및 기관 평가 별도 HOLD/NOT_RUN"
   },
   {
@@ -356,7 +356,7 @@
     "static_plan": "PASS",
     "actual_rehearsal": "NOT_RUN",
     "runtime_this_revision": "PASS_LOCAL_CPU_FIXTURE_ONLY",
-    "colab_this_revision": "NOT_RUN",
+    "colab_this_revision": "PASS_CPU_FIXTURE_ONLY",
     "status_note": "기존 워크북/증거 참고; 실제 제조 실행 및 기관 평가 별도 HOLD/NOT_RUN"
   },
   {
@@ -396,7 +396,7 @@
     "static_plan": "PASS",
     "actual_rehearsal": "NOT_RUN",
     "runtime_this_revision": "PASS_LOCAL_CPU_FIXTURE_ONLY",
-    "colab_this_revision": "NOT_RUN",
+    "colab_this_revision": "PASS_CPU_FIXTURE_ONLY",
     "status_note": "기존 워크북/증거 참고; 실제 제조 실행 및 기관 평가 별도 HOLD/NOT_RUN"
   },
   {
@@ -416,7 +416,7 @@
     "static_plan": "PASS",
     "actual_rehearsal": "NOT_RUN",
     "runtime_this_revision": "PASS_LOCAL_CPU_FIXTURE_ONLY",
-    "colab_this_revision": "NOT_RUN",
+    "colab_this_revision": "PASS_CPU_FIXTURE_ONLY",
     "status_note": "기존 워크북/증거 참고; 실제 제조 실행 및 기관 평가 별도 HOLD/NOT_RUN"
   },
   {
@@ -436,7 +436,7 @@
     "static_plan": "PASS",
     "actual_rehearsal": "NOT_RUN",
     "runtime_this_revision": "PASS_LOCAL_CPU_FIXTURE_ONLY",
-    "colab_this_revision": "NOT_RUN",
+    "colab_this_revision": "PASS_CPU_FIXTURE_ONLY",
     "status_note": "기존 워크북/증거 참고; 실제 제조 실행 및 기관 평가 별도 HOLD/NOT_RUN"
   },
   {

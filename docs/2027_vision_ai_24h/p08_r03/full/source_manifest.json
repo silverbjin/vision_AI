@@ -33,7 +33,7 @@
     "P08_R03_DAY1_KO.pptx": "a72a29f9af8b95978a38ed5124b5562bccf039927018c9c150b75641fe4ff5c4",
     "P08_R03_DAY2_KO.pptx": "2883550dd452c54faa0dc8f64bf3345aef1ba4c14950f954af1facc7cc7de080",
     "P08_R03_DAY3_KO.pptx": "2d6b24140f301666e2e9a22b85a40e6ca35476e242a5d6fda3e359e52242a6f3",
-    "P08_R03_FULL_QA_KO.md": "ec95fba490eb0c9386e097328dfcb62a5664bf562f5e2c8e4b4f01c12b2ea908",
+    "P08_R03_FULL_QA_KO.md": "dad68e976fc68f53cd282ff4c8f25cfc53c63a5da2d2727c1b764be547c01a57",
     "P08_R03_TEMPLATE_LOCK_KO.md": "134ef5f8bc682b23c705dd5af375fff5b54c05f2041bb86271de02a3710b7858",
     "P08_STUDENT_KO.md": "f1a00bc492efc0a6d92a32ff4b2ee22cfa413a05f94f5fb73a6a1b7517fe7311",
     "P09_STUDENT_KO.md": "200ebb2b3798cd22f6e140d326fb164db7c57088d08ff870466b2597e5c00c1f",
@@ -63,10 +63,12 @@
     "qa/P08_R03_DAY2_KO.package.json": "387723ceab971c0b1f231f91adf82bfa1c851dfee45283e8e7bf43e245a90c03",
     "qa/P08_R03_DAY3_KO.geometry.json": "98b4d4d1aa2d71d9302d551b604f4fde3bf4a13989879794e7aa5dae9209da73",
     "qa/P08_R03_DAY3_KO.package.json": "387723ceab971c0b1f231f91adf82bfa1c851dfee45283e8e7bf43e245a90c03",
+    "qa/colab_cpu_rehearsal.json": "06fd760e97882bdd6a7fe753b547119a427c07d758b371afb292c0572b00af37",
+    "qa/colab_gpu_attempt.json": "35e6b67338161075000a4c30cf21d0b44aeba44d79678304ade060d36bd7496c",
     "qa/local_cpu_regression.json": "681fe1affde2f7dfa36db7e5e66c06f009c99676d0574f316306b93e54a84f30",
-    "qa/rehearsal_matrix.json": "e769480008c64da538ba909261d60126b176107127378a3d5e4719823b8fa9e3",
+    "qa/rehearsal_matrix.json": "5b74a6dbad36d2a2c37bd75e4d675dcbf61faab584960bbfd6c325acd90db4b8",
     "slide_manifest.json": "4c2b7af55e66e676289ffcddfdb90845e58a73ddf59569cce01917364b7384e3",
-    "validate_r03.py": "fe15957539b9574f80516e409628d48179f09a770f5ca56027730cb2523a1439",
+    "validate_r03.py": "5453cfb39bf40ac5ab7aeb2753f3d872fa3084e1c44d0add8635ec003f4e76fb",
     "visual_ledger.json": "ebc0eb7a9ed3b3c43d8661922628643cdf2ea16b5fbdf2bf8e4e9fb89e338e99"
   }
 }

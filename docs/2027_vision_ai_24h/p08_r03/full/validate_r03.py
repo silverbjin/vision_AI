@@ -13,11 +13,13 @@ c=load(here/'lecture_content.json'); s=load(here/'slide_manifest.json'); v=load(
 assert [r['period'] for r in c]==[f'P{i:02}' for i in range(1,25)]
 assert [r['evidence'] for r in c]==[f'E{i:02}' for i in range(1,25)]
 assert Counter(r['day'] for r in c)=={1:8,2:8,3:8}
+assert all(sum(r['minutes'])+r['exam_proposal']==50 for r in c)
+assert sum(sum(r['minutes'])+r['exam_proposal'] for r in c)==1200
 assert Counter(r['ncs'] for r in c if r['ncs'] in ('N1','N2','N3','N4'))=={'N1':1,'N2':2,'N3':2,'N4':5}
 assert len(s)==len(v)==144 and len({x['slide_id'] for x in s})==144 and len({x['visual_id'] for x in v})==144
 orig=load(base/'p07_qa/session_map.json')
 for r,o in zip(c,orig):
- for k in ('period','day','ncs','evidence','minutes'): assert r[k]==o[k],(r['period'],k)
+ for k in ('period','day','ncs','evidence','minutes','exam_proposal','route'): assert r[k]==o[k],(r['period'],k)
  assert len(r['slides'])==6
  m=here/(r['period']+'_STUDENT_KO.md'); assert m.exists()
  content=m.read_text()
@@ -53,5 +55,8 @@ for i,x in enumerate(s):
 manifest=load(here/'source_manifest.json')
 for p,h in manifest['source_git_blob_sha'].items(): assert blob(base/p)==h,(p,'source changed')
 for p,h in manifest['candidate_sha256'].items(): assert hashfile(here/p)==h,(p,'candidate changed')
+assert set(manifest['candidate_sha256'])=={str(p.relative_to(here)) for p in here.rglob('*') if p.is_file() and p.name!='source_manifest.json'},'candidate allowlist mismatch'
+cpu=load(here/'qa/colab_cpu_rehearsal.json'); local=load(here/'qa/local_cpu_regression.json')
+assert cpu['observed']==local['observed'] and cpu['status']=='PASS' and cpu['manufacturing']=='NOT_RUN'
 assert not any('INSTRUCTOR' in p.name.upper() for p in here.rglob('*') if p.is_file())
 print('PASS: 24 sessions / 144 body slides / 145+3x49 / 144 visuals; source, mapping, links, notes, binary and public scope')

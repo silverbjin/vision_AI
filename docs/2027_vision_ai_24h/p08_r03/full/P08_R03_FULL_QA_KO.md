@@ -10,12 +10,13 @@
 | F 정적 검수 | PASS | validate_r03.py 및 source_manifest.json; 로컬 정적 검사 범위에 한함 |
 | G 기존 증거 계승/CPU 재실행 | PASS | 원본 Git blob 동일; 기존 P07 CPU fixture와 P05 합성 기록 계승. 로컬 Linux CPU 워크북/단위 테스트 5/5 PASS; qa/local_cpu_regression.json |
 | G 기존 합성 검사 유효성 | FAIL | S0/S1 독립 합성 test 16건씩 모두 REVIEW, 자동 판정 coverage 0, 자동 판정 지표 N/A; 실행 자체 PASS와 분리 |
-| G 신규 무료 Colab 대표 실습 전체 | NOT_RUN | 기존 결과를 재사용하되 신규 수행으로 표시하지 않음 |
+| G 신규 Colab CPU 대표 실습 | PASS | 원본 노트북 Run all, 코드 2/2, 출력이 로컬 CPU fixture와 완전히 일치(qa/colab_cpu_rehearsal.json) |
+| G 신규 무료 Colab GPU 합성 대표 실습 | NOT_RUN | Run all 요청 후 T4 연결 단계, 코드 실행 카운트 및 출력 미확보(qa/colab_gpu_attempt.json). 기존 S0/S1 증거 유지. |
 | G 교시별 실제 시간 리허설 | NOT_RUN | 계획 시간만 검수, 교시 실제 수업시간 미측정 |
 | G 제조 M0/M1/M2/독립 test/실제 파일 검사/BOLTS | NOT_RUN | 실제 raw/그룹/가중치 사용 및 권리 승인 HOLD |
 | G Windows 웹캠 | NOT_RUN | 사용자 지시에 따라 실제 실행 제외; 640×480 10 FPS 목표는 실측 아님 |
 | H 공식 평가/최종 인수 | HOLD | 기관 W01/W02·합격 기준 회신, 권리/실제 제조 검증 미충족; 병합·태그·Instructor 이관 금지 |
-| H 학생 공개 후보/CI | 후보 | 허용 목록 및 검증 스크립트로 PR #8 draft 게시; 원격 CI 결과는 해당 commit Actions로 확인 |
+| H 학생 공개 후보/CI | PASS | 최초 제작 commit 49ea4c7e0e5be222aeea8a017a403eca1164340b 원격 52/52 blob 일치 및 push/PR CI 4/4 success. 후속 실행 증거 변경 commit CI 별도 확인 |
 
 ## 검수 범위 및 재현
 - 원본 P04/P07/P08 및 P05/P07 실습 코드 변경 없음. R03 장표 코드 블록은 설명용 조각, 기존 노트북/워크북의 실제 명령 따름.
