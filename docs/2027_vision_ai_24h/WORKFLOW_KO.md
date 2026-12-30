@@ -5,7 +5,7 @@
 - 실습 환경: 하이브리드 (Google Colab 모델 학습 + 로컬 PC 추론·검사 시스템 구현)
 - 원본 기준: 의뢰인이 제공한 「6. 비전 AI 검사 모델 구현_훈련과정 시간표 및 교수계획서.pdf」 (5쪽)
 - 관리 저장소: https://github.com/silverbjin/vision_AI
-- 상태: P00 초안 분석, P01 요구사항 확정 및 자체 검수 완료. [P01 최종 명세](P01_CONTEXT_FINAL_KO.md) 참조. P02 교육 설계 및 리서치 기준 확정/자체 검수 완료. [P02 교육 설계](P02_EDUCATIONAL_DESIGN_KO.md), [평가표](P02_PROJECT_SELECTION_RUBRIC_KO.md). P03 R01 조사·Colab 사전검증 기록, 필수 게이트 HOLD. [P03 검수](P03_ACCEPTANCE_REPORT_KO.md).
+- 상태: P00 초안 분석, P01 요구사항 확정 및 자체 검수 완료. [P01 최종 명세](P01_CONTEXT_FINAL_KO.md) 참조. P02 교육 설계 및 리서치 기준 확정/자체 검수 완료. [P02 교육 설계](P02_EDUCATIONAL_DESIGN_KO.md), [평가표](P02_PROJECT_SELECTION_RUBRIC_KO.md). P03 R01 조사·Colab 사전검증 및 R02 제외(사용자 승인), [검증 범위 변경](P03_SCOPE_CHANGE_KO.md). P04 24교시 설계 및 NCS 추적성 완료안, [P04 검수](P04_ACCEPTANCE_REPORT_KO.md).
 
 ## 변경 불가 제약
 
@@ -35,8 +35,8 @@ NCS 능력단위 '인공지능 모델 학습' (2001070306_23v2) 10시간:
 | P00 | 원본 요구사항·NCS 시간 분석 | P00_REQUIREMENTS_KO.md | 초안 |
 | P01 | 대상·교육환경·제약 분석 | P01_CONTEXT_FINAL_KO.md | 요구사항 완료 |
 | P02 | 교육 전략 및 리서치 평가 기준 | P02_EDUCATIONAL_DESIGN_KO.md | 설계 완료 |
-| P03 | 데이터셋·모델 리서치/실행 검증 및 프로젝트 확정 | P03_TECH_AND_DATA_KO.md | R01 연구/사전 실측, 최종 HOLD |
-| P04 | 24교시 상세 커리큘럼 | P04_SESSION_PLAN_KO.md | 예정 |
+| P03 | 데이터셋·모델 리서치/실행 검증 및 프로젝트 확정 | P03_TECH_AND_DATA_KO.md | 연구/사전 실측 종료, R02 제외; 자산 권리·실제 학습 HOLD |
+| P04 | 24교시 상세 커리큘럼 | P04_SESSION_PLAN_KO.md | 설계 완료안, 기관/실행 별도 |
 | P05 | 실습 및 최종 프로젝트 설계 | P05_LAB_DESIGN_KO.md | 예정 |
 | P06 | 교수학습·평가 계획 | P06_ASSESSMENT_KO.md | 예정 |
 | P07 | NCS 적합성·실행 가능성 검수 | P07_QA_KO.md | 예정 |
@@ -64,4 +64,4 @@ NCS 능력단위 '인공지능 모델 학습' (2001070306_23v2) 10시간:
 
 ## 다음 필수 확인
 
-[P03 확정 결정](P03_DECISION_REGISTER_KO.md), [잠정 선정](P03_PROJECT_SELECTION_KO.md), [실행 증거](P03_EXECUTION_EVIDENCE_KO.md) 참조. P03-R02 원본·권리·실제 학습/재학습/Windows 파일·USB 웹캠 검증 및 최종 승인 후 [P04 조건부 인계](P04_TASK_PROMPT_KO.md)를 실행한다.
+[P03 확정 결정](P03_DECISION_REGISTER_KO.md), [잠정 선정](P03_PROJECT_SELECTION_KO.md), [실행 증거](P03_EXECUTION_EVIDENCE_KO.md) 참조. 사용자 승인으로 P03-R02 제외, Colab 검증 대체. [P04 설계](P04_SESSION_PLAN_KO.md)와 [P04 NCS 추적성](P04_NCS_TRACEABILITY_KO.md) 작성 완료. [P05 지시 및 일괄 결정](P05_TASK_PROMPT_KO.md) 확인 후 실습 설계/Colab 검증 진행. Windows 실제 현장 실측은 NOT_RUN이며 교육 목표는 유지.
