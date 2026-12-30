@@ -1,0 +1,410 @@
+[
+  {
+    "period": "P01",
+    "day": 1,
+    "ncs": "N1",
+    "evidence": "E01",
+    "minutes": [
+      5,
+      15,
+      10,
+      15,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "MANUAL",
+    "lecture": "P07_DAY1_LECTURE_KO.md",
+    "title": "검사 문제와 모델 선택"
+  },
+  {
+    "period": "P02",
+    "day": 1,
+    "ncs": "N2",
+    "evidence": "E02",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "CPU",
+    "lecture": "P07_DAY1_LECTURE_KO.md",
+    "title": "v0 분할·데이터 계보"
+  },
+  {
+    "period": "P03",
+    "day": 1,
+    "ncs": "N2",
+    "evidence": "E03",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "COLAB",
+    "lecture": "P07_DAY1_LECTURE_KO.md",
+    "title": "환경·입력 형식"
+  },
+  {
+    "period": "P04",
+    "day": 1,
+    "ncs": "N3",
+    "evidence": "E04",
+    "minutes": [
+      5,
+      15,
+      10,
+      15,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "MANUAL",
+    "lecture": "P07_DAY1_LECTURE_KO.md",
+    "title": "전이학습과 초기 설정"
+  },
+  {
+    "period": "P05",
+    "day": 1,
+    "ncs": "N4",
+    "evidence": "E05",
+    "minutes": [
+      5,
+      10,
+      5,
+      25,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "GPU",
+    "lecture": "P07_DAY1_LECTURE_KO.md",
+    "title": "초기 학습과 손실"
+  },
+  {
+    "period": "P06",
+    "day": 1,
+    "ncs": "N4",
+    "evidence": "E06",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "MANUAL",
+    "lecture": "P07_DAY1_LECTURE_KO.md",
+    "title": "곡선 해석과 일반화"
+  },
+  {
+    "period": "P07",
+    "day": 1,
+    "ncs": "N3",
+    "evidence": "E07",
+    "minutes": [
+      5,
+      15,
+      10,
+      15,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "MANUAL",
+    "lecture": "P07_DAY1_LECTURE_KO.md",
+    "title": "단일 인자 조율"
+  },
+  {
+    "period": "P08",
+    "day": 1,
+    "ncs": "N4",
+    "evidence": "E08",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "MANUAL",
+    "lecture": "P07_DAY1_LECTURE_KO.md",
+    "title": "재학습 준비·체크포인트"
+  },
+  {
+    "period": "P09",
+    "day": 2,
+    "ncs": "N4",
+    "evidence": "E09",
+    "minutes": [
+      5,
+      10,
+      5,
+      25,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "GPU",
+    "lecture": "P07_DAY2_LECTURE_KO.md",
+    "title": "M1 비교"
+  },
+  {
+    "period": "P10",
+    "day": 2,
+    "ncs": "N4",
+    "evidence": "E10",
+    "minutes": [
+      5,
+      5,
+      5,
+      10,
+      5
+    ],
+    "exam_proposal": 20,
+    "route": "ASSESS",
+    "lecture": "P07_DAY2_LECTURE_KO.md",
+    "title": "선택·저장 및 W01"
+  },
+  {
+    "period": "P11",
+    "day": 2,
+    "ncs": "-",
+    "evidence": "E11",
+    "minutes": [
+      5,
+      15,
+      10,
+      15,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "MANUAL",
+    "lecture": "P07_DAY2_LECTURE_KO.md",
+    "title": "판정 기준·실물 촬영 설계"
+  },
+  {
+    "period": "P12",
+    "day": 2,
+    "ncs": "-",
+    "evidence": "E12",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "CPU",
+    "lecture": "P07_DAY2_LECTURE_KO.md",
+    "title": "라벨링 및 분류"
+  },
+  {
+    "period": "P13",
+    "day": 2,
+    "ncs": "-",
+    "evidence": "E13",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "CPU",
+    "lecture": "P07_DAY2_LECTURE_KO.md",
+    "title": "이미지 전처리"
+  },
+  {
+    "period": "P14",
+    "day": 2,
+    "ncs": "-",
+    "evidence": "E14",
+    "minutes": [
+      5,
+      15,
+      10,
+      15,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "MANUAL",
+    "lecture": "P07_DAY2_LECTURE_KO.md",
+    "title": "증강과 불균형"
+  },
+  {
+    "period": "P15",
+    "day": 2,
+    "ncs": "-",
+    "evidence": "E15",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "CPU",
+    "lecture": "P07_DAY2_LECTURE_KO.md",
+    "title": "v1 데이터 구축"
+  },
+  {
+    "period": "P16",
+    "day": 2,
+    "ncs": "-",
+    "evidence": "E16",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "MANUAL",
+    "lecture": "P07_DAY2_LECTURE_KO.md",
+    "title": "M2 데이터 개선 실험"
+  },
+  {
+    "period": "P17",
+    "day": 3,
+    "ncs": "-",
+    "evidence": "E17",
+    "minutes": [
+      5,
+      15,
+      10,
+      15,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "CPU",
+    "lecture": "P07_DAY3_LECTURE_KO.md",
+    "title": "혼동행렬·coverage"
+  },
+  {
+    "period": "P18",
+    "day": 3,
+    "ncs": "-",
+    "evidence": "E18",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "CPU",
+    "lecture": "P07_DAY3_LECTURE_KO.md",
+    "title": "오검·미검 사례 분석"
+  },
+  {
+    "period": "P19",
+    "day": 3,
+    "ncs": "-",
+    "evidence": "E19",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "MANUAL",
+    "lecture": "P07_DAY3_LECTURE_KO.md",
+    "title": "동일 test 모델 비교"
+  },
+  {
+    "period": "P20",
+    "day": 3,
+    "ncs": "-",
+    "evidence": "E20",
+    "minutes": [
+      5,
+      10,
+      15,
+      15,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "CPU",
+    "lecture": "P07_DAY3_LECTURE_KO.md",
+    "title": "객체탐지 비교 미니"
+  },
+  {
+    "period": "P21",
+    "day": 3,
+    "ncs": "-",
+    "evidence": "E21",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "CPU",
+    "lecture": "P07_DAY3_LECTURE_KO.md",
+    "title": "공통 검사 엔진"
+  },
+  {
+    "period": "P22",
+    "day": 3,
+    "ncs": "-",
+    "evidence": "E22",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "CPU",
+    "lecture": "P07_DAY3_LECTURE_KO.md",
+    "title": "파일·카메라 입력과 사용자 화면"
+  },
+  {
+    "period": "P23",
+    "day": 3,
+    "ncs": "-",
+    "evidence": "E23",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "MANUAL",
+    "lecture": "P07_DAY3_LECTURE_KO.md",
+    "title": "개선 및 결과보고서"
+  },
+  {
+    "period": "P24",
+    "day": 3,
+    "ncs": "-",
+    "evidence": "E24",
+    "minutes": [
+      5,
+      5,
+      5,
+      10,
+      5
+    ],
+    "exam_proposal": 20,
+    "route": "ASSESS",
+    "lecture": "P07_DAY3_LECTURE_KO.md",
+    "title": "발표·피드백 및 W02"
+  }
+]

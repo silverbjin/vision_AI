@@ -1,0 +1,28 @@
+name: P07 course CI (CPU and static only)
+on:
+  push:
+    branches: ['docs/p07-course-integration-r01', main]
+  pull_request:
+    branches: ['main', 'docs/p06-assessment-r01']
+permissions:
+  contents: read
+jobs:
+  course-qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install CPU fixture dependency
+        run: python -m pip install 'Pillow>=10,<14'
+      - name: Static course contract and notebook syntax
+        run: python docs/2027_vision_ai_24h/p07_qa/validate_p07.py
+      - name: P05 regression tests
+        working-directory: docs/2027_vision_ai_24h/p05_lab
+        run: python -m unittest -v test_core
+      - name: P07 CPU workshop
+        run: python docs/2027_vision_ai_24h/p07_lab/cpu_workshop.py
