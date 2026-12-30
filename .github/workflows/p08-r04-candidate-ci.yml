@@ -1,0 +1,27 @@
+name: P08-R04 candidate structure and model tests
+on:
+  pull_request:
+    paths:
+      - 'docs/2027_vision_ai_24h/p08_r04/**'
+      - '.github/workflows/p08-r04-candidate-ci.yml'
+  push:
+    branches: ['docs/p08-r04-education-quality-r01']
+permissions:
+  contents: read
+jobs:
+  candidate:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: docs/2027_vision_ai_24h/p08_r04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify candidate source contracts
+        run: |
+          python3 -m unittest discover -s qa -p 'test_*.py'
+          node qa/test_simulation_model.mjs
+          python3 qa/validate_r04.py --stage I
+          if python3 qa/validate_r04.py --stage I --strict-release; then
+            echo "Unexpected release authorization while mandatory gates are incomplete"
+            exit 1
+          fi

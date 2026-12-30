@@ -1,0 +1,482 @@
+[
+  {
+    "period": "P01",
+    "evidence": "E01",
+    "day": 1,
+    "minutes": [
+      5,
+      15,
+      10,
+      15,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "MANUAL",
+    "classroom_minutes": null,
+    "instructor_time_status": "NOT_RUN",
+    "learner_time_status": "NOT_RUN",
+    "classroom_evidence": null,
+    "fixture_reference": null,
+    "scope": "source mapping only, no real teaching time"
+  },
+  {
+    "period": "P02",
+    "evidence": "E02",
+    "day": 1,
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "CPU",
+    "classroom_minutes": null,
+    "instructor_time_status": "NOT_RUN",
+    "learner_time_status": "NOT_RUN",
+    "classroom_evidence": null,
+    "fixture_reference": "experiments/runs/R04-F-CPU_FIXTURE-20261231-01/run_manifest.json",
+    "scope": "source mapping only, no real teaching time"
+  },
+  {
+    "period": "P03",
+    "evidence": "E03",
+    "day": 1,
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "COLAB",
+    "classroom_minutes": null,
+    "instructor_time_status": "NOT_RUN",
+    "learner_time_status": "NOT_RUN",
+    "classroom_evidence": null,
+    "fixture_reference": null,
+    "scope": "source mapping only, no real teaching time"
+  },
+  {
+    "period": "P04",
+    "evidence": "E04",
+    "day": 1,
+    "minutes": [
+      5,
+      15,
+      10,
+      15,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "MANUAL",
+    "classroom_minutes": null,
+    "instructor_time_status": "NOT_RUN",
+    "learner_time_status": "NOT_RUN",
+    "classroom_evidence": null,
+    "fixture_reference": null,
+    "scope": "source mapping only, no real teaching time"
+  },
+  {
+    "period": "P05",
+    "evidence": "E05",
+    "day": 1,
+    "minutes": [
+      5,
+      10,
+      5,
+      25,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "GPU",
+    "classroom_minutes": null,
+    "instructor_time_status": "NOT_RUN",
+    "learner_time_status": "NOT_RUN",
+    "classroom_evidence": null,
+    "fixture_reference": null,
+    "scope": "source mapping only, no real teaching time"
+  },
+  {
+    "period": "P06",
+    "evidence": "E06",
+    "day": 1,
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "MANUAL",
+    "classroom_minutes": null,
+    "instructor_time_status": "NOT_RUN",
+    "learner_time_status": "NOT_RUN",
+    "classroom_evidence": null,
+    "fixture_reference": null,
+    "scope": "source mapping only, no real teaching time"
+  },
+  {
+    "period": "P07",
+    "evidence": "E07",
+    "day": 1,
+    "minutes": [
+      5,
+      15,
+      10,
+      15,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "MANUAL",
+    "classroom_minutes": null,
+    "instructor_time_status": "NOT_RUN",
+    "learner_time_status": "NOT_RUN",
+    "classroom_evidence": null,
+    "fixture_reference": null,
+    "scope": "source mapping only, no real teaching time"
+  },
+  {
+    "period": "P08",
+    "evidence": "E08",
+    "day": 1,
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "MANUAL",
+    "classroom_minutes": null,
+    "instructor_time_status": "NOT_RUN",
+    "learner_time_status": "NOT_RUN",
+    "classroom_evidence": null,
+    "fixture_reference": null,
+    "scope": "source mapping only, no real teaching time"
+  },
+  {
+    "period": "P09",
+    "evidence": "E09",
+    "day": 2,
+    "minutes": [
+      5,
+      10,
+      5,
+      25,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "GPU",
+    "classroom_minutes": null,
+    "instructor_time_status": "NOT_RUN",
+    "learner_time_status": "NOT_RUN",
+    "classroom_evidence": null,
+    "fixture_reference": null,
+    "scope": "source mapping only, no real teaching time"
+  },
+  {
+    "period": "P10",
+    "evidence": "E10",
+    "day": 2,
+    "minutes": [
+      5,
+      5,
+      5,
+      10,
+      5
+    ],
+    "exam_proposal": 20,
+    "route": "ASSESS",
+    "classroom_minutes": null,
+    "instructor_time_status": "NOT_RUN",
+    "learner_time_status": "NOT_RUN",
+    "classroom_evidence": null,
+    "fixture_reference": null,
+    "scope": "source mapping only, no real teaching time"
+  },
+  {
+    "period": "P11",
+    "evidence": "E11",
+    "day": 2,
+    "minutes": [
+      5,
+      15,
+      10,
+      15,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "MANUAL",
+    "classroom_minutes": null,
+    "instructor_time_status": "NOT_RUN",
+    "learner_time_status": "NOT_RUN",
+    "classroom_evidence": null,
+    "fixture_reference": null,
+    "scope": "source mapping only, no real teaching time"
+  },
+  {
+    "period": "P12",
+    "evidence": "E12",
+    "day": 2,
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "CPU",
+    "classroom_minutes": null,
+    "instructor_time_status": "NOT_RUN",
+    "learner_time_status": "NOT_RUN",
+    "classroom_evidence": null,
+    "fixture_reference": "experiments/runs/R04-F-CPU_FIXTURE-20261231-01/run_manifest.json",
+    "scope": "source mapping only, no real teaching time"
+  },
+  {
+    "period": "P13",
+    "evidence": "E13",
+    "day": 2,
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "CPU",
+    "classroom_minutes": null,
+    "instructor_time_status": "NOT_RUN",
+    "learner_time_status": "NOT_RUN",
+    "classroom_evidence": null,
+    "fixture_reference": "experiments/runs/R04-F-CPU_FIXTURE-20261231-01/run_manifest.json",
+    "scope": "source mapping only, no real teaching time"
+  },
+  {
+    "period": "P14",
+    "evidence": "E14",
+    "day": 2,
+    "minutes": [
+      5,
+      15,
+      10,
+      15,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "MANUAL",
+    "classroom_minutes": null,
+    "instructor_time_status": "NOT_RUN",
+    "learner_time_status": "NOT_RUN",
+    "classroom_evidence": null,
+    "fixture_reference": null,
+    "scope": "source mapping only, no real teaching time"
+  },
+  {
+    "period": "P15",
+    "evidence": "E15",
+    "day": 2,
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "CPU",
+    "classroom_minutes": null,
+    "instructor_time_status": "NOT_RUN",
+    "learner_time_status": "NOT_RUN",
+    "classroom_evidence": null,
+    "fixture_reference": "experiments/runs/R04-F-CPU_FIXTURE-20261231-01/run_manifest.json",
+    "scope": "source mapping only, no real teaching time"
+  },
+  {
+    "period": "P16",
+    "evidence": "E16",
+    "day": 2,
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "MANUAL",
+    "classroom_minutes": null,
+    "instructor_time_status": "NOT_RUN",
+    "learner_time_status": "NOT_RUN",
+    "classroom_evidence": null,
+    "fixture_reference": null,
+    "scope": "source mapping only, no real teaching time"
+  },
+  {
+    "period": "P17",
+    "evidence": "E17",
+    "day": 3,
+    "minutes": [
+      5,
+      15,
+      10,
+      15,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "CPU",
+    "classroom_minutes": null,
+    "instructor_time_status": "NOT_RUN",
+    "learner_time_status": "NOT_RUN",
+    "classroom_evidence": null,
+    "fixture_reference": "experiments/runs/R04-F-CPU_FIXTURE-20261231-01/run_manifest.json",
+    "scope": "source mapping only, no real teaching time"
+  },
+  {
+    "period": "P18",
+    "evidence": "E18",
+    "day": 3,
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "CPU",
+    "classroom_minutes": null,
+    "instructor_time_status": "NOT_RUN",
+    "learner_time_status": "NOT_RUN",
+    "classroom_evidence": null,
+    "fixture_reference": "experiments/runs/R04-F-CPU_FIXTURE-20261231-01/run_manifest.json",
+    "scope": "source mapping only, no real teaching time"
+  },
+  {
+    "period": "P19",
+    "evidence": "E19",
+    "day": 3,
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "MANUAL",
+    "classroom_minutes": null,
+    "instructor_time_status": "NOT_RUN",
+    "learner_time_status": "NOT_RUN",
+    "classroom_evidence": null,
+    "fixture_reference": null,
+    "scope": "source mapping only, no real teaching time"
+  },
+  {
+    "period": "P20",
+    "evidence": "E20",
+    "day": 3,
+    "minutes": [
+      5,
+      10,
+      15,
+      15,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "CPU",
+    "classroom_minutes": null,
+    "instructor_time_status": "NOT_RUN",
+    "learner_time_status": "NOT_RUN",
+    "classroom_evidence": null,
+    "fixture_reference": "experiments/runs/R04-F-CPU_FIXTURE-20261231-01/run_manifest.json",
+    "scope": "source mapping only, no real teaching time"
+  },
+  {
+    "period": "P21",
+    "evidence": "E21",
+    "day": 3,
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "CPU",
+    "classroom_minutes": null,
+    "instructor_time_status": "NOT_RUN",
+    "learner_time_status": "NOT_RUN",
+    "classroom_evidence": null,
+    "fixture_reference": "experiments/runs/R04-F-CPU_FIXTURE-20261231-01/run_manifest.json",
+    "scope": "source mapping only, no real teaching time"
+  },
+  {
+    "period": "P22",
+    "evidence": "E22",
+    "day": 3,
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "CPU",
+    "classroom_minutes": null,
+    "instructor_time_status": "NOT_RUN",
+    "learner_time_status": "NOT_RUN",
+    "classroom_evidence": null,
+    "fixture_reference": "experiments/runs/R04-F-CPU_FIXTURE-20261231-01/run_manifest.json",
+    "scope": "source mapping only, no real teaching time"
+  },
+  {
+    "period": "P23",
+    "evidence": "E23",
+    "day": 3,
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "exam_proposal": 0,
+    "route": "MANUAL",
+    "classroom_minutes": null,
+    "instructor_time_status": "NOT_RUN",
+    "learner_time_status": "NOT_RUN",
+    "classroom_evidence": null,
+    "fixture_reference": null,
+    "scope": "source mapping only, no real teaching time"
+  },
+  {
+    "period": "P24",
+    "evidence": "E24",
+    "day": 3,
+    "minutes": [
+      5,
+      5,
+      5,
+      10,
+      5
+    ],
+    "exam_proposal": 20,
+    "route": "ASSESS",
+    "classroom_minutes": null,
+    "instructor_time_status": "NOT_RUN",
+    "learner_time_status": "NOT_RUN",
+    "classroom_evidence": null,
+    "fixture_reference": null,
+    "scope": "source mapping only, no real teaching time"
+  }
+]
