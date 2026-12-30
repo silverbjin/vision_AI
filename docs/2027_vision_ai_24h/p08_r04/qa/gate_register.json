@@ -37,8 +37,10 @@
     },
     "C": {
       "model": "PASS",
-      "browser": "NOT_RUN",
-      "acceptance": "HOLD"
+      "browser": "PASS",
+      "acceptance": "HOLD",
+      "browser_evidence": "qa/simulation_browser_evidence.json",
+      "remaining": "keyboard/accessibility and full-size human review NOT_RUN"
     },
     "D": {
       "artifact": "PASS",
@@ -56,7 +58,8 @@
       "R03_effectiveness": "FAIL",
       "new_neural": "NOT_RUN",
       "manufacturer": "HOLD",
-      "criteria": "HOLD"
+      "criteria": "HOLD",
+      "colab_access": "NOT_RUN — Colab home displayed Sign in, current session unauthenticated"
     },
     "G": {
       "delta": "PASS",
@@ -76,6 +79,7 @@
     "PPTX editing not claimed; A/C/F acceptance incomplete",
     "M04 toy normalization, M07 conceptual label map; not actual Torch",
     "No local Chromium binary; Node calculation is not browser verification",
-    "Private source derived in private scratch; only metadata on public repo"
+    "Private source derived in private scratch; only metadata on public repo",
+    "Browser actual GitHub Actions Chromium verified; old local browser NOT_RUN record preserved"
   ]
 }

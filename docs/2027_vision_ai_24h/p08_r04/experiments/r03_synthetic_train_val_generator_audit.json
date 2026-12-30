@@ -1,0 +1,14 @@
+{
+  "scope": "Recreated R03 own synthetic train/val generator only, CPU PIL; no test reconstruction or tuning",
+  "source_blob": "1894539b8bacd0cb9dfafa3e225b4a67bc2091e1",
+  "samples": 80,
+  "raw_pixel_duplicate_groups": [],
+  "unmarked_pixel_duplicate_groups": [
+    [
+      "train-2",
+      "train-50"
+    ]
+  ],
+  "cross_split_unmarked_groups": [],
+  "interpretation": "Unique single pixel markers make exact pixel hashes distinct, but duplicate scene exists; this is one possible confounder, not established cause of R03 FAIL."
+}

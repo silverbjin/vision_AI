@@ -7,3 +7,5 @@
 5. 중급은 변화 전후를 비교, 고급은 경계 조건과 현장 적용 한계를 설명합니다.
 수식과 결과는 동일 예제의 값에 한함. SIM10/18은 가상, SIM12는 반전 좌표, SIM05는 1픽셀 채널 계산. SIM14는 R04 가상 정책(lo=hi 허용), P05 실제 코드는 lo<hi. 제조 추론 및 학습 실측 아님.
 모델 18개 Node 계산 검수 PASS. 현재 Linux Chromium 실행 파일 부재로 브라우저 상호작용 검수 NOT_RUN. 실제 브라우저 재검수 명령: `python qa/test_simulations.py` (Playwright, 정상 Chromium 필요).
+
+후속 실행: GitHub Actions Chromium 151.0.7922.34 오프라인 실제 검수 18/18 PASS (입력·실행·결과·초기화·JSON, 외부 요청 0, pageerror 0). 과거 로컬 NOT_RUN은 보존. 키보드 접근성·원본크기 인간 검토는 NOT_RUN. [신규 근거](../../qa/simulation_browser_evidence.json).

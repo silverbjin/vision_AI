@@ -15,3 +15,8 @@ R03 S0/S1 Tesla T4 실행 PASS이나 train loss 감소, val accuracy 각 .5, val
 제안: 교육용 새 합성 holdout 자동 판정 coverage ≥80%, 전체 NG 중 NG 자동검출 ≥90%, 전체 OK 중 NG 오판 ≤10%, ERROR 0. 전체 NG/OK 분모와 REVIEW/ERROR 별도 보고, 조건부 precision/recall/F1 병기. 예제 크기가 작으면 단 한 건에 비율이 크게 변하므로 count/CI 및 표본 규모를 명시. 이 값은 제조 합격·기관 기준이 아님. 승인 전에 새 독립 test 실행/튜닝 금지. validation-only 비교 및 사전 고정된 새 holdout seed/manifest/hash 준비 가능.
 ## 보류
 현재 Linux에 Torch/Torchvision 미설치; 새로운 승인 무료 Colab GPU 세션 학습은 NOT_RUN(기존 결과만 사용). 제조 VisA 그룹 근거/권리/기관 반입 HOLD, 제조 M0/M1/M2·독립 평가·BOLTS 실제 추론 NOT_RUN. Windows 실제 실행 제외.
+
+현재 Colab 웹 접속 상태에서 Sign in 표시 확인. 승인된 무료 계정의 세션 연결 후 val-only 진단 노트북 실행 필요.
+
+### 추가 실제 CPU 데이터 생성 규칙 감사
+R03의 자체 합성 generator를 train 64·val 16에 대해서만 PIL로 다시 구성해 픽셀 해시를 계산했다. 원본의 좌상단 고유 마커를 포함한 raw pixel 80개는 중복 없음이나, 마커를 제외하면 train 내부 동일 장면 1개 그룹(train-2, train-50)이 발견됨. train↔val 동일 장면은 이번 검사에서는 발견되지 않았다. 한 픽셀 마커로 해시가 달라지는 사실은 물리 그룹/장면 독립성 증명이 아님. 이 중복만으로 기존 FAIL 원인이라고 결론내릴 수 없다. [실행 근거](r03_synthetic_train_val_generator_audit.json). 독립 test 데이터는 재생성하거나 튜닝하지 않았다.
