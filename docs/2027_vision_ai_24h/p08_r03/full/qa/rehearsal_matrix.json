@@ -1,0 +1,482 @@
+[
+  {
+    "period": "P01",
+    "day": 1,
+    "evidence": "E01",
+    "minutes": [
+      5,
+      15,
+      10,
+      15,
+      5
+    ],
+    "review_minutes": 0,
+    "planned_total": 50,
+    "route": "MANUAL",
+    "static_plan": "PASS",
+    "actual_rehearsal": "NOT_RUN",
+    "runtime_this_revision": "NOT_RUN",
+    "colab_this_revision": "NOT_RUN",
+    "status_note": "기존 워크북/증거 참고; 실제 제조 실행 및 기관 평가 별도 HOLD/NOT_RUN"
+  },
+  {
+    "period": "P02",
+    "day": 1,
+    "evidence": "E02",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "review_minutes": 0,
+    "planned_total": 50,
+    "route": "CPU",
+    "static_plan": "PASS",
+    "actual_rehearsal": "NOT_RUN",
+    "runtime_this_revision": "PASS_LOCAL_CPU_FIXTURE_ONLY",
+    "colab_this_revision": "NOT_RUN",
+    "status_note": "기존 워크북/증거 참고; 실제 제조 실행 및 기관 평가 별도 HOLD/NOT_RUN"
+  },
+  {
+    "period": "P03",
+    "day": 1,
+    "evidence": "E03",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "review_minutes": 0,
+    "planned_total": 50,
+    "route": "COLAB",
+    "static_plan": "PASS",
+    "actual_rehearsal": "NOT_RUN",
+    "runtime_this_revision": "NOT_RUN",
+    "colab_this_revision": "NOT_RUN",
+    "status_note": "기존 워크북/증거 참고; 실제 제조 실행 및 기관 평가 별도 HOLD/NOT_RUN"
+  },
+  {
+    "period": "P04",
+    "day": 1,
+    "evidence": "E04",
+    "minutes": [
+      5,
+      15,
+      10,
+      15,
+      5
+    ],
+    "review_minutes": 0,
+    "planned_total": 50,
+    "route": "MANUAL",
+    "static_plan": "PASS",
+    "actual_rehearsal": "NOT_RUN",
+    "runtime_this_revision": "NOT_RUN",
+    "colab_this_revision": "NOT_RUN",
+    "status_note": "기존 워크북/증거 참고; 실제 제조 실행 및 기관 평가 별도 HOLD/NOT_RUN"
+  },
+  {
+    "period": "P05",
+    "day": 1,
+    "evidence": "E05",
+    "minutes": [
+      5,
+      10,
+      5,
+      25,
+      5
+    ],
+    "review_minutes": 0,
+    "planned_total": 50,
+    "route": "GPU",
+    "static_plan": "PASS",
+    "actual_rehearsal": "NOT_RUN",
+    "runtime_this_revision": "NOT_RUN",
+    "colab_this_revision": "NOT_RUN",
+    "status_note": "기존 워크북/증거 참고; 실제 제조 실행 및 기관 평가 별도 HOLD/NOT_RUN"
+  },
+  {
+    "period": "P06",
+    "day": 1,
+    "evidence": "E06",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "review_minutes": 0,
+    "planned_total": 50,
+    "route": "MANUAL",
+    "static_plan": "PASS",
+    "actual_rehearsal": "NOT_RUN",
+    "runtime_this_revision": "NOT_RUN",
+    "colab_this_revision": "NOT_RUN",
+    "status_note": "기존 워크북/증거 참고; 실제 제조 실행 및 기관 평가 별도 HOLD/NOT_RUN"
+  },
+  {
+    "period": "P07",
+    "day": 1,
+    "evidence": "E07",
+    "minutes": [
+      5,
+      15,
+      10,
+      15,
+      5
+    ],
+    "review_minutes": 0,
+    "planned_total": 50,
+    "route": "MANUAL",
+    "static_plan": "PASS",
+    "actual_rehearsal": "NOT_RUN",
+    "runtime_this_revision": "NOT_RUN",
+    "colab_this_revision": "NOT_RUN",
+    "status_note": "기존 워크북/증거 참고; 실제 제조 실행 및 기관 평가 별도 HOLD/NOT_RUN"
+  },
+  {
+    "period": "P08",
+    "day": 1,
+    "evidence": "E08",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "review_minutes": 0,
+    "planned_total": 50,
+    "route": "MANUAL",
+    "static_plan": "PASS",
+    "actual_rehearsal": "NOT_RUN",
+    "runtime_this_revision": "NOT_RUN",
+    "colab_this_revision": "NOT_RUN",
+    "status_note": "기존 워크북/증거 참고; 실제 제조 실행 및 기관 평가 별도 HOLD/NOT_RUN"
+  },
+  {
+    "period": "P09",
+    "day": 2,
+    "evidence": "E09",
+    "minutes": [
+      5,
+      10,
+      5,
+      25,
+      5
+    ],
+    "review_minutes": 0,
+    "planned_total": 50,
+    "route": "GPU",
+    "static_plan": "PASS",
+    "actual_rehearsal": "NOT_RUN",
+    "runtime_this_revision": "NOT_RUN",
+    "colab_this_revision": "NOT_RUN",
+    "status_note": "기존 워크북/증거 참고; 실제 제조 실행 및 기관 평가 별도 HOLD/NOT_RUN"
+  },
+  {
+    "period": "P10",
+    "day": 2,
+    "evidence": "E10",
+    "minutes": [
+      5,
+      5,
+      5,
+      10,
+      5
+    ],
+    "review_minutes": 20,
+    "planned_total": 50,
+    "route": "ASSESS",
+    "static_plan": "PASS",
+    "actual_rehearsal": "NOT_RUN",
+    "runtime_this_revision": "NOT_RUN",
+    "colab_this_revision": "NOT_RUN",
+    "status_note": "기존 워크북/증거 참고; 실제 제조 실행 및 기관 평가 별도 HOLD/NOT_RUN"
+  },
+  {
+    "period": "P11",
+    "day": 2,
+    "evidence": "E11",
+    "minutes": [
+      5,
+      15,
+      10,
+      15,
+      5
+    ],
+    "review_minutes": 0,
+    "planned_total": 50,
+    "route": "MANUAL",
+    "static_plan": "PASS",
+    "actual_rehearsal": "NOT_RUN",
+    "runtime_this_revision": "NOT_RUN",
+    "colab_this_revision": "NOT_RUN",
+    "status_note": "기존 워크북/증거 참고; 실제 제조 실행 및 기관 평가 별도 HOLD/NOT_RUN"
+  },
+  {
+    "period": "P12",
+    "day": 2,
+    "evidence": "E12",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "review_minutes": 0,
+    "planned_total": 50,
+    "route": "CPU",
+    "static_plan": "PASS",
+    "actual_rehearsal": "NOT_RUN",
+    "runtime_this_revision": "PASS_LOCAL_CPU_FIXTURE_ONLY",
+    "colab_this_revision": "NOT_RUN",
+    "status_note": "기존 워크북/증거 참고; 실제 제조 실행 및 기관 평가 별도 HOLD/NOT_RUN"
+  },
+  {
+    "period": "P13",
+    "day": 2,
+    "evidence": "E13",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "review_minutes": 0,
+    "planned_total": 50,
+    "route": "CPU",
+    "static_plan": "PASS",
+    "actual_rehearsal": "NOT_RUN",
+    "runtime_this_revision": "PASS_LOCAL_CPU_FIXTURE_ONLY",
+    "colab_this_revision": "NOT_RUN",
+    "status_note": "기존 워크북/증거 참고; 실제 제조 실행 및 기관 평가 별도 HOLD/NOT_RUN"
+  },
+  {
+    "period": "P14",
+    "day": 2,
+    "evidence": "E14",
+    "minutes": [
+      5,
+      15,
+      10,
+      15,
+      5
+    ],
+    "review_minutes": 0,
+    "planned_total": 50,
+    "route": "MANUAL",
+    "static_plan": "PASS",
+    "actual_rehearsal": "NOT_RUN",
+    "runtime_this_revision": "NOT_RUN",
+    "colab_this_revision": "NOT_RUN",
+    "status_note": "기존 워크북/증거 참고; 실제 제조 실행 및 기관 평가 별도 HOLD/NOT_RUN"
+  },
+  {
+    "period": "P15",
+    "day": 2,
+    "evidence": "E15",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "review_minutes": 0,
+    "planned_total": 50,
+    "route": "CPU",
+    "static_plan": "PASS",
+    "actual_rehearsal": "NOT_RUN",
+    "runtime_this_revision": "PASS_LOCAL_CPU_FIXTURE_ONLY",
+    "colab_this_revision": "NOT_RUN",
+    "status_note": "기존 워크북/증거 참고; 실제 제조 실행 및 기관 평가 별도 HOLD/NOT_RUN"
+  },
+  {
+    "period": "P16",
+    "day": 2,
+    "evidence": "E16",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "review_minutes": 0,
+    "planned_total": 50,
+    "route": "MANUAL",
+    "static_plan": "PASS",
+    "actual_rehearsal": "NOT_RUN",
+    "runtime_this_revision": "NOT_RUN",
+    "colab_this_revision": "NOT_RUN",
+    "status_note": "기존 워크북/증거 참고; 실제 제조 실행 및 기관 평가 별도 HOLD/NOT_RUN"
+  },
+  {
+    "period": "P17",
+    "day": 3,
+    "evidence": "E17",
+    "minutes": [
+      5,
+      15,
+      10,
+      15,
+      5
+    ],
+    "review_minutes": 0,
+    "planned_total": 50,
+    "route": "CPU",
+    "static_plan": "PASS",
+    "actual_rehearsal": "NOT_RUN",
+    "runtime_this_revision": "PASS_LOCAL_CPU_FIXTURE_ONLY",
+    "colab_this_revision": "NOT_RUN",
+    "status_note": "기존 워크북/증거 참고; 실제 제조 실행 및 기관 평가 별도 HOLD/NOT_RUN"
+  },
+  {
+    "period": "P18",
+    "day": 3,
+    "evidence": "E18",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "review_minutes": 0,
+    "planned_total": 50,
+    "route": "CPU",
+    "static_plan": "PASS",
+    "actual_rehearsal": "NOT_RUN",
+    "runtime_this_revision": "PASS_LOCAL_CPU_FIXTURE_ONLY",
+    "colab_this_revision": "NOT_RUN",
+    "status_note": "기존 워크북/증거 참고; 실제 제조 실행 및 기관 평가 별도 HOLD/NOT_RUN"
+  },
+  {
+    "period": "P19",
+    "day": 3,
+    "evidence": "E19",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "review_minutes": 0,
+    "planned_total": 50,
+    "route": "MANUAL",
+    "static_plan": "PASS",
+    "actual_rehearsal": "NOT_RUN",
+    "runtime_this_revision": "NOT_RUN",
+    "colab_this_revision": "NOT_RUN",
+    "status_note": "기존 워크북/증거 참고; 실제 제조 실행 및 기관 평가 별도 HOLD/NOT_RUN"
+  },
+  {
+    "period": "P20",
+    "day": 3,
+    "evidence": "E20",
+    "minutes": [
+      5,
+      10,
+      15,
+      15,
+      5
+    ],
+    "review_minutes": 0,
+    "planned_total": 50,
+    "route": "CPU",
+    "static_plan": "PASS",
+    "actual_rehearsal": "NOT_RUN",
+    "runtime_this_revision": "PASS_LOCAL_CPU_FIXTURE_ONLY",
+    "colab_this_revision": "NOT_RUN",
+    "status_note": "기존 워크북/증거 참고; 실제 제조 실행 및 기관 평가 별도 HOLD/NOT_RUN"
+  },
+  {
+    "period": "P21",
+    "day": 3,
+    "evidence": "E21",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "review_minutes": 0,
+    "planned_total": 50,
+    "route": "CPU",
+    "static_plan": "PASS",
+    "actual_rehearsal": "NOT_RUN",
+    "runtime_this_revision": "PASS_LOCAL_CPU_FIXTURE_ONLY",
+    "colab_this_revision": "NOT_RUN",
+    "status_note": "기존 워크북/증거 참고; 실제 제조 실행 및 기관 평가 별도 HOLD/NOT_RUN"
+  },
+  {
+    "period": "P22",
+    "day": 3,
+    "evidence": "E22",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "review_minutes": 0,
+    "planned_total": 50,
+    "route": "CPU",
+    "static_plan": "PASS",
+    "actual_rehearsal": "NOT_RUN",
+    "runtime_this_revision": "PASS_LOCAL_CPU_FIXTURE_ONLY",
+    "colab_this_revision": "NOT_RUN",
+    "status_note": "기존 워크북/증거 참고; 실제 제조 실행 및 기관 평가 별도 HOLD/NOT_RUN"
+  },
+  {
+    "period": "P23",
+    "day": 3,
+    "evidence": "E23",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "review_minutes": 0,
+    "planned_total": 50,
+    "route": "MANUAL",
+    "static_plan": "PASS",
+    "actual_rehearsal": "NOT_RUN",
+    "runtime_this_revision": "NOT_RUN",
+    "colab_this_revision": "NOT_RUN",
+    "status_note": "기존 워크북/증거 참고; 실제 제조 실행 및 기관 평가 별도 HOLD/NOT_RUN"
+  },
+  {
+    "period": "P24",
+    "day": 3,
+    "evidence": "E24",
+    "minutes": [
+      5,
+      5,
+      5,
+      10,
+      5
+    ],
+    "review_minutes": 20,
+    "planned_total": 50,
+    "route": "ASSESS",
+    "static_plan": "PASS",
+    "actual_rehearsal": "NOT_RUN",
+    "runtime_this_revision": "NOT_RUN",
+    "colab_this_revision": "NOT_RUN",
+    "status_note": "기존 워크북/증거 참고; 실제 제조 실행 및 기관 평가 별도 HOLD/NOT_RUN"
+  }
+]
