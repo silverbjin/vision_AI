@@ -27,3 +27,14 @@
 | P23 | E23 보고서 틀 | 근거·한계·개선 | 문서 PASS / 수업 NOT_RUN |
 | P24 | E24 발표/W02 | 팀/개인 평가 분리 | 공식 시험 HOLD |
 시간 검증: [session_map.json](p07_qa/session_map.json) 24×50=1200분, 휴식 240분. 실제 현장 강의시간·교시별 소요시간 측정은 NOT_RUN. 
+
+
+## R01 Colab 및 GitHub Actions 실행 증거 추가 (2026-12-30 KST)
+- 소스 SHA: `8ed6b50b21576c315055fc07aea7b7d4201087c1` (Colab에서 git rev-parse HEAD 직접 확인).
+- [실행한 Colab notebook](https://colab.research.google.com/github/silverbjin/vision_AI/blob/8ed6b50b21576c315055fc07aea7b7d4201087c1/docs/2027_vision_ai_24h/p07_lab/cpu_workshop_colab.ipynb), 무료 Python 3 Google Compute Engine CPU, Python 3.13.18, Pillow 13.0.0. 원래 2개 코드 셀 및 별도 SHA/버전 확인 셀 실행 완료.
+- Colab 직접 출력 전사 (가상 점수/합성 fixture 한정, 모델 학습이나 실물 검사 성능 아님):
+```json
+{"scope":"SYNTHETIC_FIXTURES_AND_MOCK_SCORES_ONLY","manifest_rows":6,"group_leak":"REJECTED","fixed_test":"PASS","changed_test":"REJECTED","image":["RGB",[32,24],[224,224]],"boundaries":["OK","REVIEW","NG","ERROR"],"metrics":{"TP":1,"TN":1,"FP":1,"FN":1,"review":1,"error":1,"coverage":0.6666666666666666,"precision":0.5,"recall":0.5,"f1":0.5,"miss_rate":0.5,"false_alarm_rate":0.5},"bbox":["OK","NG","NG"],"file":["OK","REVIEW","NG","ERROR","ERROR"]}
+```
+- P02/12/13/15/17/18/20/21/22의 CPU workbook 공통 경로 Colab PASS(위 가상 테스트); 교시마다 실제 수업을 진행하거나 실제 제조 데이터를 검증한 것은 아님. P03 CPU 환경 확인 PASS; 기존 P05 T4 증거는 재사용, 새 GPU 실험 NOT_RUN.
+- GitHub Actions push [run 52707292504](https://github.com/silverbjin/vision_AI/actions/runs/52707292504), PR [run 52707320683](https://github.com/silverbjin/vision_AI/actions/runs/52707320683): 둘 다 completed/success. 각 job course-qa의 정적 계약/단위회귀/CPU workshop 단계 success. 원격 CI는 학생 repo만 수행. 실제 수업시간 리허설, 제조 데이터, Windows, 공식 시험은 CI 대상 아님.
