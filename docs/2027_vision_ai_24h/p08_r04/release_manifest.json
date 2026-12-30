@@ -21,11 +21,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "85a7747a4691162c6ad9978609afef1299364c98b1260316ce1964131faa697f",
-      "git_blob_sha": "7359d67d9bbf360c8439d4f5f8cb61a800332877",
-      "rights": "own education text or inherited approved public evidence",
+      "sha256": "2c457a2ae224f0e7605acaf91a886bf841e18b1b5143402e764f41a8431f1f1b",
+      "git_blob_sha": "e86849f66fbdc4d307d06ebf7683684e25aee92a",
+      "rights": "own education content or inherited approved public evidence",
       "scope": "candidate, no manufacturing raw or weights",
-      "review_status": "author reviewed; gates apply",
+      "review_status": "R04-R01 author reviewed; final HOLD",
       "public_candidate": true
     },
     {
@@ -53,6 +53,33 @@
       "rights": "own education text or inherited approved public evidence",
       "scope": "candidate, no manufacturing raw or weights",
       "review_status": "author reviewed; gates apply",
+      "public_candidate": true
+    },
+    {
+      "path": "audit/r01/R04_R01_EDUCATIONAL_QUALITY_KO.md",
+      "sha256": "2d917fa67c55146bff08d24156e95db44df251a8595157c9b20ce800e1066ca0",
+      "git_blob_sha": "558dbbb0c03d21e961c7463e153820e0d2bda228",
+      "rights": "own education content or inherited approved public evidence",
+      "scope": "candidate, no manufacturing raw or weights",
+      "review_status": "R04-R01 author reviewed; final HOLD",
+      "public_candidate": true
+    },
+    {
+      "path": "audit/r01/score_summary.json",
+      "sha256": "94b632d70cca0f6502256c656d9500888edd208aca638b65f4b6121467eac0ff",
+      "git_blob_sha": "d4c107be528b7e53b4a39db27e940c1671711c0a",
+      "rights": "own education content or inherited approved public evidence",
+      "scope": "candidate, no manufacturing raw or weights",
+      "review_status": "R04-R01 author reviewed; final HOLD",
+      "public_candidate": true
+    },
+    {
+      "path": "audit/r01/slide_quality_scores.csv",
+      "sha256": "8a4b4f4f039a9f995c1214ef0f9d382c52bbd3460ae9b8c6c4ed08fa724727dd",
+      "git_blob_sha": "ce278490fb03c3dd9ed55d125f91a114c578a326",
+      "rights": "own education content or inherited approved public evidence",
+      "scope": "candidate, no manufacturing raw or weights",
+      "review_status": "R04-R01 author reviewed; final HOLD",
       "public_candidate": true
     },
     {
@@ -200,6 +227,33 @@
       "public_candidate": true
     },
     {
+      "path": "qa/r01/R04_R01_STATUS_KO.md",
+      "sha256": "71754db797dd0586870a59d42b91172cd5d07d658530b47f332d939075170d6d",
+      "git_blob_sha": "68dbcc4eeb8ee001dbca3d4266ea413b42a2800d",
+      "rights": "own education content or inherited approved public evidence",
+      "scope": "candidate, no manufacturing raw or weights",
+      "review_status": "R04-R01 author reviewed; final HOLD",
+      "public_candidate": true
+    },
+    {
+      "path": "qa/r01/pptx_verification.json",
+      "sha256": "55574184193317a84cfe042d6604e34ffef561d8d3164caf5248eb94099750bb",
+      "git_blob_sha": "17eb52a60f717b65a973146c701b1c9a022a0d88",
+      "rights": "own education content or inherited approved public evidence",
+      "scope": "candidate, no manufacturing raw or weights",
+      "review_status": "R04-R01 author reviewed; final HOLD",
+      "public_candidate": true
+    },
+    {
+      "path": "qa/r01/slide_delta_applied.json",
+      "sha256": "3571e637cad37a2d0c39b9a9f3fad2937c9f3d5870b6e1ae4a2bc9a48fd19eec",
+      "git_blob_sha": "e0ec9e9c534acef3ca1332c899d51a2b2a54dc76",
+      "rights": "own education content or inherited approved public evidence",
+      "scope": "candidate, no manufacturing raw or weights",
+      "review_status": "R04-R01 author reviewed; final HOLD",
+      "public_candidate": true
+    },
+    {
       "path": "qa/simulation_browser_evidence.json",
       "sha256": "31726d4e53400cdd82a4b9d33af12adfc975949edc72f535d4028eadade82c47",
       "git_blob_sha": "aeea356051cc444f0b67e033291c75a5afcee1c5",
@@ -233,6 +287,15 @@
       "rights": "own education text or inherited approved public evidence",
       "scope": "candidate, no manufacturing raw or weights",
       "review_status": "author reviewed; gates apply",
+      "public_candidate": true
+    },
+    {
+      "path": "qa/test_r01_pptx.py",
+      "sha256": "0ec57ead35cdae0e231edff96821744b880f98c172051a8ad00c62ad56b9c740",
+      "git_blob_sha": "d46ea94fd4787e10a616bd52e19dece7bd104495",
+      "rights": "own education content or inherited approved public evidence",
+      "scope": "candidate, no manufacturing raw or weights",
+      "review_status": "R04-R01 author reviewed; final HOLD",
       "public_candidate": true
     },
     {
@@ -497,12 +560,84 @@
       "public_candidate": true
     },
     {
-      "path": "student/lectures/README.md",
-      "sha256": "a263f8503c5309977c907d215e1b8c2e60d9c0df23a4dda3069e1051bc47a03f",
-      "git_blob_sha": "23d80029f6deb205fbdba70dd7e95c2c7531aaf9",
-      "rights": "own education text or inherited approved public evidence",
+      "path": "student/lectures/P08_R04_24_PERIODS_KO.pptx",
+      "sha256": "a70e18e1cf989ecade93717dda5451cc160b53924aa59d8bf2dddc861d7773fe",
+      "git_blob_sha": "ef1d4380aa0457d3ff51921e56107f8adb91985f",
+      "rights": "own education content or inherited approved public evidence",
       "scope": "candidate, no manufacturing raw or weights",
-      "review_status": "author reviewed; gates apply",
+      "review_status": "R04-R01 author reviewed; final HOLD",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lectures/P08_R04_DAY1_KO.pptx",
+      "sha256": "c806d2d4356af49dccdc5afa5853dc170288a0e33e8984fe01b165f7b8120094",
+      "git_blob_sha": "05ffec553f032a765fb7e912bcc5d4f858d9a4c7",
+      "rights": "own education content or inherited approved public evidence",
+      "scope": "candidate, no manufacturing raw or weights",
+      "review_status": "R04-R01 author reviewed; final HOLD",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lectures/P08_R04_DAY2_KO.pptx",
+      "sha256": "f4ef01c14fd064eeb5a4a0fa885d4143753d3ba61086fdd32695cd75ad91d402",
+      "git_blob_sha": "3ff5840e0a872fbf7ea2dcd2d0e32a19f2f4cd0d",
+      "rights": "own education content or inherited approved public evidence",
+      "scope": "candidate, no manufacturing raw or weights",
+      "review_status": "R04-R01 author reviewed; final HOLD",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lectures/P08_R04_DAY3_KO.pptx",
+      "sha256": "5049f825a8b3323adfe0672bdd766279c03e34e0cf307e58d1f5ad863326358f",
+      "git_blob_sha": "0e05d3f850135893593388e40dce6460ca0b46b4",
+      "rights": "own education content or inherited approved public evidence",
+      "scope": "candidate, no manufacturing raw or weights",
+      "review_status": "R04-R01 author reviewed; final HOLD",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lectures/README.md",
+      "sha256": "f1be46663303f54d05f4f39d06b91e2da84ba91b6f52821d2561bbdc1c1828aa",
+      "git_blob_sha": "497c550fdbce136ad1268bc2f0981c62849f4712",
+      "rights": "own education content or inherited approved public evidence",
+      "scope": "candidate, no manufacturing raw or weights",
+      "review_status": "R04-R01 author reviewed; final HOLD",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lectures/build_r01.mjs",
+      "sha256": "98bb263734d3bdb11880be952650b6c9484dbe7584134777ee324574813372e5",
+      "git_blob_sha": "ab91669948bd540cdcc2db5d9a7b4315b2be8fcc",
+      "rights": "own education content or inherited approved public evidence",
+      "scope": "candidate, no manufacturing raw or weights",
+      "review_status": "R04-R01 author reviewed; final HOLD",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lectures/lecture_content_r01.json",
+      "sha256": "f34af5dd42d27b0f4efdf88af003382b87423bea467949d9b4e65fd87084e414",
+      "git_blob_sha": "e35f569be15ef3718c3fbc4d96e12697992f06fc",
+      "rights": "own education content or inherited approved public evidence",
+      "scope": "candidate, no manufacturing raw or weights",
+      "review_status": "R04-R01 author reviewed; final HOLD",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lectures/slide_manifest.json",
+      "sha256": "eadc221324ebb38a5d57f9159d9eb79e5dac0d9a3f6bcbf985bdeb3c4800164d",
+      "git_blob_sha": "4baf4fa649f278e97c34b389d79aa13495d644fd",
+      "rights": "own education content or inherited approved public evidence",
+      "scope": "candidate, no manufacturing raw or weights",
+      "review_status": "R04-R01 author reviewed; final HOLD",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lectures/visual_ledger.json",
+      "sha256": "82b3d005a74d71c03109a9ba587ac95a8e24af52a5a98ff29174c8f364b8570c",
+      "git_blob_sha": "f972a73355b1fef6f8040482fdd1a037d1f2aab8",
+      "rights": "own education content or inherited approved public evidence",
+      "scope": "candidate, no manufacturing raw or weights",
+      "review_status": "R04-R01 author reviewed; final HOLD",
       "public_candidate": true
     },
     {

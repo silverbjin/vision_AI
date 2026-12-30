@@ -1,0 +1,38 @@
+{
+  "R03": {
+    "count": 144,
+    "mean": 61.29,
+    "min": 46.67,
+    "max": 80.0,
+    "at_least_85": 0,
+    "criteria_means": {
+      "accuracy": 3.97,
+      "mechanism": 2.86,
+      "causality": 2.78,
+      "beginner": 3.34,
+      "visual": 2.4,
+      "lab": 2.6,
+      "debug": 2.54,
+      "repro": 2.76,
+      "assessment": 3.23
+    }
+  },
+  "R04-R01": {
+    "count": 144,
+    "mean": 66.94,
+    "min": 52.63,
+    "max": 80.0,
+    "at_least_85": 0,
+    "criteria_means": {
+      "accuracy": 4,
+      "mechanism": 3.29,
+      "causality": 3.24,
+      "beginner": 3.38,
+      "visual": 2.41,
+      "lab": 3.35,
+      "debug": 3.23,
+      "repro": 3.29,
+      "assessment": 4
+    }
+  }
+}

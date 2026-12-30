@@ -1,0 +1,154 @@
+{
+  "date_kst": "2026-12-31",
+  "files": [
+    {
+      "file": "P08_R04_24_PERIODS_KO.pptx",
+      "slides": 145,
+      "sha256": "a70e18e1cf989ecade93717dda5451cc160b53924aa59d8bf2dddc861d7773fe",
+      "blob": "ef1d4380aa0457d3ff51921e56107f8adb91985f",
+      "package": {
+        "chart_count": 0,
+        "claim_boundary": "Structural package checks only; no slide text, notes, formulas, chart values, or native PowerPoint execution were inspected.",
+        "finding_count": 0,
+        "findings": [],
+        "notes_parts_skipped": 145,
+        "relationship_part_count": 300,
+        "slide_count": 145,
+        "status": "pass"
+      },
+      "geometry": {
+        "finding_count": 0,
+        "findings": [],
+        "slide_count": 145,
+        "slide_size_in": [
+          13.3333,
+          7.5
+        ],
+        "speaker_notes_slides_checked": 145,
+        "warning_count": 0,
+        "warnings": []
+      },
+      "reopen": "PASS"
+    },
+    {
+      "file": "P08_R04_DAY1_KO.pptx",
+      "slides": 49,
+      "sha256": "c806d2d4356af49dccdc5afa5853dc170288a0e33e8984fe01b165f7b8120094",
+      "blob": "05ffec553f032a765fb7e912bcc5d4f858d9a4c7",
+      "package": {
+        "chart_count": 0,
+        "claim_boundary": "Structural package checks only; no slide text, notes, formulas, chart values, or native PowerPoint execution were inspected.",
+        "finding_count": 0,
+        "findings": [],
+        "notes_parts_skipped": 49,
+        "relationship_part_count": 108,
+        "slide_count": 49,
+        "status": "pass"
+      },
+      "geometry": {
+        "finding_count": 0,
+        "findings": [],
+        "slide_count": 49,
+        "slide_size_in": [
+          13.3333,
+          7.5
+        ],
+        "speaker_notes_slides_checked": 49,
+        "warning_count": 0,
+        "warnings": []
+      },
+      "reopen": "PASS"
+    },
+    {
+      "file": "P08_R04_DAY2_KO.pptx",
+      "slides": 49,
+      "sha256": "f4ef01c14fd064eeb5a4a0fa885d4143753d3ba61086fdd32695cd75ad91d402",
+      "blob": "3ff5840e0a872fbf7ea2dcd2d0e32a19f2f4cd0d",
+      "package": {
+        "chart_count": 0,
+        "claim_boundary": "Structural package checks only; no slide text, notes, formulas, chart values, or native PowerPoint execution were inspected.",
+        "finding_count": 0,
+        "findings": [],
+        "notes_parts_skipped": 49,
+        "relationship_part_count": 108,
+        "slide_count": 49,
+        "status": "pass"
+      },
+      "geometry": {
+        "finding_count": 0,
+        "findings": [],
+        "slide_count": 49,
+        "slide_size_in": [
+          13.3333,
+          7.5
+        ],
+        "speaker_notes_slides_checked": 49,
+        "warning_count": 0,
+        "warnings": []
+      },
+      "reopen": "PASS"
+    },
+    {
+      "file": "P08_R04_DAY3_KO.pptx",
+      "slides": 49,
+      "sha256": "5049f825a8b3323adfe0672bdd766279c03e34e0cf307e58d1f5ad863326358f",
+      "blob": "0e05d3f850135893593388e40dce6460ca0b46b4",
+      "package": {
+        "chart_count": 0,
+        "claim_boundary": "Structural package checks only; no slide text, notes, formulas, chart values, or native PowerPoint execution were inspected.",
+        "finding_count": 0,
+        "findings": [],
+        "notes_parts_skipped": 49,
+        "relationship_part_count": 108,
+        "slide_count": 49,
+        "status": "pass"
+      },
+      "geometry": {
+        "finding_count": 0,
+        "findings": [],
+        "slide_count": 49,
+        "slide_size_in": [
+          13.3333,
+          7.5
+        ],
+        "speaker_notes_slides_checked": 49,
+        "warning_count": 0,
+        "warnings": []
+      },
+      "reopen": "PASS"
+    }
+  ],
+  "original_blob_match": {
+    "P08_R03_DAY3_KO.pptx": "f01cc004936460570e4ef3572628d97b268c910e",
+    "P08_R03_DAY1_KO.pptx": "e15bdb3bc0d23d4f4b9830695a604edc0db1dcf7",
+    "P08_R03_DAY2_KO.pptx": "e2aa1dfaa42d7b23e1f07cc3840d8da4f2579552",
+    "P08_R03_24_PERIODS_KO.pptx": "0b707cc72097724fcbdf022e9448faa2e1d4170b"
+  },
+  "original_blob_check": "PASS",
+  "slide_id_match": 144,
+  "day_body_text_match": 144,
+  "day_body_render_pixel_match": 144,
+  "render_count": 292,
+  "render_dimensions": "1280×720",
+  "integration_cover": 1,
+  "day_covers": 3,
+  "content_delta_count": 96,
+  "trace_count": 17,
+  "contact_sheet_review": "PASS — all integrated slides thumbnail review (145)",
+  "full_size_sample_slides": [
+    4,
+    22,
+    28,
+    40,
+    58,
+    118,
+    130,
+    133,
+    136,
+    142
+  ],
+  "full_size_all": "NOT_RUN",
+  "native_powerpoint": "NOT_RUN",
+  "classroom": "NOT_RUN",
+  "acceptance": "HOLD"
+}

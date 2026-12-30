@@ -4,3 +4,6 @@
 검수: Python 3, Node. `python -m unittest discover -s qa -p 'test_*.py'`, `node qa/test_simulation_model.mjs`, `python qa/validate_r04.py --stage I`. Strict release는 현재 gate 때문에 실패해야 정상. 
 
 브라우저 실제 GitHub Actions 증거: [SIM01~18](qa/simulation_browser_evidence.json).
+
+## R04-R01 후속 검토 (2026-12-31 KST)
+위 문장은 초기 검수 이력이며 변경하지 않는다. 후속 작업에서 [145장 교육 품질 진단](audit/r01/R04_R01_EDUCATIONAL_QUALITY_KO.md)과 [실제 PPTX 4개](student/lectures/README.md)를 작성. [별도 검수 상태](qa/r01/R04_R01_STATUS_KO.md) · [실행 증거](qa/r01/pptx_verification.json). 최종 HOLD 및 원래 gate 원장 보존.
