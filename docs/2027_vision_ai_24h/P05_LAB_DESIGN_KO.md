@@ -31,3 +31,8 @@ v0 manifest: relative_path,label,group_id,split,sha256. group_id는 제품/촬�
 M0/M1은 같은 사전학습 초기값, seed, batch, epoch, optimizer, 전처리, split을 사용하며 LR만 변경. 설계 기본값 224px, batch 32, epoch 5, AdamW, LR 0.001→0.0003 (실측 전 제안). M2는 M1 설정으로 v1 학습. 모델별 val 최적 checkpoint, test 개봉 전 선택/threshold 고정. 시간은 CUDA synchronize 포함 wall clock, 준비 시간 별도. M0 20분/M1 15분 목표.
 검사 엔진: RGB→공식 normalize→softmax NG 확률→하한 미만 OK, 상한 이상 NG, 사이 REVIEW; 잘못된 입력/모델 실패 ERROR. 임계값은 val에서 정하고 동결. REVIEW/ERROR 별도 집계 및 coverage 보고. TP/FP/FN/TN 및 precision/recall/F1, 미검률·오검률, 분모 0 N/A. 파일 처리량은 웹캠 FPS가 아님.
 학생용: 실행 notebook, 한국어 단계별 가이드, 빈칸·예측·결과 기록. 강사용: 정답·예비 로그·checkpoint는 별도 비공개 보관, 공개 repo에 정답/권리 미확인 자산 금지. AI: 요구→예측→생성→코드 읽기→테스트→수정→근거 설명; 개인 최소 1회 재실행. GPU 부족 시 승인 예비 결과 분석, 실제 학습으로 표시 금지.
+
+
+
+## R02 구현 연결
+E01~24 기존 표를 유지. E02/E15: core.manifest/fixed_test. E03~10/E16~19: train.py 및 actual_colab.ipynb (권리 승인 후); synthetic_colab.ipynb는 독립 합성 S0/S1 대안으로만 활용. E11~14: 학생 가이드의 라벨/전처리 기록. E20: 자체 bbox_rule과 test_core (실제 BOLTS 미실행). E21~22: core.inspect_file 및 실제용 notebook의 이미지·판정 표시, Windows adapter는 설계만. E23~24: 학생·AI 가이드 및 강사 운영 가이드. 상세 실습은 [학생 가이드](p05_lab/student/GUIDE_KO.md), [강사 운영](p05_lab/instructor/OPERATIONS_KO.md). 시험 정답과 실제 예비 checkpoint는 공개하지 않음.
