@@ -14,3 +14,9 @@
 | Windows 실제 실행 | NOT_RUN(제외) | 사용자 확정 |
 | 최종 P06 공식 인수 | HOLD | 기관 회신 및 공식 시험 확정, P05 인수 별도 |
 기관 확인 후 변경점만 검수한다. 내부 초안은 학교 제출 확정안이 아니다. P07은 조건부 계획 준비 가능, P05/P06 HOLD 해제 없이 최종 교육 배포 및 공식 시험 확정 금지.
+
+## 게시 검수
+- P06 신규 10개 및 작업 지시문 갱신 1개, 총 11개 내용 재조회 원문 일치 11/11 PASS.
+- P04_SESSION_PLAN, P04_NCS_TRACEABILITY, P05_LAB_DESIGN, P05_EXECUTION_EVIDENCE, P05_ACCEPTANCE_REPORT의 blob SHA 비교 5/5 일치 PASS.
+- 비공개 문항 후보 W01/W02 각 4개 및 재평가 후보 각 4개, 가상 지표 산술 2 사례 재계산 일치 PASS(교육용 가정). 공식 시험 모의 시행 NOT_RUN.
+- PR #6은 P05 브랜치를 base로 둔 stacked draft: https://github.com/silverbjin/vision_AI/pull/6. main 미병합 및 P05 PR #5 유지.
