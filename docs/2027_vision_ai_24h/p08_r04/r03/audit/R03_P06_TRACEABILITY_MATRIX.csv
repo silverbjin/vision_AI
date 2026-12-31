@@ -8,7 +8,7 @@ P06,N4,E06,P06-S01..S06,SIM10,LAB13,R03 M01..M18 (관련 항목 선택),50,곡�
 P07,N3,E07,P07-S01..S06,SIM08,LAB11,R03 M01..M18 (관련 항목 선택),50,일반 모델 최적 LR 결론 불가
 P08,N4,E08,P08-S01..S06,SIM09,LAB14,R03 M01..M18 (관련 항목 선택),50,"임시 자체 가중치만 생성, 외부 권리 미해제"
 P09,N4,E09,P09-S01..S06,SIM08,LAB11,R03 M01..M18 (관련 항목 선택),50,M1 제조 모델 미실행
-P10,N4,E10,P10-S01..S06,SIM14,LAB18,R03 M01..M18 (관련 항목 선택),30,공식 W01 기준 HOLD
+P10,N4,E10,P10-S01..S06,SIM14,LAB18,R03 M01..M18 (관련 항목 선택),50 (30 + 20 general review; institutional assessment HOLD),공식 W01 기준 HOLD
 P11,-,E11,P11-S01..S06,SIM18,LAB01,R03 M01..M18 (관련 항목 선택),50,실물 촬영 및 domain 성능 미실측
 P12,-,E12,P12-S01..S06,SIM22,LAB16,R03 M01..M18 (관련 항목 선택),50,라벨 기준은 승인 필요
 P13,-,E13,P13-S01..S06,SIM02,LAB02,R03 M01..M18 (관련 항목 선택),50,"정규화 .5는 교육용, pretrained 공식 transform 별도"
@@ -22,4 +22,4 @@ P20,-,E20,P20-S01..S06,SIM20,LAB17,R03 M01..M18 (관련 항목 선택),50,TorchV
 P21,-,E21,P21-S01..S06,SIM17,LAB18,R03 M01..M18 (관련 항목 선택),50,실제 제조 파일 검사 NOT_RUN
 P22,-,E22,P22-S01..S06,SIM21,LAB18,R03 M01..M18 (관련 항목 선택),50,웹캠·Windows 실행 NOT_RUN
 P23,-,E23,P23-S01..S06,SIM18,LAB16,R03 M01..M18 (관련 항목 선택),50,교육용 가상 데이터만
-P24,-,E24,P24-S01..S06,SIM17,LAB18,R03 M01..M18 (관련 항목 선택),30,W02 공식 문항·합격 기준 HOLD
+P24,-,E24,P24-S01..S06,SIM17,LAB18,R03 M01..M18 (관련 항목 선택),50 (30 + 20 general review; institutional assessment HOLD),W02 공식 문항·합격 기준 HOLD

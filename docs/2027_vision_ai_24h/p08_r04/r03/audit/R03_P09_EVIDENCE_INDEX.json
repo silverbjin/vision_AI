@@ -1,0 +1,16 @@
+{
+  "baseline": "77db7ac6ce271d2ecf548ea5366b5fb2593e3ee4",
+  "candidate_execution_sha": "9f37c4386155be49c578bfea1eade46229191da2",
+  "pilot_run": 52904843461,
+  "pilot_job": 163788062709,
+  "full_run": 52905680271,
+  "cpu_job": 163790785715,
+  "browser_job": 163790785281,
+  "cpu_artifact": 18305427309,
+  "browser_artifact": 18305976287,
+  "local_report": "qa/R03_P01_P03_P05_CI_EXECUTION.json",
+  "render_report": "qa/R03_P07_RENDERING_QA.json",
+  "score_report": "qa/R03_P07_EDUCATIONAL_QA_KO.md",
+  "rehearsal_report": "rehearsal/R03_P08_TIME_MATRIX.csv",
+  "private_package": "separate user Library; not in public candidate"
+}

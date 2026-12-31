@@ -1,0 +1,2 @@
+# 회귀 검수
+CPU PR run 52905680271: LAB 18/18, M01~18 정상/오류 검출/복구 18/18. Chromium: 24 기준·변형·복원 + 23 직접 SIM 및 단계 앞뒤 + autoplay, export/reset, keyboard PASS; network = 0, pageerrors = 0 (검사 assert). R02 계산 모델 byte-identical (모델 해시 원장). PPTX 145+49*3 재열기/292 render/144 본문 텍스트 및 픽셀 일치, 도형 경계 이탈 0; 파일럿 8장 축소 검토, 전체 원본 크기/PowerPoint NOT_RUN. R02 release manifest 동일 Git blob 8560422118b1bb2db44f19e34d9aa35932e14850; baseline 대비 R02 변경 파일 0. 실제 제조 학습/기존 유효성 게이트 불변.
