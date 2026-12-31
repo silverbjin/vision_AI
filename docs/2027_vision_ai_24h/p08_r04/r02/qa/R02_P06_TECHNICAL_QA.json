@@ -1,0 +1,579 @@
+{
+  "scope": "concept model only",
+  "checks": [
+    {
+      "period": "P01",
+      "case": "X01",
+      "evidence": "E01",
+      "baseline_status": "PASS",
+      "mutation_status": "PASS",
+      "restore_status": "PASS",
+      "parity": "PASS",
+      "baseline": {
+        "status": "PASS",
+        "observed": [
+          1,
+          0
+        ],
+        "required": [
+          1,
+          1
+        ],
+        "decision": "NG"
+      },
+      "changed_status": "PASS",
+      "cpu_ms": 0.0349,
+      "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+    },
+    {
+      "period": "P02",
+      "case": "X02",
+      "evidence": "E02",
+      "baseline_status": "PASS",
+      "mutation_status": "PASS",
+      "restore_status": "PASS",
+      "parity": "PASS",
+      "baseline": {
+        "status": "PASS",
+        "groups": [
+          [
+            "A",
+            "train"
+          ],
+          [
+            "B",
+            "val"
+          ],
+          [
+            "C",
+            "test"
+          ]
+        ],
+        "valid": true
+      },
+      "changed_status": "PASS",
+      "cpu_ms": 0.0098,
+      "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+    },
+    {
+      "period": "P03",
+      "case": "X03",
+      "evidence": "E03",
+      "baseline_status": "PASS",
+      "mutation_status": "PASS",
+      "restore_status": "PASS",
+      "parity": "PASS",
+      "baseline": {
+        "status": "PASS",
+        "input": [
+          200,
+          80,
+          30
+        ],
+        "chw": [
+          200,
+          80,
+          30
+        ],
+        "shape": [
+          3,
+          1,
+          1
+        ]
+      },
+      "changed_status": "PASS",
+      "cpu_ms": 0.0099,
+      "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+    },
+    {
+      "period": "P04",
+      "case": "X04",
+      "evidence": "E04",
+      "baseline_status": "PASS",
+      "mutation_status": "PASS",
+      "restore_status": "PASS",
+      "parity": "PASS",
+      "baseline": {
+        "status": "PASS",
+        "input": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            7,
+            8,
+            9
+          ]
+        ],
+        "output": [
+          [
+            12,
+            16
+          ],
+          [
+            24,
+            28
+          ]
+        ]
+      },
+      "changed_status": "PASS",
+      "cpu_ms": 0.0175,
+      "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+    },
+    {
+      "period": "P05",
+      "case": "X05",
+      "evidence": "E05",
+      "baseline_status": "PASS",
+      "mutation_status": "PASS",
+      "restore_status": "PASS",
+      "parity": "PASS",
+      "baseline": {
+        "status": "PASS",
+        "logits": [
+          0,
+          0
+        ],
+        "probability": 0.5,
+        "loss": 0.6931471805599453,
+        "gradient": -1.0,
+        "w_next": 0.1,
+        "loss_next": 0.5981388693815918
+      },
+      "changed_status": "PASS",
+      "cpu_ms": 0.0555,
+      "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+    },
+    {
+      "period": "P06",
+      "case": "X06",
+      "evidence": "E06",
+      "baseline_status": "PASS",
+      "mutation_status": "PASS",
+      "restore_status": "PASS",
+      "parity": "PASS",
+      "baseline": {
+        "status": "PASS",
+        "train": 0.2,
+        "val": 0.25,
+        "scope": "가상 곡선"
+      },
+      "changed_status": "PASS",
+      "cpu_ms": 0.0063,
+      "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+    },
+    {
+      "period": "P07",
+      "case": "X07",
+      "evidence": "E07",
+      "baseline_status": "PASS",
+      "mutation_status": "PASS",
+      "restore_status": "PASS",
+      "parity": "PASS",
+      "baseline": {
+        "status": "PASS",
+        "x": 3.2,
+        "loss": 10.240000000000002,
+        "trajectory": [
+          4,
+          3.2
+        ]
+      },
+      "changed_status": "PASS",
+      "cpu_ms": 0.009,
+      "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+    },
+    {
+      "period": "P08",
+      "case": "X08",
+      "evidence": "E08",
+      "baseline_status": "PASS",
+      "mutation_status": "PASS",
+      "restore_status": "PASS",
+      "parity": "PASS",
+      "baseline": {
+        "status": "PASS",
+        "updated": 2,
+        "delta": 0
+      },
+      "changed_status": "PASS",
+      "cpu_ms": 0.0058,
+      "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+    },
+    {
+      "period": "P09",
+      "case": "X09",
+      "evidence": "E09",
+      "baseline_status": "PASS",
+      "mutation_status": "PASS",
+      "restore_status": "PASS",
+      "parity": "PASS",
+      "baseline": {
+        "status": "PASS",
+        "x": 2.56,
+        "loss": 6.5536,
+        "trajectory": [
+          4,
+          3.2,
+          2.56
+        ]
+      },
+      "changed_status": "PASS",
+      "cpu_ms": 0.007,
+      "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+    },
+    {
+      "period": "P10",
+      "case": "X10",
+      "evidence": "E10",
+      "baseline_status": "PASS",
+      "mutation_status": "PASS",
+      "restore_status": "PASS",
+      "parity": "PASS",
+      "baseline": {
+        "status": "PASS",
+        "decision": "NG",
+        "score": 0.6,
+        "lo": 0.4,
+        "hi": 0.6,
+        "scope": "R04 가상 정책; P05는 lo<hi"
+      },
+      "changed_status": "PASS",
+      "cpu_ms": 0.0089,
+      "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+    },
+    {
+      "period": "P11",
+      "case": "X11",
+      "evidence": "E11",
+      "baseline_status": "PASS",
+      "mutation_status": "PASS",
+      "restore_status": "PASS",
+      "parity": "PASS",
+      "baseline": {
+        "status": "PASS",
+        "scores": [
+          0.30000000000000004,
+          0.4,
+          1,
+          1
+        ],
+        "scope": "가상 점수, 모델 추론 아님"
+      },
+      "changed_status": "PASS",
+      "cpu_ms": 0.0135,
+      "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+    },
+    {
+      "period": "P12",
+      "case": "X12",
+      "evidence": "E12",
+      "baseline_status": "PASS",
+      "mutation_status": "PASS",
+      "restore_status": "PASS",
+      "parity": "PASS",
+      "baseline": {
+        "status": "PASS",
+        "class_map": [
+          "OK",
+          "NG"
+        ],
+        "decoded": "NG",
+        "contract_valid": true
+      },
+      "changed_status": "PASS",
+      "cpu_ms": 0.0069,
+      "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+    },
+    {
+      "period": "P13",
+      "case": "X13",
+      "evidence": "E13",
+      "baseline_status": "PASS",
+      "mutation_status": "PASS",
+      "restore_status": "PASS",
+      "parity": "PASS",
+      "baseline": {
+        "status": "PASS",
+        "scaled": 0.5019607843137255,
+        "normalized": 0.0039215686274509665
+      },
+      "changed_status": "ERROR",
+      "cpu_ms": 0.0091,
+      "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+    },
+    {
+      "period": "P14",
+      "case": "X14",
+      "evidence": "E14",
+      "baseline_status": "PASS",
+      "mutation_status": "PASS",
+      "restore_status": "PASS",
+      "parity": "PASS",
+      "baseline": {
+        "status": "PASS",
+        "output": 3,
+        "scope": "수평 반전 좌표"
+      },
+      "changed_status": "PASS",
+      "cpu_ms": 0.006,
+      "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+    },
+    {
+      "period": "P15",
+      "case": "X15",
+      "evidence": "E15",
+      "baseline_status": "PASS",
+      "mutation_status": "PASS",
+      "restore_status": "PASS",
+      "parity": "PASS",
+      "baseline": {
+        "status": "PASS",
+        "v0": [
+          "T1",
+          "groupT",
+          "NG",
+          "hash_demo_1"
+        ],
+        "v1": [
+          "T1",
+          "groupT",
+          "NG",
+          "hash_demo_1"
+        ],
+        "valid": true
+      },
+      "changed_status": "PASS",
+      "cpu_ms": 0.0091,
+      "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+    },
+    {
+      "period": "P16",
+      "case": "X16",
+      "evidence": "E16",
+      "baseline_status": "PASS",
+      "mutation_status": "PASS",
+      "restore_status": "PASS",
+      "parity": "PASS",
+      "baseline": {
+        "status": "PASS",
+        "output": 0,
+        "scope": "수평 반전 좌표"
+      },
+      "changed_status": "PASS",
+      "cpu_ms": 0.0046,
+      "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+    },
+    {
+      "period": "P17",
+      "case": "X17",
+      "evidence": "E17",
+      "baseline_status": "PASS",
+      "mutation_status": "PASS",
+      "restore_status": "PASS",
+      "parity": "PASS",
+      "baseline": {
+        "status": "PASS",
+        "counts": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "coverage": 0.6666666666666666,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5,
+        "review": 1,
+        "error": 1
+      },
+      "changed_status": "PASS",
+      "cpu_ms": 0.0155,
+      "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+    },
+    {
+      "period": "P18",
+      "case": "X18",
+      "evidence": "E18",
+      "baseline_status": "PASS",
+      "mutation_status": "PASS",
+      "restore_status": "PASS",
+      "parity": "PASS",
+      "baseline": {
+        "status": "PASS",
+        "decision": "OK",
+        "score": 0.2,
+        "lo": 0.4,
+        "hi": 0.6,
+        "scope": "R04 가상 정책; P05는 lo<hi"
+      },
+      "changed_status": "ERROR",
+      "cpu_ms": 0.0068,
+      "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+    },
+    {
+      "period": "P19",
+      "case": "X19",
+      "evidence": "E19",
+      "baseline_status": "PASS",
+      "mutation_status": "PASS",
+      "restore_status": "PASS",
+      "parity": "PASS",
+      "baseline": {
+        "status": "PASS",
+        "counts": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "coverage": 0.0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "review": 16,
+        "error": 0
+      },
+      "changed_status": "PASS",
+      "cpu_ms": 0.0108,
+      "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+    },
+    {
+      "period": "P20",
+      "case": "X20",
+      "evidence": "E20",
+      "baseline_status": "PASS",
+      "mutation_status": "PASS",
+      "restore_status": "PASS",
+      "parity": "PASS",
+      "baseline": {
+        "status": "PASS",
+        "observed": [
+          1,
+          0
+        ],
+        "required": [
+          1,
+          1
+        ],
+        "decision": "NG"
+      },
+      "changed_status": "PASS",
+      "cpu_ms": 0.0089,
+      "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+    },
+    {
+      "period": "P21",
+      "case": "X21",
+      "evidence": "E21",
+      "baseline_status": "PASS",
+      "mutation_status": "PASS",
+      "restore_status": "PASS",
+      "parity": "PASS",
+      "baseline": {
+        "status": "PASS",
+        "pipeline": [
+          "decode",
+          "preprocess",
+          "score",
+          "policy"
+        ],
+        "decision": "OK"
+      },
+      "changed_status": "ERROR",
+      "cpu_ms": 0.0061,
+      "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+    },
+    {
+      "period": "P22",
+      "case": "X22",
+      "evidence": "E22",
+      "baseline_status": "PASS",
+      "mutation_status": "PASS",
+      "restore_status": "PASS",
+      "parity": "PASS",
+      "baseline": {
+        "status": "PASS",
+        "stages_ms": [
+          20,
+          10,
+          40,
+          10,
+          20
+        ],
+        "total_ms": 100,
+        "fps": 10.0,
+        "decision": "REVIEW"
+      },
+      "changed_status": "PASS",
+      "cpu_ms": 0.011,
+      "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+    },
+    {
+      "period": "P23",
+      "case": "X23",
+      "evidence": "E23",
+      "baseline_status": "PASS",
+      "mutation_status": "PASS",
+      "restore_status": "PASS",
+      "parity": "PASS",
+      "baseline": {
+        "status": "PASS",
+        "scores": [
+          0,
+          0.30000000000000004,
+          0.7000000000000001,
+          1
+        ],
+        "scope": "가상 점수, 모델 추론 아님"
+      },
+      "changed_status": "PASS",
+      "cpu_ms": 0.0107,
+      "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+    },
+    {
+      "period": "P24",
+      "case": "X24",
+      "evidence": "E24",
+      "baseline_status": "PASS",
+      "mutation_status": "PASS",
+      "restore_status": "PASS",
+      "parity": "PASS",
+      "baseline": {
+        "status": "PASS",
+        "pipeline": [
+          "decode",
+          "preprocess",
+          "score",
+          "policy"
+        ],
+        "decision": "REVIEW"
+      },
+      "changed_status": "PASS",
+      "cpu_ms": 0.0046,
+      "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+    }
+  ],
+  "finite_difference": {
+    "numerical": -1.000000000001,
+    "analytic": -1,
+    "status": "PASS"
+  },
+  "browser": "NOT_RUN",
+  "torch": "NOT_RUN"
+}

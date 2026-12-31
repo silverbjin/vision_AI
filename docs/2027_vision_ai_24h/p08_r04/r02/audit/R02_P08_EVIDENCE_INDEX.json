@@ -1,0 +1,17 @@
+{
+  "scope": "student candidate evidence; baseline immutable; no right-unconfirmed assets",
+  "P00": "audit/R02_P00_BASELINE_REPORT_KO.md",
+  "P01": "qa/R02_P01_PILOT_QA_KO.md",
+  "P02": "R02_P02_MECHANISM_GUIDE_KO.md",
+  "P03": "qa/R02_P06_TECHNICAL_QA.json",
+  "P04": "student/workbooks/R02_MUTATION_WORKBOOK_KO.md",
+  "P05": "audit/R02_P05_TRACEABILITY_MATRIX.csv",
+  "P06": [
+    "qa/R02_P06_EDUCATIONAL_QA_KO.md",
+    "qa/R02_P06_RENDERING_QA.json",
+    "qa/R02_P06_REGRESSION_REPORT_KO.md"
+  ],
+  "P07": "rehearsal/R02_P07_REHEARSAL_REPORT_KO.md",
+  "P08": "audit/R02_P08_GATE_REGISTER.json",
+  "browser_ci": "GitHub workflow artifact R02_P03_BROWSER_EVIDENCE.json, pending"
+}

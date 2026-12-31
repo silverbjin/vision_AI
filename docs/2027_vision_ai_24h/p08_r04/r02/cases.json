@@ -1,0 +1,555 @@
+[
+  {
+    "period": "P01",
+    "evidence": "E01",
+    "case": "X01",
+    "sim": "SIM20",
+    "params": {
+      "bolt": 0.9,
+      "nut": 0.3,
+      "threshold": 0.5
+    },
+    "change": {
+      "nut": 0.8
+    },
+    "observe": "decision",
+    "worked_expected": "NG",
+    "mechanism": "부품별 confidence는 탐지 후보의 점수다. 제조 기준은 통과한 Bolt/Nut의 요구 수량을 별도로 대조한다.",
+    "hand": "0.9≥0.5, 0.3<0.5; 관측 (1,0), 요구 (1,1)",
+    "diagnosis": "누락: threshold 변경 전 클래스와 실제 누락 여부를 확인",
+    "application": "조립 누락은 위치·클래스·수량이 필요하다",
+    "task": "Nut 신뢰도만 변경하고 요구수량 판정을 비교",
+    "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+  },
+  {
+    "period": "P02",
+    "evidence": "E02",
+    "case": "X02",
+    "sim": "SIM11",
+    "params": {
+      "leak": 0
+    },
+    "change": {
+      "leak": 1
+    },
+    "observe": "valid",
+    "worked_expected": true,
+    "mechanism": "한 제품의 여러 사진은 동일 독립 그룹으로 묶고, train/val/test 간 그룹 교집합을 금지한다.",
+    "hand": "train A, val B, test C; 교집합 ∅",
+    "diagnosis": "파일 hash만 일치/불일치로 물리 그룹을 판단할 수 없다",
+    "application": "제품 ID와 촬영 세션의 계보를 기록",
+    "task": "leak=1에서 어느 split이 충돌하는지 찾기",
+    "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+  },
+  {
+    "period": "P03",
+    "evidence": "E03",
+    "case": "X03",
+    "sim": "SIM01",
+    "params": {
+      "r": 200,
+      "g": 80,
+      "b": 30,
+      "swap": 0
+    },
+    "change": {
+      "swap": 1
+    },
+    "observe": "chw",
+    "worked_expected": [
+      200,
+      80,
+      30
+    ],
+    "mechanism": "RGB/BGR 순서와 HWC→CHW 축 변환은 별개다. 1픽셀 가상 입력에서 채널 축을 먼저 확인한다.",
+    "hand": "HWC (1,1,3): [200,80,30]; CHW (3,1,1)",
+    "diagnosis": "shape가 같아도 R/B가 바뀌면 의미가 바뀐다",
+    "application": "OpenCV 프레임을 RGB로 변환 후 학습 전처리와 일치",
+    "task": "swap 한 번으로 채널 오류 재현",
+    "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+  },
+  {
+    "period": "P04",
+    "evidence": "E04",
+    "case": "X04",
+    "sim": "SIM03",
+    "params": {
+      "stride": 1,
+      "kernel": 1
+    },
+    "change": {
+      "stride": 2
+    },
+    "observe": "output",
+    "worked_expected": [
+      [
+        12,
+        16
+      ],
+      [
+        24,
+        28
+      ]
+    ],
+    "mechanism": "공간 필터는 국소 영역의 가중합을 반복한다. depthwise는 채널마다 공간 필터, pointwise 1×1은 채널 결합이다.",
+    "hand": "3×3 입력, 2×2 all-one, 첫 창 1+2+4+5=12; 출력 2×2",
+    "diagnosis": "stride 변경은 출력 크기를 바꾼다; freeze와 BN mode는 별도",
+    "application": "MobileNetV3 전이학습에서 특징과 새 head를 구분",
+    "task": "stride=2에서 feature map 크기 예측; SIM05/09 심화",
+    "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+  },
+  {
+    "period": "P05",
+    "evidence": "E05",
+    "case": "X05",
+    "sim": "SIM19",
+    "params": {
+      "x": 2,
+      "w": 0,
+      "y": 1,
+      "lr": 0.1
+    },
+    "change": {
+      "lr": 1
+    },
+    "observe": "w_next",
+    "worked_expected": 0.1,
+    "mechanism": "두 logits [0,w·x]에서 softmax 정답 확률로 CE를 결정한다. grad=(p−y)x, SGD가 w를 갱신한다.",
+    "hand": "z=0; p=.5; L=ln2≈.693; grad=−1; w′=.1",
+    "diagnosis": "zero_grad 생략 시 gradient 누적; loss 감소는 검증 성능과 별개",
+    "application": "실제 PyTorch는 logits를 CE에 직접 입력; 코드 예시는 CPU 수치 모형",
+    "task": "LR만 변경해 다음 손실 관측; 갱신 전후 비교",
+    "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+  },
+  {
+    "period": "P06",
+    "evidence": "E06",
+    "case": "X06",
+    "sim": "SIM10",
+    "params": {
+      "epoch": 4
+    },
+    "change": {
+      "epoch": 12
+    },
+    "observe": "val",
+    "worked_expected": 0.25,
+    "mechanism": "가상 train loss는 감소하면서 val loss가 증가할 수 있다. 차이는 일반화 실패의 가설이지 원인 확정이 아니다.",
+    "hand": "train=1/5=.2; val=.25+.06·|4−4|=.25",
+    "diagnosis": "동일 split, 평가 모드, 라벨 확인 후 원인을 가설로 기록",
+    "application": "checkpoint는 val에서 선택하고 test를 격리",
+    "task": "epoch 12와 비교하고 과적합 가능성 기록",
+    "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+  },
+  {
+    "period": "P07",
+    "evidence": "E07",
+    "case": "X07",
+    "sim": "SIM08",
+    "params": {
+      "x": 4,
+      "lr": 0.1,
+      "n": 1
+    },
+    "change": {
+      "lr": 1.2
+    },
+    "observe": "x",
+    "worked_expected": 3.2,
+    "mechanism": "학습률은 기울기 반대 방향 갱신의 크기다. L=x²의 경우 x′=(1−2lr)x.",
+    "hand": "4−.1×8=3.2; loss=10.24",
+    "diagnosis": "LR>1이면 절댓값이 커지는 단순 예제; CNN에 일반화 금지",
+    "application": "M0/M1은 한 설정만 변경하고 동일 초기 조건 사용",
+    "task": "같은 초기 x와 step에서 lr 1.2의 부호·크기 관찰",
+    "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+  },
+  {
+    "period": "P08",
+    "evidence": "E08",
+    "case": "X08",
+    "sim": "SIM09",
+    "params": {
+      "w": 2,
+      "g": 3,
+      "lr": 0.1,
+      "freeze": 1
+    },
+    "change": {
+      "freeze": 0
+    },
+    "observe": "updated",
+    "worked_expected": 2,
+    "mechanism": "동결은 파라미터 갱신을 막는다. BatchNorm running stats는 train/eval 모드에 별도로 의존한다.",
+    "hand": "freeze=1 → w′=2; 해제 시 w−lr·g",
+    "diagnosis": "같은 파일 이름이 동일 checkpoint를 뜻하지 않는다",
+    "application": "초기 checkpoint 해시, class map, 설정과 모드 기록",
+    "task": "freeze만 해제 후 차이를 기록; BN 상태 별도 설명",
+    "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+  },
+  {
+    "period": "P09",
+    "evidence": "E09",
+    "case": "X09",
+    "sim": "SIM08",
+    "params": {
+      "x": 4,
+      "lr": 0.1,
+      "n": 2
+    },
+    "change": {
+      "lr": 0.5
+    },
+    "observe": "x",
+    "worked_expected": 2.56,
+    "mechanism": "다른 학습률의 효과를 비교하려면 시작값, 반복 수, 데이터, 평가 기준을 고정한다.",
+    "hand": "4→3.2→2.56; 2회 업데이트",
+    "diagnosis": "시간과 성능의 차이만으로 특정 원인 확정 불가",
+    "application": "기존 S0/S1 합성 관측은 실제 M1과 분리",
+    "task": "lr=.5로 변경하고 동일 반복 비교",
+    "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+  },
+  {
+    "period": "P10",
+    "evidence": "E10",
+    "case": "X10",
+    "sim": "SIM14",
+    "params": {
+      "score": 0.6,
+      "lo": 0.4,
+      "hi": 0.6,
+      "invalid": 0
+    },
+    "change": {
+      "score": 0.59
+    },
+    "observe": "decision",
+    "worked_expected": "NG",
+    "mechanism": "val에서 lo/hi를 선택하고 test 전에 policy를 동결한다. 가상 정책은 경계 hi부터 NG다.",
+    "hand": "score=.60≥hi=.60; NG",
+    "diagnosis": "test로 임계값을 수정하면 독립 평가가 소진된다",
+    "application": "P05 실코드는 lo<hi; W01 공식 평가 HOLD",
+    "task": "score=.59 경계 비교 후 동결 필요성 설명",
+    "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+  },
+  {
+    "period": "P11",
+    "evidence": "E11",
+    "case": "X11",
+    "sim": "SIM18",
+    "params": {
+      "shift": 0.2,
+      "noise": 0
+    },
+    "change": {
+      "shift": 0
+    },
+    "observe": "scores",
+    "worked_expected": [
+      0.3,
+      0.4,
+      1,
+      1
+    ],
+    "mechanism": "촬영 조건이 변하면 가상 점수 분포가 이동할 수 있다. 실제 분포 변화는 현장 측정이 필요하다.",
+    "hand": "clip([.1,.2,.8,.9]+.2,0,1)",
+    "diagnosis": "점수 이동 원인을 조명·배경·초점으로 분리해 가설",
+    "application": "허용 흠집 기준은 제조 담당자의 정의·라벨 근거와 함께",
+    "task": "shift=0으로 복구하고 촬영 통제 항목 작성",
+    "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+  },
+  {
+    "period": "P12",
+    "evidence": "E12",
+    "case": "X12",
+    "sim": "SIM22",
+    "params": {
+      "target": 1,
+      "map_swap": 0
+    },
+    "change": {
+      "map_swap": 1
+    },
+    "observe": "decoded",
+    "worked_expected": "NG",
+    "mechanism": "학습과 추론에 같은 class-map 계약이 필요하다. 인덱스 자체에는 NG의 의미가 없다.",
+    "hand": "target=1, map [OK,NG] → NG",
+    "diagnosis": "map이 뒤바뀌면 동일 logit 인덱스가 반대 결함 판정",
+    "application": "라벨 버전·매핑·검토 사유 보존",
+    "task": "map_swap=1에서 오류를 설명",
+    "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+  },
+  {
+    "period": "P13",
+    "evidence": "E13",
+    "case": "X13",
+    "sim": "SIM02",
+    "params": {
+      "pixel": 128,
+      "mean": 0.5,
+      "std": 0.5
+    },
+    "change": {
+      "std": 0
+    },
+    "observe": "normalized",
+    "worked_expected": 0.0039215686274509665,
+    "mechanism": "공간 resize, 픽셀 스케일, 채널별 정규화는 서로 다른 연산이다.",
+    "hand": "(128/255−.5)/.5≈.003922",
+    "diagnosis": "std=0은 잘못된 정규화 계약; 종횡비 유지와 별도",
+    "application": "학습·추론 입력에서 같은 RGB 및 normalize 사용",
+    "task": "std=0에서 ERROR 확인, 원래 값 복구",
+    "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+  },
+  {
+    "period": "P14",
+    "evidence": "E14",
+    "case": "X14",
+    "sim": "SIM12",
+    "params": {
+      "x": 1,
+      "width": 5,
+      "flip": 1
+    },
+    "change": {
+      "flip": 0
+    },
+    "observe": "output",
+    "worked_expected": 3,
+    "mechanism": "수평반전 시 0-based 픽셀 좌표는 W−1−x로 이동한다. 이미지와 bbox/mask 변환을 일치시킨다.",
+    "hand": "5−1−1=3",
+    "diagnosis": "변환 이후 결함이 보이지 않으면 라벨 의미를 재검토",
+    "application": "train만 확률 증강; val/test는 결정적 전처리",
+    "task": "flip=0과 비교; 동일 반전 두 번으로 복원",
+    "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+  },
+  {
+    "period": "P15",
+    "evidence": "E15",
+    "case": "X15",
+    "sim": "SIM23",
+    "params": {
+      "test_change": 0
+    },
+    "change": {
+      "test_change": 1
+    },
+    "observe": "valid",
+    "worked_expected": true,
+    "mechanism": "v1에서 train/val을 수정해도 독립 test 행, 그룹, 해시, 라벨은 고정한다.",
+    "hand": "가상 fixed test T1=NG 일치",
+    "diagnosis": "test label 변경은 비교 실패; 새 holdout 필요 여부 결정",
+    "application": "변경 전후 manifest fingerprint 대조",
+    "task": "test_change=1에서 거부 근거 기록",
+    "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+  },
+  {
+    "period": "P16",
+    "evidence": "E16",
+    "case": "X16",
+    "sim": "SIM12",
+    "params": {
+      "x": 0,
+      "width": 5,
+      "flip": 0
+    },
+    "change": {
+      "flip": 1
+    },
+    "observe": "output",
+    "worked_expected": 0,
+    "mechanism": "M2 가설은 데이터 개선 효과다. M1 초기 상태·LR·평가를 고정하고 train/val만 변경한다.",
+    "hand": "픽셀 x=0, flip=0 → 0; 변경 시 반대쪽",
+    "diagnosis": "데이터와 LR 동시 변경은 원인 분리 불가",
+    "application": "실제 M2 NOT_RUN; 증강 좌표 실험은 가상",
+    "task": "flip만 변경하고 실제 M1/M2 통제 체크리스트 작성",
+    "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+  },
+  {
+    "period": "P17",
+    "evidence": "E17",
+    "case": "X17",
+    "sim": "SIM13",
+    "params": {
+      "tp": 1,
+      "tn": 1,
+      "fp": 1,
+      "fn": 1,
+      "review": 1,
+      "error": 1
+    },
+    "change": {
+      "review": 5
+    },
+    "observe": "coverage",
+    "worked_expected": 0.6666666666666666,
+    "mechanism": "NG positive. 자동 판정 4건의 혼동행렬과 전체 6회 시도를 분리한다. REVIEW/ERROR는 전체 분모에 포함한다.",
+    "hand": "P=1/2, R=1/2, F1=1/2; coverage=4/6",
+    "diagnosis": "분모 0은 N/A; 조건부 recall을 전체 NG 검출률로 오해 금지",
+    "application": "생산 리포트에 자동 판정·보류·오류 수와 분모 제시",
+    "task": "review=5로 변경하고 precision과 coverage의 차이 관찰",
+    "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+  },
+  {
+    "period": "P18",
+    "evidence": "E18",
+    "case": "X18",
+    "sim": "SIM14",
+    "params": {
+      "score": 0.2,
+      "lo": 0.4,
+      "hi": 0.6,
+      "invalid": 0
+    },
+    "change": {
+      "invalid": 1
+    },
+    "observe": "decision",
+    "worked_expected": "OK",
+    "mechanism": "오검·미검은 정답과 최종 자동 판정의 조합이다. 유효 입력 여부를 먼저 확인한다.",
+    "hand": "가상 score .2<.4 → OK",
+    "diagnosis": "if invalid면 ERROR; 점수만으로 원인 확정 불가",
+    "application": "정답 NG에서 OK이면 FN; 오류는 별도",
+    "task": "invalid=1로 변경하여 ERROR와 FN을 구별",
+    "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+  },
+  {
+    "period": "P19",
+    "evidence": "E19",
+    "case": "X19",
+    "sim": "SIM13",
+    "params": {
+      "tp": 0,
+      "tn": 0,
+      "fp": 0,
+      "fn": 0,
+      "review": 16,
+      "error": 0
+    },
+    "change": {
+      "tp": 1
+    },
+    "observe": "recall",
+    "worked_expected": null,
+    "mechanism": "동일 test 및 동결된 policy로 비교해야 한다. 자동 판정 0건이면 조건부 지표를 계산할 수 없다.",
+    "hand": "coverage=0/16=0; P/R/F1 분모 0 → N/A",
+    "diagnosis": "가상 tp 추가는 별도 가정이며 기존 16건 실측을 수정하지 않는다",
+    "application": "기존 S0/S1 각 16 REVIEW, 유효성 FAIL 그대로",
+    "task": "tp=1의 별도 가상 분모 변화와 비교 가능성 설명",
+    "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+  },
+  {
+    "period": "P20",
+    "evidence": "E20",
+    "case": "X20",
+    "sim": "SIM20",
+    "params": {
+      "bolt": 0.9,
+      "nut": 0.3,
+      "threshold": 0.5
+    },
+    "change": {
+      "threshold": 0.2
+    },
+    "observe": "decision",
+    "worked_expected": "NG",
+    "mechanism": "탐지 후보의 점수 필터 및 중복 제거와 제품 수량 판정은 별도다. 단순 예제는 클래스당 한 후보.",
+    "hand": "Bolt .9 통과, Nut .3 제외; 1+0 vs 요구 2",
+    "diagnosis": "IoU/NMS는 SIM15/16의 같은 클래스 중복 예제; 수량은 후속 규칙",
+    "application": "BOLTS/YOLO 실제 mAP·가중치 검증 NOT_RUN",
+    "task": "threshold만 낮추고 판정을 비교; SIM15/16 추가 탐구",
+    "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+  },
+  {
+    "period": "P21",
+    "evidence": "E21",
+    "case": "X21",
+    "sim": "SIM17",
+    "params": {
+      "score": 0.2,
+      "valid": 1
+    },
+    "change": {
+      "valid": 0
+    },
+    "observe": "decision",
+    "worked_expected": "OK",
+    "mechanism": "decode→preprocess→score→policy. 읽기 또는 형식 오류는 점수보다 우선한다.",
+    "hand": "valid=1, score .2<.4 → OK",
+    "diagnosis": "invalid에서는 ERROR, 절대 기본 OK로 대체하지 않음",
+    "application": "파일·카메라 공통 검사 엔진의 상태 규격",
+    "task": "valid=0에서 ERROR를 관찰하고 처리 기준 기록",
+    "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+  },
+  {
+    "period": "P22",
+    "evidence": "E22",
+    "case": "X22",
+    "sim": "SIM21",
+    "params": {
+      "capture": 20,
+      "pre": 10,
+      "infer": 40,
+      "post": 10,
+      "display": 20,
+      "valid": 1
+    },
+    "change": {
+      "infer": 80
+    },
+    "observe": "fps",
+    "worked_expected": 10,
+    "mechanism": "직렬 흐름의 1프레임 전체 지연은 각 단계 지연의 합이다. throughput은 실제 측정 구간과 다를 수 있다.",
+    "hand": "20+10+40+10+20=100ms; 직렬 가정 1000/100=10FPS",
+    "diagnosis": "실제 웹캠 FPS는 capture/display/큐·병렬 처리 포함 측정 필요",
+    "application": "640×480 10FPS는 목표; Windows 실측 NOT_RUN",
+    "task": "infer만 80ms로 바꾸고 시간 합과 FPS 재계산",
+    "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+  },
+  {
+    "period": "P23",
+    "evidence": "E23",
+    "case": "X23",
+    "sim": "SIM18",
+    "params": {
+      "shift": 0,
+      "noise": 0.1
+    },
+    "change": {
+      "noise": 0
+    },
+    "observe": "scores",
+    "worked_expected": [
+      0,
+      0.3,
+      0.7,
+      1
+    ],
+    "mechanism": "관측·가설·재검증을 분리한다. 가상 score 변화는 모델 추론이 아니다.",
+    "hand": "clip([.1−.1,.2+.1,.8−.1,.9+.1])",
+    "diagnosis": "기존 FAIL을 덮어쓰지 않고 재실행 ID 및 조건 기록",
+    "application": "검사 보고서에 scope, run, 정책, 분모 및 제한 포함",
+    "task": "noise만 제거하고 관측/가설/한계 표 작성",
+    "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+  },
+  {
+    "period": "P24",
+    "evidence": "E24",
+    "case": "X24",
+    "sim": "SIM17",
+    "params": {
+      "score": 0.5,
+      "valid": 1
+    },
+    "change": {
+      "score": 0.7
+    },
+    "observe": "decision",
+    "worked_expected": "REVIEW",
+    "mechanism": "팀 산출물과 각 개인의 의사결정 근거는 다른 학습 증거다. 모호한 점수는 보류 정책을 적용한다.",
+    "hand": ".4≤.5<.6 → REVIEW",
+    "diagnosis": "개별 설명은 팀 자동 결과를 복사하지 않음",
+    "application": "공식 W02 기관 HOLD; 팀 형성평가와 구분",
+    "task": "score=.7 사례를 팀원이 각각 설명, 공식 시험 아님",
+    "scope": "OWN_CONCEPTUAL_CPU_NOT_MANUFACTURING"
+  }
+]

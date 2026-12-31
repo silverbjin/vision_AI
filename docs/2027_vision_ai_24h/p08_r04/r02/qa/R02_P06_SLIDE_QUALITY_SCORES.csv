@@ -1,0 +1,145 @@
+slide_id,period,evidence,title,variant,score,applicable_weight,reason,accuracy,mechanism,causality,beginner,visual,lab,debug,repro,assessment
+P01-S01,P01,E01,무엇을 검사할 것인가?,R04-R02,72.0,50,문제 상황/대비: 누락 검사/필수 부품이 모두 있는가? / 표면 검사/흠집이 있는가? / 최종 판정/제품을 통과시킬 것인가?,4,N/A,4,4,2,N/A,N/A,N/A,N/A
+P01-S02,P01,E01,네 가지 비전 AI 모델의 출력,R04-R02,72.31,65,정의와 구분: 분류/이미지 라벨: NG / 객체탐지/bbox + class + score / 이상탐지/이상 점수 / 위치 맵(모델별) / 세그멘테이션/픽셀별 영역 마스크,4,4,3,3,4,N/A,N/A,N/A,N/A
+P01-S03,P01,E01,검사 요구에서 모델 선택까지,R04-R02,80.0,75,"P01-S03: X01/SIM20/E01; 0.9≥0.5, 0.3<0.5; 관측 (1,0), 요구 (1,1); student/lab_guides/P01_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,4,4,4,4,4,N/A,N/A,N/A
+P01-S04,P01,E01,수식과 실행 코드: 검사 문제와 모델 선택,R04-R02,74.74,95,"P01-S04: X01/SIM20/E01; compute 실행과 손계산 decision; CPU/JS parity PASS; student/lab_guides/P01_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,3,4,4,3,4,4,4,N/A
+P01-S05,P01,E01,팀 실습: 검사 방법 선정,R04-R02,75.29,85,"P01-S05: X01/SIM20/E01; 입력 변경, 가설, 복구; Nut 신뢰도만 변경하고 요구수량 판정을 비교; student/lab_guides/P01_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,4,2,4,4,4,4
+P01-S06,P01,E01,모델 선택 근거 점검,R04-R02,72.94,85,"P01-S06: X01/SIM20/E01; 기준값·scope·제출물 확인, 기존 제약 유지; student/lab_guides/P01_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,3,2,4,4,4,4
+P02-S01,P02,E02,한 제품의 사진이 두 분할에 들어가면?,R04-R02,72.0,50,문제 상황/대비: 제품 A/앞면 train / 뒷면 test / 제품 B/다른 제품 val / 문제/제품 A의 특징을 이미 학습,4,N/A,4,4,2,N/A,N/A,N/A,N/A
+P02-S02,P02,E02,분할별 역할,R04-R02,66.15,65,정의와 구분: Train/가중치 갱신 / Val/모델·임계값 선택 / Test/동결 후 독립 평가,4,4,3,3,2,N/A,N/A,N/A,N/A
+P02-S03,P02,E02,그룹 단위 분할 검사,R04-R02,71.76,85,"P02-S03: X02/SIM11/E02; train A, val B, test C; 교집합 ∅; student/lab_guides/P02_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,3,4,4,3,4,3,N/A,N/A
+P02-S04,P02,E02,수식과 실행 코드: v0 분할·데이터 계보,R04-R02,74.74,95,"P02-S04: X02/SIM11/E02; compute 실행과 손계산 valid; CPU/JS parity PASS; student/lab_guides/P02_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,3,4,4,3,4,4,4,N/A
+P02-S05,P02,E02,팀 실습: v0 분할·데이터 계보,R04-R02,75.29,85,"P02-S05: X02/SIM11/E02; 입력 변경, 가설, 복구; leak=1에서 어느 split이 충돌하는지 찾기; student/lab_guides/P02_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,4,2,4,4,4,4
+P02-S06,P02,E02,동일 그룹 교차는 거부,R04-R02,72.94,85,"P02-S06: X02/SIM11/E02; 기준값·scope·제출물 확인, 기존 제약 유지; student/lab_guides/P02_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,3,2,4,4,4,4
+P03-S01,P03,E03,색상 채널이 뒤바뀌면?,R04-R02,72.0,50,문제 상황/대비: PIL/RGB / OpenCV/BGR 입력 / 모델/학습과 같은 입력 필요,4,N/A,4,4,2,N/A,N/A,N/A,N/A
+P03-S02,P03,E03,입력의 세 가지 계약,R04-R02,66.15,65,"정의와 구분: 크기/224×224 / 채널/RGB, CHW / 수치/float, 학습 정규화",4,4,3,3,2,N/A,N/A,N/A,N/A
+P03-S03,P03,E03,이미지에서 모델 텐서까지,R04-R02,77.33,75,"P03-S03: X03/SIM01/E03; HWC (1,1,3): [200,80,30]; CHW (3,1,1); student/lab_guides/P03_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,4,4,4,3,4,N/A,N/A,N/A
+P03-S04,P03,E03,수식과 실행 코드: 환경·입력 형식,R04-R02,77.89,95,"P03-S04: X03/SIM01/E03; compute 실행과 손계산 chw; CPU/JS parity PASS; student/lab_guides/P03_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,4,4,4,3,4,4,4,N/A
+P03-S05,P03,E03,팀 실습: 환경·입력 형식,R04-R02,75.29,85,"P03-S05: X03/SIM01/E03; 입력 변경, 가설, 복구; swap 한 번으로 채널 오류 재현; student/lab_guides/P03_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,4,2,4,4,4,4
+P03-S06,P03,E03,환경과 입력 형식 확인,R04-R02,72.94,85,"P03-S06: X03/SIM01/E03; 기준값·scope·제출물 확인, 기존 제약 유지; student/lab_guides/P03_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,3,2,4,4,4,4
+P04-S01,P04,E04,이미 학습된 특징을 재사용하는 이유,R04-R02,66.0,50,문제 상황/대비: 특징/일반 시각 패턴 / Head/목표 클래스 / 조건/가중치 사용 권리 확인,4,N/A,3,4,2,N/A,N/A,N/A,N/A
+P04-S02,P04,E04,전이학습의 구성,R04-R02,66.15,65,정의와 구분: Backbone/특징 추출 / Classifier/OK/NG logits / 동결/gradient 갱신 제한,4,4,3,3,2,N/A,N/A,N/A,N/A
+P04-S03,P04,E04,MobileNetV3의 합성곱 원리,R04-R02,80.0,75,"P04-S03: X04/SIM03/E04; 3×3 입력, 2×2 all-one, 첫 창 1+2+4+5=12; 출력 2×2; student/lab_guides/P04_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,4,4,4,4,4,N/A,N/A,N/A
+P04-S04,P04,E04,수식과 실행 코드: 전이학습과 초기 설정,R04-R02,77.89,95,"P04-S04: X04/SIM03/E04; compute 실행과 손계산 output; CPU/JS parity PASS; student/lab_guides/P04_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,4,4,4,3,4,4,4,N/A
+P04-S05,P04,E04,팀 실습: 전이학습과 초기 설정,R04-R02,75.29,85,"P04-S05: X04/SIM03/E04; 입력 변경, 가설, 복구; stride=2에서 feature map 크기 예측; SIM05/09 심화; student/lab_guides/P04_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,4,2,4,4,4,4
+P04-S06,P04,E04,초기 설정 확인,R04-R02,72.94,85,"P04-S06: X04/SIM03/E04; 기준값·scope·제출물 확인, 기존 제약 유지; student/lab_guides/P04_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,3,2,4,4,4,4
+P05-S01,P05,E05,학습은 왜 여러 번 반복하는가?,R04-R02,72.0,50,문제 상황/대비: 입력/이미지와 정답 / 예측/모델의 클래스 점수 / 갱신/손실과 기울기,4,N/A,4,4,2,N/A,N/A,N/A,N/A
+P05-S02,P05,E05,"배치, epoch, 손실",R04-R02,66.15,65,정의와 구분: Batch/한 번의 갱신에 쓰는 표본 묶음 / Epoch/학습 데이터 전체를 한 번 순회 / Loss/예측과 정답의 불일치 측정,4,4,3,3,2,N/A,N/A,N/A,N/A
+P05-S03,P05,E05,학습 루프의 내부 동작,R04-R02,80.0,75,"P05-S03: X05/SIM19/E05; z=0; p=.5; L=ln2≈.693; grad=−1; w′=.1; student/lab_guides/P05_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,4,4,4,4,4,N/A,N/A,N/A
+P05-S04,P05,E05,수식과 실행 코드: 초기 학습과 손실,R04-R02,74.74,95,"P05-S04: X05/SIM19/E05; compute 실행과 손계산 w_next; CPU/JS parity PASS; student/lab_guides/P05_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,3,4,4,3,4,4,4,N/A
+P05-S05,P05,E05,팀 실습: 합성 학습 기록 분석,R04-R02,75.29,85,"P05-S05: X05/SIM19/E05; 입력 변경, 가설, 복구; LR만 변경해 다음 손실 관측; 갱신 전후 비교; student/lab_guides/P05_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,4,2,4,4,4,4
+P05-S06,P05,E05,실행 성공과 검사 유효성,R04-R02,72.94,85,"P05-S06: X05/SIM19/E05; 기준값·scope·제출물 확인, 기존 제약 유지; student/lab_guides/P05_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,3,2,4,4,4,4
+P06-S01,P06,E06,손실이 줄어도 일반화가 나쁠 수 있다,R04-R02,72.0,50,문제 상황/대비: Train loss/적합도 / Val accuracy/검증 분포 / Test/아직 격리,4,N/A,4,4,2,N/A,N/A,N/A,N/A
+P06-S02,P06,E06,곡선이 보여주는 정보,R04-R02,61.54,65,정의와 구분: Train loss/손실 추세 / Val metric/별도 검증 / 과적합/가능한 가설,4,3,3,3,2,N/A,N/A,N/A,N/A
+P06-S03,P06,E06,가상 곡선 해석,R04-R02,74.12,85,"P06-S03: X06/SIM10/E06; train=1/5=.2; val=.25+.06·|4−4|=.25; student/lab_guides/P06_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,3,4,4,4,4,3,N/A,N/A
+P06-S04,P06,E06,수식과 실행 코드: 곡선 해석과 일반화,R04-R02,74.74,95,"P06-S04: X06/SIM10/E06; compute 실행과 손계산 val; CPU/JS parity PASS; student/lab_guides/P06_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,3,4,4,3,4,4,4,N/A
+P06-S05,P06,E06,팀 실습: 곡선 해석과 일반화,R04-R02,75.29,85,"P06-S05: X06/SIM10/E06; 입력 변경, 가설, 복구; epoch 12와 비교하고 과적합 가능성 기록; student/lab_guides/P06_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,4,2,4,4,4,4
+P06-S06,P06,E06,학습 성공과 검사 유효성 구분,R04-R02,72.94,85,"P06-S06: X06/SIM10/E06; 기준값·scope·제출물 확인, 기존 제약 유지; student/lab_guides/P06_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,3,2,4,4,4,4
+P07-S01,P07,E07,두 설정을 동시에 바꾸면?,R04-R02,66.0,50,문제 상황/대비: LR/갱신 크기 / Batch/표본 묶음 / Epoch/전체 순회,4,N/A,3,4,2,N/A,N/A,N/A,N/A
+P07-S02,P07,E07,M0/M1 통제변수,R04-R02,61.54,65,"정의와 구분: M0/LR .001 / M1/LR .0003 / 고정/v0, 초기 상태, seed, batch, epoch",4,3,3,3,2,N/A,N/A,N/A,N/A
+P07-S03,P07,E07,독립 비교의 순서,R04-R02,73.33,75,"P07-S03: X07/SIM08/E07; 4−.1×8=3.2; loss=10.24; student/lab_guides/P07_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,3,4,4,3,4,N/A,N/A,N/A
+P07-S04,P07,E07,수식과 실행 코드: 단일 인자 조율,R04-R02,74.74,95,"P07-S04: X07/SIM08/E07; compute 실행과 손계산 x; CPU/JS parity PASS; student/lab_guides/P07_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,3,4,4,3,4,4,4,N/A
+P07-S05,P07,E07,팀 실습: 단일 인자 조율,R04-R02,75.29,85,"P07-S05: X07/SIM08/E07; 입력 변경, 가설, 복구; 같은 초기 x와 step에서 lr 1.2의 부호·크기 관찰; student/lab_guides/P07_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,4,2,4,4,4,4
+P07-S06,P07,E07,변경 인자는 하나,R04-R02,72.94,85,"P07-S06: X07/SIM08/E07; 기준값·scope·제출물 확인, 기존 제약 유지; student/lab_guides/P07_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,3,2,4,4,4,4
+P08-S01,P08,E08,체크포인트 이름이 같으면 같은 모델인가?,R04-R02,66.0,50,문제 상황/대비: 상태/state_dict / 식별/SHA256 / 재현/구성·데이터·seed,4,N/A,3,4,2,N/A,N/A,N/A,N/A
+P08-S02,P08,E08,체크포인트 계보,R04-R02,61.54,65,정의와 구분: Initial/공유 초기 상태 / M0/M1/독립 학습 결과 / Frozen/선택·임계값 기록,4,3,3,3,2,N/A,N/A,N/A,N/A
+P08-S03,P08,E08,재현 가능한 기록,R04-R02,71.76,85,"P08-S03: X08/SIM09/E08; freeze=1 → w′=2; 해제 시 w−lr·g; student/lab_guides/P08_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,3,4,4,3,4,3,N/A,N/A
+P08-S04,P08,E08,수식과 실행 코드: 재학습 준비·체크포인트,R04-R02,74.74,95,"P08-S04: X08/SIM09/E08; compute 실행과 손계산 updated; CPU/JS parity PASS; student/lab_guides/P08_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,3,4,4,3,4,4,4,N/A
+P08-S05,P08,E08,팀 실습: 재학습 준비·체크포인트,R04-R02,75.29,85,"P08-S05: X08/SIM09/E08; 입력 변경, 가설, 복구; freeze만 해제 후 차이를 기록; BN 상태 별도 설명; student/lab_guides/P08_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,4,2,4,4,4,4
+P08-S06,P08,E08,파일 존재와 증거의 차이,R04-R02,72.94,85,"P08-S06: X08/SIM09/E08; 기준값·scope·제출물 확인, 기존 제약 유지; student/lab_guides/P08_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,3,2,4,4,4,4
+P09-S01,P09,E09,M1의 학습 시간이 짧으면 더 좋은가?,R04-R02,66.0,50,문제 상황/대비: 시간/실행 구간 / Val/선택용 지표 / Test/동결 후 평가,4,N/A,3,4,2,N/A,N/A,N/A,N/A
+P09-S02,P09,E09,기존 합성 관측 비교,R04-R02,61.54,65,정의와 구분: S0/LR .001 / 2.209초 / S1/LR .0003 / .580초 / 공통/val accuracy .5,4,3,3,3,2,N/A,N/A,N/A,N/A
+P09-S03,P09,E09,비교의 통제 조건,R04-R02,73.33,75,"P09-S03: X09/SIM08/E09; 4→3.2→2.56; 2회 업데이트; student/lab_guides/P09_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,3,4,4,3,4,N/A,N/A,N/A
+P09-S04,P09,E09,수식과 실행 코드: M1 비교,R04-R02,74.74,95,"P09-S04: X09/SIM08/E09; compute 실행과 손계산 x; CPU/JS parity PASS; student/lab_guides/P09_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,3,4,4,3,4,4,4,N/A
+P09-S05,P09,E09,팀 실습: M1 비교,R04-R02,75.29,85,"P09-S05: X09/SIM08/E09; 입력 변경, 가설, 복구; lr=.5로 변경하고 동일 반복 비교; student/lab_guides/P09_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,4,2,4,4,4,4
+P09-S06,P09,E09,제조 M1 비교는 미실행,R04-R02,72.94,85,"P09-S06: X09/SIM08/E09; 기준값·scope·제출물 확인, 기존 제약 유지; student/lab_guides/P09_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,3,2,4,4,4,4
+P10-S01,P10,E10,독립 test로 임계값을 고르면?,R04-R02,72.0,50,문제 상황/대비: Val/선택 기준 / Frozen/모델/정책 / Test/마지막 평가,4,N/A,4,4,2,N/A,N/A,N/A,N/A
+P10-S02,P10,E10,선택과 동결,R04-R02,66.15,65,정의와 구분: Checkpoint/val 기준 / Threshold/val에서 결정 / Frozen/test 전 기록,4,4,3,3,2,N/A,N/A,N/A,N/A
+P10-S03,P10,E10,독립 평가 절차,R04-R02,71.76,85,"P10-S03: X10/SIM14/E10; score=.60≥hi=.60; NG; student/lab_guides/P10_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,3,4,4,3,4,3,N/A,N/A
+P10-S04,P10,E10,수식과 실행 코드: 선택·저장 및 W01,R04-R02,77.89,95,"P10-S04: X10/SIM14/E10; compute 실행과 손계산 decision; CPU/JS parity PASS; student/lab_guides/P10_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,4,4,4,3,4,4,4,N/A
+P10-S05,P10,E10,팀 실습: 선택·저장 및 W01,R04-R02,75.29,85,"P10-S05: X10/SIM14/E10; 입력 변경, 가설, 복구; score=.59 경계 비교 후 동결 필요성 설명; student/lab_guides/P10_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,4,2,4,4,4,4
+P10-S06,P10,E10,W01은 공식 평가 확정 전 HOLD,R04-R02,72.94,85,"P10-S06: X10/SIM14/E10; 기준값·scope·제출물 확인, 기존 제약 유지; student/lab_guides/P10_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,3,2,4,4,4,4
+P11-S01,P11,E11,흠집의 허용 범위를 누가 결정하는가?,R04-R02,72.0,50,문제 상황/대비: OK/기준 충족 / NG/기준 위반 / REVIEW/모호한 관측,4,N/A,4,4,2,N/A,N/A,N/A,N/A
+P11-S02,P11,E11,판정 계약과 촬영,R04-R02,61.54,65,정의와 구분: 기준/허용 결함 정의 / 촬영/조명·거리·자세 / 예외/모호함과 오류 구분,4,3,3,3,2,N/A,N/A,N/A,N/A
+P11-S03,P11,E11,가상 표면 검사 기준,R04-R02,76.0,75,"P11-S03: X11/SIM18/E11; clip([.1,.2,.8,.9]+.2,0,1); student/lab_guides/P11_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,3,4,4,4,4,N/A,N/A,N/A
+P11-S04,P11,E11,수식과 실행 코드: 판정 기준·실물 촬영 설계,R04-R02,74.74,95,"P11-S04: X11/SIM18/E11; compute 실행과 손계산 scores; CPU/JS parity PASS; student/lab_guides/P11_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,3,4,4,3,4,4,4,N/A
+P11-S05,P11,E11,팀 실습: 판정 기준·실물 촬영 설계,R04-R02,75.29,85,"P11-S05: X11/SIM18/E11; 입력 변경, 가설, 복구; shift=0으로 복구하고 촬영 통제 항목 작성; student/lab_guides/P11_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,4,2,4,4,4,4
+P11-S06,P11,E11,라벨과 검사 조건을 기록,R04-R02,72.94,85,"P11-S06: X11/SIM18/E11; 기준값·scope·제출물 확인, 기존 제약 유지; student/lab_guides/P11_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,3,2,4,4,4,4
+P12-S01,P12,E12,라벨을 바꾸면 어떤 기록이 필요한가?,R04-R02,66.0,50,문제 상황/대비: 원본/파일 hash / Label/OK/NG / 계보/변경자·근거,4,N/A,3,4,2,N/A,N/A,N/A,N/A
+P12-S02,P12,E12,라벨링과 분류의 관계,R04-R02,61.54,65,정의와 구분: 원본/이미지 보존 / 변경/train/val 라벨 / Test/잠금 유지,4,3,3,3,2,N/A,N/A,N/A,N/A
+P12-S03,P12,E12,라벨 변경 이력,R04-R02,73.33,75,"P12-S03: X12/SIM22/E12; target=1, map [OK,NG] → NG; student/lab_guides/P12_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,3,4,4,3,4,N/A,N/A,N/A
+P12-S04,P12,E12,수식과 실행 코드: 라벨링 및 분류,R04-R02,74.74,95,"P12-S04: X12/SIM22/E12; compute 실행과 손계산 decoded; CPU/JS parity PASS; student/lab_guides/P12_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,3,4,4,3,4,4,4,N/A
+P12-S05,P12,E12,팀 실습: 라벨링 및 분류,R04-R02,75.29,85,"P12-S05: X12/SIM22/E12; 입력 변경, 가설, 복구; map_swap=1에서 오류를 설명; student/lab_guides/P12_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,4,2,4,4,4,4
+P12-S06,P12,E12,라벨 변경은 증거와 함께,R04-R02,72.94,85,"P12-S06: X12/SIM22/E12; 기준값·scope·제출물 확인, 기존 제약 유지; student/lab_guides/P12_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,3,2,4,4,4,4
+P13-S01,P13,E13,직사각형 이미지를 정사각형으로 바꾸면?,R04-R02,72.0,50,문제 상황/대비: 원본/32×24 / Resize/224×224 / Letterbox/비율 보존·여백,4,N/A,4,4,2,N/A,N/A,N/A,N/A
+P13-S02,P13,E13,전처리 규격의 역할,R04-R02,66.15,65,정의와 구분: RGB/채널 순서 / ROI/검사 영역 / Normalize/학습과 추론 일치,4,4,3,3,2,N/A,N/A,N/A,N/A
+P13-S03,P13,E13,크기 변환 비교,R04-R02,77.65,85,"P13-S03: X13/SIM02/E13; (128/255−.5)/.5≈.003922; student/lab_guides/P13_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,4,4,4,4,4,3,N/A,N/A
+P13-S04,P13,E13,수식과 실행 코드: 이미지 전처리,R04-R02,74.74,95,"P13-S04: X13/SIM02/E13; compute 실행과 손계산 normalized; CPU/JS parity PASS; student/lab_guides/P13_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,3,4,4,3,4,4,4,N/A
+P13-S05,P13,E13,팀 실습: 이미지 전처리,R04-R02,75.29,85,"P13-S05: X13/SIM02/E13; 입력 변경, 가설, 복구; std=0에서 ERROR 확인, 원래 값 복구; student/lab_guides/P13_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,4,2,4,4,4,4
+P13-S06,P13,E13,입력 규격을 비교,R04-R02,72.94,85,"P13-S06: X13/SIM02/E13; 기준값·scope·제출물 확인, 기존 제약 유지; student/lab_guides/P13_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,3,2,4,4,4,4
+P14-S01,P14,E14,증강으로 작은 흠집이 사라지면?,R04-R02,72.0,50,문제 상황/대비: 밝기/조명 변화 / 회전/자세 변화 / 위험/결함 소실,4,N/A,4,4,2,N/A,N/A,N/A,N/A
+P14-S02,P14,E14,증강과 클래스 불균형,R04-R02,66.15,65,정의와 구분: Train/증강 후보 / Val/test/고정 평가 / 불균형/클래스별 관측 수 차이,4,4,3,3,2,N/A,N/A,N/A,N/A
+P14-S03,P14,E14,가상 증강 정책 점검,R04-R02,74.12,85,"P14-S03: X14/SIM12/E14; 5−1−1=3; student/lab_guides/P14_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,3,4,4,4,4,3,N/A,N/A
+P14-S04,P14,E14,수식과 실행 코드: 증강과 불균형,R04-R02,74.74,95,"P14-S04: X14/SIM12/E14; compute 실행과 손계산 output; CPU/JS parity PASS; student/lab_guides/P14_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,3,4,4,3,4,4,4,N/A
+P14-S05,P14,E14,팀 실습: 증강과 불균형,R04-R02,75.29,85,"P14-S05: X14/SIM12/E14; 입력 변경, 가설, 복구; flip=0과 비교; 동일 반전 두 번으로 복원; student/lab_guides/P14_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,4,2,4,4,4,4
+P14-S06,P14,E14,증강 적용 범위 확인,R04-R02,72.94,85,"P14-S06: X14/SIM12/E14; 기준값·scope·제출물 확인, 기존 제약 유지; student/lab_guides/P14_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,3,2,4,4,4,4
+P15-S01,P15,E15,test 라벨을 바꾼 뒤 점수가 올랐다면?,R04-R02,72.0,50,문제 상황/대비: v0/기준 데이터 / v1/train/val 개선 / Test/동일 행/해시,4,N/A,4,4,2,N/A,N/A,N/A,N/A
+P15-S02,P15,E15,v0/v1 데이터 계보,R04-R02,66.15,65,정의와 구분: Train/변경 가능 / Val/변경 가능 / Test/불변,4,4,3,3,2,N/A,N/A,N/A,N/A
+P15-S03,P15,E15,고정 test 검증,R04-R02,71.76,85,"P15-S03: X15/SIM23/E15; 가상 fixed test T1=NG 일치; student/lab_guides/P15_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,3,4,4,3,4,3,N/A,N/A
+P15-S04,P15,E15,수식과 실행 코드: v1 데이터 구축,R04-R02,74.74,95,"P15-S04: X15/SIM23/E15; compute 실행과 손계산 valid; CPU/JS parity PASS; student/lab_guides/P15_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,3,4,4,3,4,4,4,N/A
+P15-S05,P15,E15,팀 실습: v1 데이터 구축,R04-R02,75.29,85,"P15-S05: X15/SIM23/E15; 입력 변경, 가설, 복구; test_change=1에서 거부 근거 기록; student/lab_guides/P15_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,4,2,4,4,4,4
+P15-S06,P15,E15,test 변경은 비교 실패,R04-R02,72.94,85,"P15-S06: X15/SIM23/E15; 기준값·scope·제출물 확인, 기존 제약 유지; student/lab_guides/P15_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,3,2,4,4,4,4
+P16-S01,P16,E16,M2에서 LR도 바꾸면?,R04-R02,66.0,50,문제 상황/대비: M0/v0 / .001 / M1/v0 / .0003 / M2/v1 / .0003,4,N/A,3,4,2,N/A,N/A,N/A,N/A
+P16-S02,P16,E16,세 실험의 변경 인자,R04-R02,61.54,65,정의와 구분: M0→M1/LR 변경 / M1→M2/데이터 변경 / 공통/같은 초기 상태,4,3,3,3,2,N/A,N/A,N/A,N/A
+P16-S03,P16,E16,M2의 평가 흐름,R04-R02,73.33,75,"P16-S03: X16/SIM12/E16; 픽셀 x=0, flip=0 → 0; 변경 시 반대쪽; student/lab_guides/P16_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,3,4,4,3,4,N/A,N/A,N/A
+P16-S04,P16,E16,수식과 실행 코드: M2 데이터 개선 실험,R04-R02,74.74,95,"P16-S04: X16/SIM12/E16; compute 실행과 손계산 output; CPU/JS parity PASS; student/lab_guides/P16_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,3,4,4,3,4,4,4,N/A
+P16-S05,P16,E16,팀 실습: M2 데이터 개선 실험,R04-R02,75.29,85,"P16-S05: X16/SIM12/E16; 입력 변경, 가설, 복구; flip만 변경하고 실제 M1/M2 통제 체크리스트 작성; student/lab_guides/P16_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,4,2,4,4,4,4
+P16-S06,P16,E16,M2는 데이터 효과 가설,R04-R02,72.94,85,"P16-S06: X16/SIM12/E16; 기준값·scope·제출물 확인, 기존 제약 유지; student/lab_guides/P16_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,3,2,4,4,4,4
+P17-S01,P17,E17,정확도가 높으면 검사를 믿어도 될까?,R04-R02,72.0,50,문제 상황/대비: 오검 FP/정상인데 NG / 미검 FN/불량인데 OK / 보류/오류/REVIEW / ERROR,4,N/A,4,4,2,N/A,N/A,N/A,N/A
+P17-S02,P17,E17,혼동행렬: 자동 판정 4건,R04-R02,80.0,65,정의와 구분: 혼동행렬: 자동 판정 4건,4,4,4,4,4,N/A,N/A,N/A,N/A
+P17-S03,P17,E17,지표의 분모가 서로 다르다,R04-R02,77.65,85,"P17-S03: X17/SIM13/E17; P=1/2, R=1/2, F1=1/2; coverage=4/6; student/lab_guides/P17_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,4,4,4,4,4,3,N/A,N/A
+P17-S04,P17,E17,수식과 실행 코드: 혼동행렬·coverage,R04-R02,77.89,95,"P17-S04: X17/SIM13/E17; compute 실행과 손계산 coverage; CPU/JS parity PASS; student/lab_guides/P17_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,4,4,4,3,4,4,4,N/A
+P17-S05,P17,E17,팀 실습: 숫자와 분모 검증,R04-R02,75.29,85,"P17-S05: X17/SIM13/E17; 입력 변경, 가설, 복구; review=5로 변경하고 precision과 coverage의 차이 관찰; student/lab_guides/P17_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,4,2,4,4,4,4
+P17-S06,P17,E17,지표 보고 시 반드시 확인할 항목,R04-R02,72.94,85,"P17-S06: X17/SIM13/E17; 기준값·scope·제출물 확인, 기존 제약 유지; student/lab_guides/P17_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,3,2,4,4,4,4
+P18-S01,P18,E18,미검이 발생하면 어디서 원인을 찾는가?,R04-R02,72.0,50,문제 상황/대비: FP/정상→NG / FN/불량→OK / REVIEW/별도 보류,4,N/A,4,4,2,N/A,N/A,N/A,N/A
+P18-S02,P18,E18,오류의 가능한 원인,R04-R02,61.54,65,정의와 구분: 데이터/라벨·분포 / 촬영/조명·자세·ROI / 모델/점수·임계값,4,3,3,3,2,N/A,N/A,N/A,N/A
+P18-S03,P18,E18,관측에서 재검증까지,R04-R02,71.76,85,"P18-S03: X18/SIM14/E18; 가상 score .2<.4 → OK; student/lab_guides/P18_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,3,4,4,3,4,3,N/A,N/A
+P18-S04,P18,E18,수식과 실행 코드: 오검·미검 사례 분석,R04-R02,74.74,95,"P18-S04: X18/SIM14/E18; compute 실행과 손계산 decision; CPU/JS parity PASS; student/lab_guides/P18_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,3,4,4,3,4,4,4,N/A
+P18-S05,P18,E18,팀 실습: 오검·미검 사례 분석,R04-R02,75.29,85,"P18-S05: X18/SIM14/E18; 입력 변경, 가설, 복구; invalid=1로 변경하여 ERROR와 FN을 구별; student/lab_guides/P18_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,4,2,4,4,4,4
+P18-S06,P18,E18,관측과 가설을 분리,R04-R02,72.94,85,"P18-S06: X18/SIM14/E18; 기준값·scope·제출물 확인, 기존 제약 유지; student/lab_guides/P18_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,3,2,4,4,4,4
+P19-S01,P19,E19,합성 모델과 제조 모델을 한 순위에 놓을까?,R04-R02,66.0,50,문제 상황/대비: S0/S1/합성 / M0/M1/M2/제조 계획 / 동일 test/비교 전제,4,N/A,3,4,2,N/A,N/A,N/A,N/A
+P19-S02,P19,E19,기존 관측과 미실행 모델,R04-R02,61.54,65,정의와 구분: S0/REVIEW 16/16 / S1/REVIEW 16/16 / 제조/전부 NOT_RUN,4,3,3,3,2,N/A,N/A,N/A,N/A
+P19-S03,P19,E19,비교표의 필수 항목,R04-R02,71.76,85,"P19-S03: X19/SIM13/E19; coverage=0/16=0; P/R/F1 분모 0 → N/A; student/lab_guides/P19_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,3,4,4,3,4,3,N/A,N/A
+P19-S04,P19,E19,수식과 실행 코드: 동일 test 모델 비교,R04-R02,74.74,95,"P19-S04: X19/SIM13/E19; compute 실행과 손계산 recall; CPU/JS parity PASS; student/lab_guides/P19_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,3,4,4,3,4,4,4,N/A
+P19-S05,P19,E19,팀 실습: 동일 test 모델 비교,R04-R02,75.29,85,"P19-S05: X19/SIM13/E19; 입력 변경, 가설, 복구; tp=1의 별도 가상 분모 변화와 비교 가능성 설명; student/lab_guides/P19_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,4,2,4,4,4,4
+P19-S06,P19,E19,검사 유효성은 FAIL,R04-R02,72.94,85,"P19-S06: X19/SIM13/E19; 기준값·scope·제출물 확인, 기존 제약 유지; student/lab_guides/P19_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,3,2,4,4,4,4
+P20-S01,P20,E20,부품을 모두 탐지했으면 OK인가?,R04-R02,72.0,50,문제 상황/대비: 분류/이미지 점수 / 탐지/bbox/class/score / 규칙/요구 수량,4,N/A,4,4,2,N/A,N/A,N/A,N/A
+P20-S02,P20,E20,가상 부품 검사의 출력,R04-R02,61.54,65,정의와 구분: Bolt/1개 필요 / Nut/1개 필요 / 기준/class별 정확한 수량,4,3,3,3,2,N/A,N/A,N/A,N/A
+P20-S03,P20,E20,탐지에서 제품 판정까지,R04-R02,77.65,85,"P20-S03: X20/SIM20/E20; Bolt .9 통과, Nut .3 제외; 1+0 vs 요구 2; student/lab_guides/P20_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,4,4,4,4,4,3,N/A,N/A
+P20-S04,P20,E20,수식과 실행 코드: 객체탐지 비교 미니,R04-R02,77.89,95,"P20-S04: X20/SIM20/E20; compute 실행과 손계산 decision; CPU/JS parity PASS; student/lab_guides/P20_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,4,4,4,3,4,4,4,N/A
+P20-S05,P20,E20,팀 실습: 객체탐지 비교 미니,R04-R02,75.29,85,"P20-S05: X20/SIM20/E20; 입력 변경, 가설, 복구; threshold만 낮추고 판정을 비교; SIM15/16 추가 탐구; student/lab_guides/P20_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,4,2,4,4,4,4
+P20-S06,P20,E20,탐지 모형과 검사 규칙,R04-R02,72.94,85,"P20-S06: X20/SIM20/E20; 기준값·scope·제출물 확인, 기존 제약 유지; student/lab_guides/P20_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,3,2,4,4,4,4
+P21-S01,P21,E21,파일 읽기에 실패했는데 OK를 반환하면?,R04-R02,72.0,50,문제 상황/대비: 입력/파일 / 모델/점수 / 정책/판정 또는 ERROR,4,N/A,4,4,2,N/A,N/A,N/A,N/A
+P21-S02,P21,E21,공통 판정 규칙,R04-R02,66.15,65,정의와 구분: p < lo/OK / lo ≤ p < hi/REVIEW / p ≥ hi/NG,4,4,3,3,2,N/A,N/A,N/A,N/A
+P21-S03,P21,E21,검사 엔진의 흐름,R04-R02,77.65,85,"P21-S03: X21/SIM17/E21; valid=1, score .2<.4 → OK; student/lab_guides/P21_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,4,4,4,4,4,3,N/A,N/A
+P21-S04,P21,E21,수식과 실행 코드: 공통 검사 엔진,R04-R02,74.74,95,"P21-S04: X21/SIM17/E21; compute 실행과 손계산 decision; CPU/JS parity PASS; student/lab_guides/P21_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,3,4,4,3,4,4,4,N/A
+P21-S05,P21,E21,팀 실습: 공통 검사 엔진,R04-R02,75.29,85,"P21-S05: X21/SIM17/E21; 입력 변경, 가설, 복구; valid=0에서 ERROR를 관찰하고 처리 기준 기록; student/lab_guides/P21_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,4,2,4,4,4,4
+P21-S06,P21,E21,오류를 별도로 처리,R04-R02,72.94,85,"P21-S06: X21/SIM17/E21; 기준값·scope·제출물 확인, 기존 제약 유지; student/lab_guides/P21_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,3,2,4,4,4,4
+P22-S01,P22,E22,파일 처리시간으로 웹캠 FPS를 알 수 있을까?,R04-R02,72.0,50,문제 상황/대비: 파일/decode / 웹캠/capture / 공통/RGB·추론·판정,4,N/A,4,4,2,N/A,N/A,N/A,N/A
+P22-S02,P22,E22,검사 화면에서 확인할 정보,R04-R02,66.15,65,정의와 구분: 입력/파일 또는 프레임 / 결과/OK/NG/REVIEW/ERROR / 시간/측정 범위 명시,4,4,3,3,2,N/A,N/A,N/A,N/A
+P22-S03,P22,E22,웹캠 검사 설계,R04-R02,71.76,85,"P22-S03: X22/SIM21/E22; 20+10+40+10+20=100ms; 직렬 가정 1000/100=10FPS; student/lab_guides/P22_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,3,4,4,3,4,3,N/A,N/A
+P22-S04,P22,E22,수식과 실행 코드: 파일·카메라 입력과 사용자 화면,R04-R02,77.89,95,"P22-S04: X22/SIM21/E22; compute 실행과 손계산 fps; CPU/JS parity PASS; student/lab_guides/P22_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,4,4,4,3,4,4,4,N/A
+P22-S05,P22,E22,팀 실습: 파일·카메라 입력과 사용자 화면,R04-R02,75.29,85,"P22-S05: X22/SIM21/E22; 입력 변경, 가설, 복구; infer만 80ms로 바꾸고 시간 합과 FPS 재계산; student/lab_guides/P22_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,4,2,4,4,4,4
+P22-S06,P22,E22,목표와 측정 구분,R04-R02,72.94,85,"P22-S06: X22/SIM21/E22; 기준값·scope·제출물 확인, 기존 제약 유지; student/lab_guides/P22_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,3,2,4,4,4,4
+P23-S01,P23,E23,검사 보고서에는 어떤 증거가 필요한가?,R04-R02,66.0,50,문제 상황/대비: 관측/실제 로그 / 가설/원인 가능성 / 개선/다음 검증 계획,4,N/A,3,4,2,N/A,N/A,N/A,N/A
+P23-S02,P23,E23,보고서의 핵심 근거,R04-R02,61.54,65,정의와 구분: 데이터/provenance/hash / 모델/config/checkpoint / 지표/분모·한계,4,3,3,3,2,N/A,N/A,N/A,N/A
+P23-S03,P23,E23,개선 절차,R04-R02,71.76,85,"P23-S03: X23/SIM18/E23; clip([.1−.1,.2+.1,.8−.1,.9+.1]); student/lab_guides/P23_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,3,4,4,3,4,3,N/A,N/A
+P23-S04,P23,E23,수식과 실행 코드: 개선 및 결과보고서,R04-R02,74.74,95,"P23-S04: X23/SIM18/E23; compute 실행과 손계산 scores; CPU/JS parity PASS; student/lab_guides/P23_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,3,4,4,3,4,4,4,N/A
+P23-S05,P23,E23,팀 실습: 개선 및 결과보고서,R04-R02,75.29,85,"P23-S05: X23/SIM18/E23; 입력 변경, 가설, 복구; noise만 제거하고 관측/가설/한계 표 작성; student/lab_guides/P23_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,4,2,4,4,4,4
+P23-S06,P23,E23,검증 증거를 함께 제출,R04-R02,72.94,85,"P23-S06: X23/SIM18/E23; 기준값·scope·제출물 확인, 기존 제약 유지; student/lab_guides/P23_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,3,2,4,4,4,4
+P24-S01,P24,E24,팀 발표와 개인 평가를 왜 분리하는가?,R04-R02,72.0,50,문제 상황/대비: 팀/산출물·시연 / 개인/기여와 설명 / 공식 평가/기관 기준,4,N/A,4,4,2,N/A,N/A,N/A,N/A
+P24-S02,P24,E24,형성평가의 확인 항목,R04-R02,61.54,65,정의와 구분: 실행/증거와 상태 / 해석/오류·한계 / 개인/담당 부분 설명,4,3,3,3,2,N/A,N/A,N/A,N/A
+P24-S03,P24,E24,발표와 피드백 흐름,R04-R02,73.33,75,"P24-S03: X24/SIM17/E24; .4≤.5<.6 → REVIEW; student/lab_guides/P24_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,3,4,4,3,4,N/A,N/A,N/A
+P24-S04,P24,E24,수식과 실행 코드: 발표·피드백 및 W02,R04-R02,74.74,95,"P24-S04: X24/SIM17/E24; compute 실행과 손계산 decision; CPU/JS parity PASS; student/lab_guides/P24_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,3,4,4,3,4,4,4,N/A
+P24-S05,P24,E24,팀 실습: 발표·피드백 및 W02,R04-R02,75.29,85,"P24-S05: X24/SIM17/E24; 입력 변경, 가설, 복구; score=.7 사례를 팀원이 각각 설명, 공식 시험 아님; student/lab_guides/P24_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,4,2,4,4,4,4
+P24-S06,P24,E24,공식 W02는 기관 HOLD,R04-R02,72.94,85,"P24-S06: X24/SIM17/E24; 기준값·scope·제출물 확인, 기존 제약 유지; student/lab_guides/P24_LAB_KO.md; qa/R02_P06_TECHNICAL_QA.json; 저자 평가, 독립/학습자 NOT_RUN",4,N/A,4,3,2,4,4,4,4

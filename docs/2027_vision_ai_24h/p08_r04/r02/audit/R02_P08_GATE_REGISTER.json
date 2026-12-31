@@ -1,0 +1,107 @@
+{
+  "inherited_snapshot": {
+    "inherited": {
+      "rights_and_group": "HOLD",
+      "institution_assessment": "HOLD",
+      "manufacturing_M0_M1_M2": "NOT_RUN",
+      "manufacturing_independent_test": "NOT_RUN",
+      "manufacturing_file_inspection": "NOT_RUN",
+      "bolts_yolo": "NOT_RUN",
+      "windows_actual": "NOT_RUN_EXCLUDED",
+      "lecture_rehearsal": "NOT_RUN",
+      "synthetic_execution": "PASS",
+      "synthetic_inspection_effectiveness": "FAIL",
+      "final_acceptance": "HOLD",
+      "r04_execution": "NOT_RUN"
+    },
+    "current": {
+      "G0": "PASS",
+      "G1": "HOLD",
+      "G2": "FAIL",
+      "G3": "HOLD",
+      "G4": "NOT_RUN",
+      "G5": "HOLD",
+      "G6": "NOT_RUN",
+      "G7": "NOT_RUN",
+      "G8": "HOLD"
+    },
+    "stage_records": {
+      "A": {
+        "artifact": "PASS",
+        "acceptance": "HOLD",
+        "reason": "145/145 text and ID; rubric/full-size not run"
+      },
+      "B": {
+        "artifact": "PASS",
+        "acceptance": "HOLD",
+        "reason": "24 periods private draft saved; independent review not run"
+      },
+      "C": {
+        "model": "PASS",
+        "browser": "PASS",
+        "acceptance": "HOLD",
+        "browser_evidence": "qa/simulation_browser_evidence.json",
+        "remaining": "keyboard/accessibility and full-size human review NOT_RUN"
+      },
+      "D": {
+        "artifact": "PASS",
+        "CPU": "PASS",
+        "Colab": "NOT_RUN",
+        "acceptance": "HOLD"
+      },
+      "E": {
+        "fixture": "PASS",
+        "actual_model_mutation": "NOT_RUN",
+        "acceptance": "HOLD"
+      },
+      "F": {
+        "CPU_fixture": "PASS",
+        "R03_effectiveness": "FAIL",
+        "new_neural": "NOT_RUN",
+        "manufacturer": "HOLD",
+        "criteria": "HOLD",
+        "colab_access": "NOT_RUN — Colab home displayed Sign in, current session unauthenticated"
+      },
+      "G": {
+        "delta": "PASS",
+        "PPTX": "NOT_RUN"
+      },
+      "H": {
+        "matrix": "PASS",
+        "time": "NOT_RUN"
+      },
+      "I": {
+        "candidate": "PASS",
+        "final_acceptance": "HOLD"
+      }
+    },
+    "rulings": [
+      "P05 decision lo<hi preserved; R04 simulation lo=hi separate conceptual policy",
+      "PPTX editing not claimed; A/C/F acceptance incomplete",
+      "M04 toy normalization, M07 conceptual label map; not actual Torch",
+      "No local Chromium binary; Node calculation is not browser verification",
+      "Private source derived in private scratch; only metadata on public repo",
+      "Browser actual GitHub Actions Chromium verified; old local browser NOT_RUN record preserved"
+    ]
+  },
+  "r02": {
+    "P00": "PASS",
+    "P01_author_pilot": "PASS",
+    "P02_concept_math": "PASS",
+    "P03_model": "PASS",
+    "P03_local_browser": "NOT_RUN",
+    "P03_CI_browser": "NOT_RUN_PENDING_CI",
+    "P04_candidate": "PASS",
+    "P05_candidate": "PASS",
+    "P06_author_QA": "PASS",
+    "P06_target_85": "HOLD",
+    "P06_independent": "NOT_RUN",
+    "P06_full_size_all": "NOT_RUN",
+    "P06_native_PowerPoint": "NOT_RUN",
+    "P07_time_plan": "PASS",
+    "P07_teacher_learner_rehearsal": "NOT_RUN",
+    "P08_conditional_candidate": "PASS",
+    "final_distribution": "HOLD"
+  },
+  "acceptance": "HOLD"
+}
