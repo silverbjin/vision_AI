@@ -1,0 +1,448 @@
+{
+  "baseline": "77db7ac6ce271d2ecf548ea5366b5fb2593e3ee4",
+  "manifest_blob": "8560422118b1bb2db44f19e34d9aa35932e14850",
+  "verified_local": 63,
+  "files": [
+    {
+      "path": "R02_P02_MECHANISM_GUIDE_KO.md",
+      "sha256": "785045dff346c36d277c50596aeeb3d8044eb235b47d2a4cdc2bd94f8d8aba9d",
+      "git_blob_sha": "a8d6d25eea08d3ca3adadd21c0be3c06a3f38589",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "README.md",
+      "sha256": "aee061b51eb6da3aa6392f270c784dc283cd192e5b9f47b4aa34a1aa9dc5bdbc",
+      "git_blob_sha": "1361626f083335da053c1d5d0d7fe18497a6541b",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "audit/R02_P00_ASSET_INVENTORY.json",
+      "sha256": "0d6ae3b023debb4842cf43b62683b0cc5b585595b358224f4145caea5ab141fe",
+      "git_blob_sha": "a4e930bf0edfe738d3f8c89e964c25eb543f8267",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "audit/R02_P00_BASELINE_REPORT_KO.md",
+      "sha256": "e068387886707b5c51740fe5739db818a79ff9a8e382773304b6083fbb55b6d1",
+      "git_blob_sha": "77974e870cd20d4942b36e3271a26f4901af40a4",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "audit/R02_P00_GATE_SNAPSHOT.json",
+      "sha256": "ee5225ae728a1242856db596866d74d94e03033c1cdca6edce9ee607ba36875f",
+      "git_blob_sha": "4700a6fd60595db22f60b67e880e6af0989c8366",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "audit/R02_P00_IMPROVEMENT_BACKLOG.csv",
+      "sha256": "1c54b32cf1fe86bf55fcac1451706920e5fcc1743a28d03a5d937e7583d98fe0",
+      "git_blob_sha": "d34fa2c76bb041d6aec70a2a6f70df81b84b4b40",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "audit/R02_P02_VISUAL_LEDGER.json",
+      "sha256": "9135c254361c8cfd3b30351ff9a8913af393c164518ce638fd3e345ae1e5cd90",
+      "git_blob_sha": "df730c0bb37cc75b0bed4ff43adbf7ac04d2b4e4",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "audit/R02_P05_SLIDE_MANIFEST.json",
+      "sha256": "ee62abbb86b45acadbde83d08bb5fb151965e5d238cbed6be4e0f2de4896913a",
+      "git_blob_sha": "3092451f1a4b4d3f129123028417e0fa8a0447ab",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "audit/R02_P05_TRACEABILITY_MATRIX.csv",
+      "sha256": "dd0997388adbf1c77723cabc656af6bb678ea204c4cf0a9cbe707f626899e420",
+      "git_blob_sha": "b44940036bdb21cec954af965d77eb87bf6fe430",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "audit/R02_P08_ACCEPTANCE_REPORT_KO.md",
+      "sha256": "96ea43dd909c4894125fb73efcd7562cf9543fa4d16ed5506cb05c9639108454",
+      "git_blob_sha": "3d2ee04310d17262602039375dc149d88d50f00e",
+      "rights": "own education or verified CI metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "audit/R02_P08_EVIDENCE_INDEX.json",
+      "sha256": "da763f1b8b91a64be21ac0223650731d15c122d9ca07f15afe792c6ea85eeb7a",
+      "git_blob_sha": "d16cbecfc14efadf3c9243c37de8f411ab657bc5",
+      "rights": "own education or verified CI metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "audit/R02_P08_GATE_REGISTER.json",
+      "sha256": "3453cc92f953b540b5a611de7869c3c2221287bf37299f45dd02bdb49f514a1f",
+      "git_blob_sha": "94e340d7ab4e4cf1b570f9ff4a82e198d6ead9a5",
+      "rights": "own education or verified CI metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "audit/R02_P08_REMAINING_WORK_KO.md",
+      "sha256": "40bfe0d9e7e0ff3698a29d5e64d458b2f074d9541a34aa23c49b0e22b97db29a",
+      "git_blob_sha": "c7fe045919221cf5f0a78f7f3c1cb18d7d12e64e",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "cases.json",
+      "sha256": "3c4d7ade650b11c1f41953acc1ab2a920d4c7be800506b2670337f4e78fba1d8",
+      "git_blob_sha": "2f403bfa96ff08eb490ef57a075972601fec6538",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "examples/run_examples.py",
+      "sha256": "77b54ea81d5a79f29d554f46367aeebeeb69c32fa84398faa173c89165429afd",
+      "git_blob_sha": "6f8a01000d75510633a8fd8e8d7171c8d7915acb",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "qa/R02_P01_PILOT_QA_KO.md",
+      "sha256": "5b707f52dbde05a4e00ad66a311ab4da4bf101ddfcf397276b81ec346b1f713a",
+      "git_blob_sha": "727ddff1ed188b40e3ba2778142ed23bacc5376b",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "qa/R02_P06_EDUCATIONAL_QA_KO.md",
+      "sha256": "dd0bd420c3124c0056f158d864c6ab2dd1ee37b58338ee4dcc4ac92af7afe454",
+      "git_blob_sha": "ac11ab2ef858a5424f33f11e809db58cb919d892",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "qa/R02_P06_REGRESSION_REPORT_KO.md",
+      "sha256": "e251bcb9bc4c85656c674194b49c97fee8604ec9ed16b8962cb637497df9f8b1",
+      "git_blob_sha": "a29a65e2311357faa14cf9d7b0e111a9c567cebc",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "qa/R02_P06_RENDERING_QA.json",
+      "sha256": "b522c9e391a44ae6aee275259c66bbdc8509f27e54ee4fb3f16843053d585656",
+      "git_blob_sha": "96142404ad4a6618eb3e92c56574a4fcce6e235e",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "qa/R02_P06_SLIDE_QUALITY_SCORES.csv",
+      "sha256": "43bc461f12a663379fd3d14e4957719cd766bcaf5afd652f95b93ca3268478b2",
+      "git_blob_sha": "0507c9c891af55da51d174e5df1feb5ca6249150",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "qa/R02_P06_TECHNICAL_QA.json",
+      "sha256": "8d2688998b74e9405ad23bab8b4c34b930dc5ceefcb8d04d0073c7ed2fddb389",
+      "git_blob_sha": "eecd31aa779169c6388ca3ef5ae94327359e2194",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "qa/test_examples.mjs",
+      "sha256": "675982ffe64adc9353a6897ebafcc4b8282e06a94e6d126dea8b2b4742a62227",
+      "git_blob_sha": "c1bf044e029c4e8ddf30fc39e76b3eced68128e0",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "qa/test_examples.py",
+      "sha256": "0b876a468108feec2c89ac14bcc0391f11a66e0968349e2823b9cdddd3407dd5",
+      "git_blob_sha": "bd29351126f11aaf23d1c281a856ed3a4c9530ba",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "qa/test_r02_browser.py",
+      "sha256": "d5da26aedb4ec48b7fb346749136eb16f6b863a030b7a7624ace7d5ae9fce4c9",
+      "git_blob_sha": "76f22682c4865b161589eb75bfdb0a6c5d6f62f7",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "qa/test_simulation_regression.mjs",
+      "sha256": "01623e12a95a773ba8cdfdbba2997840672df9ef13ee9141350a5a6b92367160",
+      "git_blob_sha": "b3df0565e74fe20fc21d8a6ab154122b8532932d",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "qa/validate_candidate.py",
+      "sha256": "05fc277b67769c47251fcb33941280605c8166b54ccc9f84454dafec501f6129",
+      "git_blob_sha": "9d5c8998c7ec45e2fb406a47aa94eef2b23ac1a6",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "rehearsal/R02_P07_REHEARSAL_REPORT_KO.md",
+      "sha256": "4b5b8fbd0afe82f1792ddc8b67c565b5bce5fb2a5683faddb96bfbe6877abb50",
+      "git_blob_sha": "9b6566a99168e9cf12cd84a109c9061822303941",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lab_guides/P01_LAB_KO.md",
+      "sha256": "1fbe450e9ebf52b2a640e0699a0c5954e90e5ff23be792a0b984965dae5d95fc",
+      "git_blob_sha": "25d0daca0ab17087fa57c39a40a6254b0dcf481c",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lab_guides/P02_LAB_KO.md",
+      "sha256": "22496ddd6bdf344c48cef60257a41539a594ba829e62cbd584c3d70a700a5465",
+      "git_blob_sha": "76a2380a5ac5c567f037e4544e5c0865e78ed644",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lab_guides/P03_LAB_KO.md",
+      "sha256": "a560903a7b59e226da551d36aa901c2d12f39f21579880c79e0cd1b92df3513c",
+      "git_blob_sha": "883211fa4eb7ac2c6e987c0b00232501f713d315",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lab_guides/P04_LAB_KO.md",
+      "sha256": "fed7b7d9b323586334e438d353a347d6c2cb0e002f01db151dcd76a273e93b64",
+      "git_blob_sha": "bee1ba5f03fa5c5b028783a246498352216f1479",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lab_guides/P05_LAB_KO.md",
+      "sha256": "34f06f261a6950cb61107257fce6847dfba264c1df177f54afce33762af90135",
+      "git_blob_sha": "9e796909eed14aaa56172bfed26374b189e5e7f8",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lab_guides/P06_LAB_KO.md",
+      "sha256": "c9ab328554780602e8650e6ee3f4e0578aadb861195d35a3939f2f2263411115",
+      "git_blob_sha": "91ac544803f8779cb37fe43276ed646518406b8a",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lab_guides/P07_LAB_KO.md",
+      "sha256": "fa48b6258cf757e97c55f2fd2fc57ce5998ca4c87887539bb1db06cc0ae45530",
+      "git_blob_sha": "91804d49769ab76b7e8c8771cbb7352f350b5f3d",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lab_guides/P08_LAB_KO.md",
+      "sha256": "b538732747f055314b0e9e2cd1ede19c2e394e80c80939197775ca3ef7a70bd5",
+      "git_blob_sha": "c383f9d7071b0a99f1618b8674c989099f6af07f",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lab_guides/P09_LAB_KO.md",
+      "sha256": "080551d87e601c5a27413e777f3db9c097b40be2b53f6ecd1c42dbccbdccdff3",
+      "git_blob_sha": "3691a531e0eca7e3874550d22df1f2bfbbc28bf4",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lab_guides/P10_LAB_KO.md",
+      "sha256": "ffe6057a934293b5c95f0fc12c8a45ddb760ced18f30de079d42161eaf6aa6be",
+      "git_blob_sha": "66fd0d3df0eb581b943513827c8742eafd00b49f",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lab_guides/P11_LAB_KO.md",
+      "sha256": "6bc8b66568cc0caa114b83099b796f39440cd076dd2dd0ee760b84c0afb4630c",
+      "git_blob_sha": "41b0332e58cb7c71c97498725e7f4c6d58db1bac",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lab_guides/P12_LAB_KO.md",
+      "sha256": "449df830f480491da0bf0b1fe4f4a1e871dc65dff19706e6d21c3914faf6566c",
+      "git_blob_sha": "591f3190a5878cd442dc7ed4ab483516124c3139",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lab_guides/P13_LAB_KO.md",
+      "sha256": "3d8ff4b8ee24512f4b4d11ccb0fe6f3f6e78bfe55bef7e500d74be53cf6178d8",
+      "git_blob_sha": "b4ee89a6e2713d3f2669f089da8c1c8d659e99c5",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lab_guides/P14_LAB_KO.md",
+      "sha256": "1da289faaceb974498d95d7c2fd14650db2c549c37ae64aa34a95b0d37b870f6",
+      "git_blob_sha": "95857046b9d47f1d54de1c1fe9c3a33fe6ffe411",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lab_guides/P15_LAB_KO.md",
+      "sha256": "fbdb3f6f96e74f2eeb559d952ab00d9ed311cd4e47552866a477ce473d2e57ee",
+      "git_blob_sha": "71f8ae69f671e7f7c965f82a2a9fda3e684430dd",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lab_guides/P16_LAB_KO.md",
+      "sha256": "7ecd8c92164998580c7d7ed58a1d6d256ff940483638a4593eb7c626d7e3a8db",
+      "git_blob_sha": "4434f13bbc682c38e29a9887fbe19d1dc0b23866",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lab_guides/P17_LAB_KO.md",
+      "sha256": "2eb3bf6906d6004ec60dce220d52e5b75aabe08f328e05502577488d38b4d10a",
+      "git_blob_sha": "9a276b60808a2dccfa239d6aee9cc99369af696e",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lab_guides/P18_LAB_KO.md",
+      "sha256": "c40ce66ab81941dc48026813bc7d35ca16e944a5829cac6c9c99ed91b214ad21",
+      "git_blob_sha": "fc819533a6c2c88bfb1b0d5783557cd00de45a69",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lab_guides/P19_LAB_KO.md",
+      "sha256": "ca8f24b83d700300f30c37f2194116847ac2eb9fbe1ab07e4b3af5a4ae62402e",
+      "git_blob_sha": "28ed209262a9512e97c879845858a3f195b6f065",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lab_guides/P20_LAB_KO.md",
+      "sha256": "f33f56f796fcffa3c15d38b79a68c852e5a1230887bb28dea4435d22d7d180f4",
+      "git_blob_sha": "d319d3238ff8b0872abc869a85ac935343dab1b2",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lab_guides/P21_LAB_KO.md",
+      "sha256": "2665590d7fe5b139c4e0a6b8ae41d908404ccd646b7338b8fea4d3659be3afa9",
+      "git_blob_sha": "95cfecd21eef1aa4b115c24a0edf8eb8ff2c72d4",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lab_guides/P22_LAB_KO.md",
+      "sha256": "ba8771be82a0f03b39f036a7ca6eff93874814330c2246471264e560d28e857a",
+      "git_blob_sha": "157794894cd6db95bddbf7f9a6dbd57148b02897",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lab_guides/P23_LAB_KO.md",
+      "sha256": "9598da5e909d839131b07df7e9691998a93abfb17ad6f4a033e2d540ac75717f",
+      "git_blob_sha": "f9a741691b26485304fd00644871f0dd0d2e7826",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lab_guides/P24_LAB_KO.md",
+      "sha256": "ac1fda5af5ac069999bc8c0438197560d73466ef70ac14bdcd89ebf48f0dbf44",
+      "git_blob_sha": "e119ce9e80c234a229ba099deace43b13cfb9942",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lectures/P08_R04_R02_24_PERIODS_KO.pptx",
+      "sha256": "bad211220b4ac84476edc564fae9944bf0a88c4b3a6893bde189cab52fd64c27",
+      "git_blob_sha": "e01a57ca428ef0e74caff549e4a195f5a7591b5c",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lectures/P08_R04_R02_DAY1_KO.pptx",
+      "sha256": "d508c135bfd8a97abad7595e13fb6c281f1eadadff11b2fa1745e3b9c2febe4c",
+      "git_blob_sha": "f0b6e8a11d633ab211504416637e5ad35ce4c8ee",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lectures/P08_R04_R02_DAY2_KO.pptx",
+      "sha256": "ab29314ceb384658b1d6bedbaaa03c6c19e7757071a47b6fdc9d2c36a80fcebb",
+      "git_blob_sha": "2cc79395223220e4ac657340ece1417b33ecc061",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lectures/P08_R04_R02_DAY3_KO.pptx",
+      "sha256": "bfef80a020a73dfda54421f287639a743109a46dc2be12bd659edac576b05431",
+      "git_blob_sha": "e0620f5c43e8065444e23c56ab22b60c0aec29f0",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lectures/P08_R04_R02_PILOT_KO.pptx",
+      "sha256": "c06844da654b34691ae034ac49342eb017d527d33ba1567a24fb79266978e566",
+      "git_blob_sha": "4e95940f45114fc31c11ab8c04252421f825bafa",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lectures/build_r02.mjs",
+      "sha256": "825385b46b294eed0002c7b8db066402394d9fca56e1aa4af8a2f7f031339325",
+      "git_blob_sha": "ca134cfdb4fcd6ebec083af4efd92c1183d1c1cd",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "student/lectures/lecture_content_r02.json",
+      "sha256": "3cbc875fe77c711661043eed94ef0174129969e448f68dfa379956e3c66b57e7",
+      "git_blob_sha": "bc942aba568a9569bf4fb99714d98dd4e3f4d31e",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "student/simulations/R02_SIMULATION_GUIDE_KO.md",
+      "sha256": "2775a8b06368897ef87c3156e3e2273cdccf06221c6ca06eb590b4b77ba02c2f",
+      "git_blob_sha": "bfaae1279e86dc301700774c50abf95f0495e4e2",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "student/simulations/Vision_AI_Interactive_Lab_KO_R02.html",
+      "sha256": "e17a72eccac5db591e9ef60824f4cfb0467e24dd1cc88f38660fecb48fcc6b37",
+      "git_blob_sha": "7386ce336ebae8120bc03a64cc6b8ad72a48f0a4",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "student/workbooks/R02_MUTATION_WORKBOOK_KO.md",
+      "sha256": "b961771adcce66ef8395f404cd33a24170815b650769e8de3f4aaeef064d5eae",
+      "git_blob_sha": "3638617b66331979cf7439aaf6c506ddbc3123a3",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "qa/R02_P03_BROWSER_ATTEMPT01_KO.md",
+      "sha256": "0a80813a625e72439c6d43e733c5ddecf58711fabb82567e5abe64104d8cc324",
+      "git_blob_sha": "03b6a1bf059cf63af024005f97e43badd85bc324",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "qa/R02_P03_CI_BROWSER_EVIDENCE.json",
+      "sha256": "e79c2b3771935c0c18e54a553a27c4712be7dc5ce9c16372cdde38bf95dd5ada",
+      "git_blob_sha": "fb05fcf6940bc8da97c51e1a472b80aa08853bb2",
+      "rights": "own education or verified CI metadata",
+      "public_candidate": true
+    }
+  ]
+}

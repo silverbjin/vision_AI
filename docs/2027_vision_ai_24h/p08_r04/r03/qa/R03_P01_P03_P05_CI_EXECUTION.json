@@ -1,0 +1,946 @@
+{
+  "basis": "9f37c4386155be49c578bfea1eade46229191da2",
+  "run_id": 52905680271,
+  "cpu_job": 163790785715,
+  "browser_job": 163790785281,
+  "cpu_artifact": 18305427309,
+  "cpu_artifact_zip_sha256": "6f5777114a9da78634f76a778a9dd17c5fe4b2b9674fee5c2435dcc1465e7568",
+  "browser_artifact": 18305976287,
+  "browser_artifact_zip_sha256": "6fa143ed29975c6388de0086d8e9dc9ce0ed45998154d15717badac69f053183",
+  "pilot_run": 52904843461,
+  "pilot_job": 163788062709,
+  "pilot_artifact": 18303844222,
+  "reports": [
+    {
+      "environment": {
+        "python": "3.11.18",
+        "torch": "2.7.1+cpu",
+        "torchvision": "0.22.1+cpu",
+        "device": "CPU",
+        "seed": 7,
+        "threads": 1
+      },
+      "scope": "educational self-generated inputs only; no actual manufacturer data/weights",
+      "checks": [
+        {
+          "id": "LAB03",
+          "status": "PASS",
+          "observed": {
+            "input": [
+              [
+                1,
+                2,
+                3
+              ],
+              [
+                4,
+                5,
+                6
+              ],
+              [
+                7,
+                8,
+                9
+              ]
+            ],
+            "kernel": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "feature": [
+              [
+                12,
+                16
+              ],
+              [
+                24,
+                28
+              ]
+            ]
+          },
+          "elapsed_ms": 1.641
+        },
+        {
+          "id": "LAB05",
+          "status": "PASS",
+          "observed": {
+            "standard": 72,
+            "depthwise": 18,
+            "pointwise": 8,
+            "shape": [
+              1,
+              4,
+              3,
+              3
+            ]
+          },
+          "elapsed_ms": 1.364
+        },
+        {
+          "id": "LAB06",
+          "status": "PASS",
+          "observed": {
+            "weights": "None",
+            "input": [
+              1,
+              3,
+              64,
+              64
+            ],
+            "features": [
+              {
+                "block": 0,
+                "shape": [
+                  1,
+                  16,
+                  32,
+                  32
+                ]
+              },
+              {
+                "block": 1,
+                "shape": [
+                  1,
+                  16,
+                  16,
+                  16
+                ]
+              },
+              {
+                "block": 2,
+                "shape": [
+                  1,
+                  24,
+                  8,
+                  8
+                ]
+              },
+              {
+                "block": 3,
+                "shape": [
+                  1,
+                  24,
+                  8,
+                  8
+                ]
+              },
+              {
+                "block": 4,
+                "shape": [
+                  1,
+                  40,
+                  4,
+                  4
+                ]
+              },
+              {
+                "block": 5,
+                "shape": [
+                  1,
+                  40,
+                  4,
+                  4
+                ]
+              },
+              {
+                "block": 6,
+                "shape": [
+                  1,
+                  40,
+                  4,
+                  4
+                ]
+              },
+              {
+                "block": 7,
+                "shape": [
+                  1,
+                  48,
+                  4,
+                  4
+                ]
+              },
+              {
+                "block": 8,
+                "shape": [
+                  1,
+                  48,
+                  4,
+                  4
+                ]
+              },
+              {
+                "block": 9,
+                "shape": [
+                  1,
+                  96,
+                  2,
+                  2
+                ]
+              },
+              {
+                "block": 10,
+                "shape": [
+                  1,
+                  96,
+                  2,
+                  2
+                ]
+              },
+              {
+                "block": 11,
+                "shape": [
+                  1,
+                  96,
+                  2,
+                  2
+                ]
+              },
+              {
+                "block": 12,
+                "shape": [
+                  1,
+                  576,
+                  2,
+                  2
+                ]
+              }
+            ],
+            "output_shape": [
+              1,
+              2
+            ],
+            "params": 1519906
+          },
+          "elapsed_ms": 121.994
+        },
+        {
+          "id": "LAB10",
+          "status": "PASS",
+          "observed": {
+            "logits": [
+              [
+                0,
+                0
+              ]
+            ],
+            "prob": [
+              [
+                0.5,
+                0.5
+              ]
+            ],
+            "loss": 0.6931471824645996,
+            "gradient": -1
+          },
+          "elapsed_ms": 0.687
+        },
+        {
+          "id": "LAB11",
+          "status": "PASS",
+          "observed": {
+            "initial_loss": 0.6931471824645996,
+            "gradient": -1,
+            "w": 0.10000000149011612,
+            "new_loss": 0.5981389284133911,
+            "lr": 0.1
+          },
+          "elapsed_ms": 0.807
+        },
+        {
+          "id": "LAB16",
+          "status": "PASS",
+          "observed": {
+            "tp": 1,
+            "tn": 1,
+            "fp": 1,
+            "fn": 1,
+            "review": 1,
+            "error": 1,
+            "precision": 0.5,
+            "recall": 0.5,
+            "coverage": 0.6666666666666666
+          },
+          "elapsed_ms": 0.37
+        },
+        {
+          "id": "LAB17",
+          "status": "PASS",
+          "observed": {
+            "boxes": [
+              [
+                0,
+                0,
+                10,
+                10
+              ],
+              [
+                3,
+                0,
+                13,
+                10
+              ]
+            ],
+            "iou": 0.5384615659713745,
+            "keep": [
+              0
+            ],
+            "scope": "torchvision NMS synthetic same-class; NOT YOLO"
+          },
+          "elapsed_ms": 0.507
+        }
+      ]
+    },
+    {
+      "environment": {
+        "python": "3.11.18",
+        "torch": "2.7.1+cpu",
+        "torchvision": "0.22.1+cpu",
+        "device": "CPU",
+        "seed": 7,
+        "threads": 1
+      },
+      "scope": "educational self-generated inputs only; no actual manufacturer data/weights",
+      "checks": [
+        {
+          "id": "LAB01",
+          "status": "PASS",
+          "observed": {
+            "hwc": [
+              1,
+              2,
+              3
+            ],
+            "chw": [
+              3,
+              1,
+              2
+            ],
+            "dtype": "torch.uint8",
+            "pixel": [
+              200,
+              80,
+              30
+            ]
+          },
+          "elapsed_ms": 0.359
+        },
+        {
+          "id": "LAB02",
+          "status": "PASS",
+          "observed": {
+            "shape": [
+              3,
+              4,
+              4
+            ],
+            "scaled": 0.501960813999176,
+            "normalized": 0.003921627998352051
+          },
+          "elapsed_ms": 0.671
+        },
+        {
+          "id": "LAB03",
+          "status": "PASS",
+          "observed": {
+            "input": [
+              [
+                1,
+                2,
+                3
+              ],
+              [
+                4,
+                5,
+                6
+              ],
+              [
+                7,
+                8,
+                9
+              ]
+            ],
+            "kernel": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "feature": [
+              [
+                12,
+                16
+              ],
+              [
+                24,
+                28
+              ]
+            ]
+          },
+          "elapsed_ms": 0.795
+        },
+        {
+          "id": "LAB04",
+          "status": "PASS",
+          "observed": {
+            "stride1": [
+              2,
+              2
+            ],
+            "stride2": [
+              1,
+              1
+            ],
+            "pad1": [
+              4,
+              4
+            ],
+            "corner": 1
+          },
+          "elapsed_ms": 0.65
+        },
+        {
+          "id": "LAB05",
+          "status": "PASS",
+          "observed": {
+            "standard": 72,
+            "depthwise": 18,
+            "pointwise": 8,
+            "shape": [
+              1,
+              4,
+              3,
+              3
+            ]
+          },
+          "elapsed_ms": 1.289
+        },
+        {
+          "id": "LAB06",
+          "status": "PASS",
+          "observed": {
+            "weights": "None",
+            "input": [
+              1,
+              3,
+              64,
+              64
+            ],
+            "features": [
+              {
+                "block": 0,
+                "shape": [
+                  1,
+                  16,
+                  32,
+                  32
+                ]
+              },
+              {
+                "block": 1,
+                "shape": [
+                  1,
+                  16,
+                  16,
+                  16
+                ]
+              },
+              {
+                "block": 2,
+                "shape": [
+                  1,
+                  24,
+                  8,
+                  8
+                ]
+              },
+              {
+                "block": 3,
+                "shape": [
+                  1,
+                  24,
+                  8,
+                  8
+                ]
+              },
+              {
+                "block": 4,
+                "shape": [
+                  1,
+                  40,
+                  4,
+                  4
+                ]
+              },
+              {
+                "block": 5,
+                "shape": [
+                  1,
+                  40,
+                  4,
+                  4
+                ]
+              },
+              {
+                "block": 6,
+                "shape": [
+                  1,
+                  40,
+                  4,
+                  4
+                ]
+              },
+              {
+                "block": 7,
+                "shape": [
+                  1,
+                  48,
+                  4,
+                  4
+                ]
+              },
+              {
+                "block": 8,
+                "shape": [
+                  1,
+                  48,
+                  4,
+                  4
+                ]
+              },
+              {
+                "block": 9,
+                "shape": [
+                  1,
+                  96,
+                  2,
+                  2
+                ]
+              },
+              {
+                "block": 10,
+                "shape": [
+                  1,
+                  96,
+                  2,
+                  2
+                ]
+              },
+              {
+                "block": 11,
+                "shape": [
+                  1,
+                  96,
+                  2,
+                  2
+                ]
+              },
+              {
+                "block": 12,
+                "shape": [
+                  1,
+                  576,
+                  2,
+                  2
+                ]
+              }
+            ],
+            "output_shape": [
+              1,
+              2
+            ],
+            "params": 1519906
+          },
+          "elapsed_ms": 117.149
+        },
+        {
+          "id": "LAB07",
+          "status": "PASS",
+          "observed": {
+            "input": [
+              -4,
+              -2,
+              0,
+              3,
+              4
+            ],
+            "output": [
+              0,
+              -0.3333333432674408,
+              0,
+              3,
+              4
+            ],
+            "gradient": [
+              0,
+              -0.1666666865348816,
+              0.5,
+              1.5,
+              1
+            ]
+          },
+          "elapsed_ms": 0.609
+        },
+        {
+          "id": "LAB08",
+          "status": "PASS",
+          "observed": {
+            "pooled": [
+              2,
+              3
+            ],
+            "gate": [
+              0.5,
+              0.6666666865348816
+            ],
+            "scaled": [
+              0.5,
+              1.5,
+              1.3333333730697632,
+              2.6666667461395264
+            ],
+            "residual": [
+              1.5,
+              4.5,
+              3.3333334922790527,
+              6.6666669845581055
+            ]
+          },
+          "elapsed_ms": 0.288
+        },
+        {
+          "id": "LAB09",
+          "status": "PASS",
+          "observed": {
+            "z": 6,
+            "loss": 36,
+            "dz": 12,
+            "dw": 36
+          },
+          "elapsed_ms": 0.298
+        },
+        {
+          "id": "LAB10",
+          "status": "PASS",
+          "observed": {
+            "logits": [
+              [
+                0,
+                0
+              ]
+            ],
+            "prob": [
+              [
+                0.5,
+                0.5
+              ]
+            ],
+            "loss": 0.6931471824645996,
+            "gradient": -1
+          },
+          "elapsed_ms": 0.423
+        },
+        {
+          "id": "LAB11",
+          "status": "PASS",
+          "observed": {
+            "initial_loss": 0.6931471824645996,
+            "gradient": -1,
+            "w": 0.10000000149011612,
+            "new_loss": 0.5981389284133911,
+            "lr": 0.1
+          },
+          "elapsed_ms": 0.858
+        },
+        {
+          "id": "LAB12",
+          "status": "PASS",
+          "observed": {
+            "back_grad_none": true,
+            "back_unchanged": true,
+            "head_changed": true
+          },
+          "elapsed_ms": 0.631
+        },
+        {
+          "id": "LAB13",
+          "status": "PASS",
+          "observed": {
+            "frozen_affine": true,
+            "train_mean": [
+              0.4000000059604645
+            ],
+            "eval_mean": [
+              0.4000000059604645
+            ]
+          },
+          "elapsed_ms": 0.389
+        },
+        {
+          "id": "LAB14",
+          "status": "PASS",
+          "observed": {
+            "keys": [
+              "weight",
+              "bias"
+            ],
+            "same_output": true,
+            "temporary": true
+          },
+          "elapsed_ms": 2.91
+        },
+        {
+          "id": "LAB15",
+          "status": "PASS",
+          "observed": {
+            "groups": [
+              [
+                "A",
+                "train"
+              ],
+              [
+                "B",
+                "val"
+              ],
+              [
+                "C",
+                "test"
+              ]
+            ],
+            "independent_by_declared_group": true,
+            "scope": "toy group identifiers; no physical group proof"
+          },
+          "elapsed_ms": 0.158
+        },
+        {
+          "id": "LAB16",
+          "status": "PASS",
+          "observed": {
+            "tp": 1,
+            "tn": 1,
+            "fp": 1,
+            "fn": 1,
+            "review": 1,
+            "error": 1,
+            "precision": 0.5,
+            "recall": 0.5,
+            "coverage": 0.6666666666666666
+          },
+          "elapsed_ms": 0.311
+        },
+        {
+          "id": "LAB17",
+          "status": "PASS",
+          "observed": {
+            "boxes": [
+              [
+                0,
+                0,
+                10,
+                10
+              ],
+              [
+                3,
+                0,
+                13,
+                10
+              ]
+            ],
+            "iou": 0.5384615659713745,
+            "keep": [
+              0
+            ],
+            "scope": "torchvision NMS synthetic same-class; NOT YOLO"
+          },
+          "elapsed_ms": 0.545
+        },
+        {
+          "id": "LAB18",
+          "status": "PASS",
+          "observed": {
+            "decisions": [
+              "OK",
+              "REVIEW",
+              "NG",
+              "ERROR"
+            ],
+            "serial_ms": 100,
+            "estimated_fps": 10,
+            "scope": "own mock input; no camera timing"
+          },
+          "elapsed_ms": 0.154
+        }
+      ]
+    },
+    {
+      "torch": "2.7.1+cpu",
+      "torchvision": "0.22.1+cpu",
+      "checks": [
+        {
+          "id": "M01",
+          "baseline": "PASS",
+          "fault_detected": true,
+          "restored": "PASS",
+          "status": "PASS",
+          "scope": "actual torch/PIL or own Python contract, not manufacturing"
+        },
+        {
+          "id": "M02",
+          "baseline": "PASS",
+          "fault_detected": true,
+          "restored": "PASS",
+          "status": "PASS",
+          "scope": "actual torch/PIL or own Python contract, not manufacturing"
+        },
+        {
+          "id": "M03",
+          "baseline": "PASS",
+          "fault_detected": true,
+          "restored": "PASS",
+          "status": "PASS",
+          "scope": "actual torch/PIL or own Python contract, not manufacturing"
+        },
+        {
+          "id": "M04",
+          "baseline": "PASS",
+          "fault_detected": true,
+          "restored": "PASS",
+          "status": "PASS",
+          "scope": "actual torch/PIL or own Python contract, not manufacturing"
+        },
+        {
+          "id": "M05",
+          "baseline": "PASS",
+          "fault_detected": true,
+          "restored": "PASS",
+          "status": "PASS",
+          "scope": "actual torch/PIL or own Python contract, not manufacturing"
+        },
+        {
+          "id": "M06",
+          "baseline": "PASS",
+          "fault_detected": true,
+          "restored": "PASS",
+          "status": "PASS",
+          "scope": "actual torch/PIL or own Python contract, not manufacturing"
+        },
+        {
+          "id": "M07",
+          "baseline": "PASS",
+          "fault_detected": true,
+          "restored": "PASS",
+          "status": "PASS",
+          "scope": "actual torch/PIL or own Python contract, not manufacturing"
+        },
+        {
+          "id": "M08",
+          "baseline": "PASS",
+          "fault_detected": true,
+          "restored": "PASS",
+          "status": "PASS",
+          "scope": "actual torch/PIL or own Python contract, not manufacturing"
+        },
+        {
+          "id": "M09",
+          "baseline": "PASS",
+          "fault_detected": true,
+          "restored": "PASS",
+          "status": "PASS",
+          "scope": "actual torch/PIL or own Python contract, not manufacturing"
+        },
+        {
+          "id": "M10",
+          "baseline": "PASS",
+          "fault_detected": true,
+          "restored": "PASS",
+          "status": "PASS",
+          "scope": "actual torch/PIL or own Python contract, not manufacturing"
+        },
+        {
+          "id": "M11",
+          "baseline": "PASS",
+          "fault_detected": true,
+          "restored": "PASS",
+          "status": "PASS",
+          "scope": "actual torch/PIL or own Python contract, not manufacturing"
+        },
+        {
+          "id": "M12",
+          "baseline": "PASS",
+          "fault_detected": true,
+          "restored": "PASS",
+          "status": "PASS",
+          "scope": "actual torch/PIL or own Python contract, not manufacturing"
+        },
+        {
+          "id": "M13",
+          "baseline": "PASS",
+          "fault_detected": true,
+          "restored": "PASS",
+          "status": "PASS",
+          "scope": "actual torch/PIL or own Python contract, not manufacturing"
+        },
+        {
+          "id": "M14",
+          "baseline": "PASS",
+          "fault_detected": true,
+          "restored": "PASS",
+          "status": "PASS",
+          "scope": "actual torch/PIL or own Python contract, not manufacturing"
+        },
+        {
+          "id": "M15",
+          "baseline": "PASS",
+          "fault_detected": true,
+          "restored": "PASS",
+          "status": "PASS",
+          "scope": "actual torch/PIL or own Python contract, not manufacturing"
+        },
+        {
+          "id": "M16",
+          "baseline": "PASS",
+          "fault_detected": true,
+          "restored": "PASS",
+          "status": "PASS",
+          "scope": "actual torch/PIL or own Python contract, not manufacturing"
+        },
+        {
+          "id": "M17",
+          "baseline": "PASS",
+          "fault_detected": true,
+          "restored": "PASS",
+          "status": "PASS",
+          "scope": "actual torch/PIL or own Python contract, not manufacturing"
+        },
+        {
+          "id": "M18",
+          "baseline": "PASS",
+          "fault_detected": true,
+          "restored": "PASS",
+          "status": "PASS",
+          "scope": "actual torch/PIL or own Python contract, not manufacturing"
+        }
+      ]
+    }
+  ],
+  "browser_log_line": "2026-12-31T05:03:57.5322455Z 24 baseline/mutation/restore + 23 direct + export/reset + keyboard PASS 151.0.7922.34",
+  "browser_checks": {
+    "period_suites": 24,
+    "direct_sim": 23,
+    "step_navigation": 23,
+    "auto": "PASS",
+    "external_requests": 0,
+    "page_errors": 0,
+    "scope": "asserted by test_r03_browser.py successful run, no Windows/Colab"
+  }
+}

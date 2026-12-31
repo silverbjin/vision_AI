@@ -1,0 +1,39 @@
+{
+  "files": [
+    {
+      "file": "P08_R04_R03_24_PERIODS_KO.pptx",
+      "sha256": "8602f43f181d72d3cad1f5872e2def98001fa88d30a1dcc8df0e6ab88d4d6152",
+      "reopen": "PASS",
+      "slide_count": 145,
+      "out_of_bounds": 0
+    },
+    {
+      "file": "P08_R04_R03_DAY1_KO.pptx",
+      "sha256": "51d77440471100013ec5b164a7719255e8491e147e5b36b72d5df90727a7be0e",
+      "reopen": "PASS",
+      "slide_count": 49,
+      "out_of_bounds": 0
+    },
+    {
+      "file": "P08_R04_R03_DAY2_KO.pptx",
+      "sha256": "1feca72b79c086e0a0d511370c240200973796e57fdebb2a1a1347d5bc6dcdb6",
+      "reopen": "PASS",
+      "slide_count": 49,
+      "out_of_bounds": 0
+    },
+    {
+      "file": "P08_R04_R03_DAY3_KO.pptx",
+      "sha256": "e7ddd002ec6f031f37120387bf3194dbb0e59f8f43dcfb8a5b863020d22b3a7e",
+      "reopen": "PASS",
+      "slide_count": 49,
+      "out_of_bounds": 0
+    }
+  ],
+  "render_count": 292,
+  "text_match": 144,
+  "pixel_match": 144,
+  "dimensions": "1280x720",
+  "native_powerpoint": "NOT_RUN",
+  "full_size_human_review": "NOT_RUN",
+  "scope": "artifact-tool render, python-pptx reopen, bounds and pixel comparison; not clipping/overlap certification"
+}

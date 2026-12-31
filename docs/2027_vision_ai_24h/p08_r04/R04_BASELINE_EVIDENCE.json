@@ -1,0 +1,265 @@
+{
+  "date_kst": "2026-12-31",
+  "repository": "silverbjin/vision_AI",
+  "baseline_pr": 8,
+  "baseline_ref": "docs/p08-finalization-r01",
+  "baseline_commit": "f7ea7c74f1e7dd76a952c86f226e443418e404dc",
+  "check_scope": "remote connector direct content/metadata retrieval; 24 Markdown first headings and blob SHA, 4 PPTX base64 ZIP prefix and blob SHA; R03 render/package and execution evidence read, not newly rerun; no new slide scoring or private instructor file read",
+  "source_git_blob_sha": {
+    "P04_SESSION_PLAN_KO.md": "b616181151b440f9eb8bc25847eb22eb99c245c0",
+    "P06_ACCEPTANCE_REPORT_KO.md": "413cb915dd5a9d5c9740907894388ba981c8adfa",
+    "p07_qa/session_map.json": "83bc47ed5b663d0ea72f1bf446c46dc8b5aa6d1e",
+    "P08_R02_PROVENANCE_REPORT_KO.md": "106b632400ff4ff8dc6630c9d56b941153951ec8",
+    "P08_R03_DECISIONS_KO.md": "5f3f130c3a4b60b89399b527f8873cc32b2ed0ae",
+    "p08_r03/full/lecture_content.json": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "p08_r03/full/P01_STUDENT_KO.md": "33558216baabad2247e871ca32fb661da12e7111",
+    "p08_r03/full/P02_STUDENT_KO.md": "e2de5f198fdcac958c3c1b9dae1ed0334c9f8500",
+    "p08_r03/full/P03_STUDENT_KO.md": "e6ec66016c61451afe1838f94a3681b6a55d1c81",
+    "p08_r03/full/P04_STUDENT_KO.md": "e215c973d4faef58dbf91f675879ad05d7db2352",
+    "p08_r03/full/P05_STUDENT_KO.md": "920ccf173c6ece368c33df384144d0ae12428b2c",
+    "p08_r03/full/P06_STUDENT_KO.md": "8c5dd0e82d742149c5ef4aa1623fa29077a8ddce",
+    "p08_r03/full/P07_STUDENT_KO.md": "f2ef58b6c801c33021e5f19fbad346e035038b4b",
+    "p08_r03/full/P08_R03_24_PERIODS_KO.pptx": "0b707cc72097724fcbdf022e9448faa2e1d4170b",
+    "p08_r03/full/P08_R03_DAY1_KO.pptx": "e15bdb3bc0d23d4f4b9830695a604edc0db1dcf7",
+    "p08_r03/full/P08_R03_DAY2_KO.pptx": "e2aa1dfaa42d7b23e1f07cc3840d8da4f2579552",
+    "p08_r03/full/P08_R03_DAY3_KO.pptx": "f01cc004936460570e4ef3572628d97b268c910e",
+    "p08_r03/full/P08_R03_FULL_QA_KO.md": "775bc11d37783fb0b95e17018ba7c68e33ae3f02",
+    "p08_r03/full/P08_R03_TEMPLATE_LOCK_KO.md": "8349ec2703503ac5922bed69d0e29678a400b799",
+    "p08_r03/full/P08_STUDENT_KO.md": "ac49bbcacb37c828d68fe3f2199f7e2796e86be6",
+    "p08_r03/full/P09_STUDENT_KO.md": "58fae6f4591cb29169b89e6ee01e2806eec59a87",
+    "p08_r03/full/P10_STUDENT_KO.md": "2a77aa6a6d58eeafc1aadaf08f9a26a9ccb66c51",
+    "p08_r03/full/P11_STUDENT_KO.md": "066caa61ed5abe293afc78c9a5ec754094702f47",
+    "p08_r03/full/P12_STUDENT_KO.md": "ee29e69c79274815bcd6a1d8e3a50bc5fc1143cc",
+    "p08_r03/full/P13_STUDENT_KO.md": "4f99d09604df1d0c778a1067db67dfaed304e0a8",
+    "p08_r03/full/P14_STUDENT_KO.md": "f1dfb12123b4a7ba365c2360f4836ade3572d292",
+    "p08_r03/full/P15_STUDENT_KO.md": "3fa5b9f1f8ea20efa10bfddfc2534d9d0f133f77",
+    "p08_r03/full/P16_STUDENT_KO.md": "b9d55e94ac8c6dd915676d301236d1f4370a6f45",
+    "p08_r03/full/P17_STUDENT_KO.md": "f7f59bd6a4e812f5ed49e184a10e4deabca1a05a",
+    "p08_r03/full/P18_STUDENT_KO.md": "3b23b2c168f455fb0289adcf33e4304d1d2febcb",
+    "p08_r03/full/P19_STUDENT_KO.md": "921e1d2f7dc4f504d8923bd4ee69ea318557e593",
+    "p08_r03/full/P20_STUDENT_KO.md": "8335d318baed78a097f62a4ff1515592442b6ef3",
+    "p08_r03/full/P21_STUDENT_KO.md": "6910d086cd57ca47fb116934646144a078b8bc62",
+    "p08_r03/full/P22_STUDENT_KO.md": "8653c155fde22affa00f404ea732532a7060375d",
+    "p08_r03/full/P23_STUDENT_KO.md": "fdb5c77f8003932a75fc0e5c8a39aba46b05d5a3",
+    "p08_r03/full/P24_STUDENT_KO.md": "d6ef8a5ee0b4960dbe1c3568ad6816b42a8be0bb",
+    "p08_r03/full/qa/colab_cpu_rehearsal.json": "3593d286207bead7bd66b144c2c7bac3132751b4",
+    "p08_r03/full/qa/colab_gpu_rehearsal.json": "9372719667786c9f053b8adf797a8b7bf9640766",
+    "p08_r03/full/qa/rehearsal_matrix.json": "52ebc2e3bc63f8ff075c21914ce0550efb2dc404",
+    "p08_r03/full/slide_manifest.json": "210062b021f1a56be2188c548e630ca93917aec1",
+    "p08_r03/full/source_manifest.json": "9fdcc128c84017d1dd7113bc86d2876cbfcf43fb",
+    "p08_r03/full/validate_r03.py": "03a846ba637bc157e7a5813421b461974cd45509",
+    "p08_r03/full/visual_ledger.json": "b5573b7e2089da3fbe80e23b2432027ffae1090b"
+  },
+  "counts": {
+    "periods": 24,
+    "days": 3,
+    "periods_per_day": [
+      8,
+      8,
+      8
+    ],
+    "instruction_minutes": 1200,
+    "break_minutes": 240,
+    "body_slides": 144,
+    "visual_ids": 144,
+    "student_md": 24,
+    "pptx": 4,
+    "integrated_expected_slides": 145,
+    "day_expected_slides": [
+      49,
+      49,
+      49
+    ],
+    "rehearsal_not_run": 24,
+    "manifest_public_candidate_files": 52
+  },
+  "prior_ci": {
+    "push": [
+      52830413768,
+      52830414135
+    ],
+    "pull_request": [
+      52830421994,
+      52830422360
+    ],
+    "status": "PASS"
+  },
+  "observed": {
+    "cpu": {
+      "status": "PASS",
+      "scope": "P07 CPU representative notebook Run all; synthetic fixtures and mock scores only",
+      "cells": 2,
+      "observed": {
+        "scope": "SYNTHETIC_FIXTURES_AND_MOCK_SCORES_ONLY",
+        "manifest_rows": 6,
+        "group_leak": "REJECTED",
+        "fixed_test": "PASS",
+        "changed_test": "REJECTED",
+        "image": [
+          "RGB",
+          [
+            32,
+            24
+          ],
+          [
+            224,
+            224
+          ]
+        ],
+        "boundaries": [
+          "OK",
+          "REVIEW",
+          "NG",
+          "ERROR"
+        ],
+        "metrics": {
+          "TP": 1,
+          "TN": 1,
+          "FP": 1,
+          "FN": 1,
+          "review": 1,
+          "error": 1,
+          "coverage": 0.6666666666666666,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5,
+          "miss_rate": 0.5,
+          "false_alarm_rate": 0.5
+        },
+        "bbox": [
+          "OK",
+          "NG",
+          "NG"
+        ],
+        "file": [
+          "OK",
+          "REVIEW",
+          "NG",
+          "ERROR",
+          "ERROR"
+        ]
+      }
+    },
+    "gpu": {
+      "execution": "PASS",
+      "inspection_effectiveness": "FAIL",
+      "scope": "SYNTHETIC_SMOKE_ONLY_RANDOM_INIT_NO_EXTERNAL_DATA_WEIGHTS",
+      "runtime": "ENV 3.13.18 2.14.1+cu130 0.29.1+cu130 Tesla T4",
+      "train": [
+        {
+          "name": "S0",
+          "seconds": 3.254,
+          "history": [
+            [
+              0.5758753716945648,
+              0.5
+            ],
+            [
+              0.13888106122612953,
+              0.5
+            ],
+            [
+              0.007244911161251366,
+              0.5
+            ],
+            [
+              0.0003865945473080501,
+              0.5
+            ],
+            [
+              0.00011351954162819311,
+              0.5
+            ]
+          ],
+          "threshold": [
+            0.45,
+            0.55
+          ]
+        },
+        {
+          "name": "S1",
+          "seconds": 0.519,
+          "history": [
+            [
+              0.6307651400566101,
+              0.5
+            ],
+            [
+              0.41859525442123413,
+              0.5
+            ],
+            [
+              0.21051794290542603,
+              0.5
+            ],
+            [
+              0.08686808496713638,
+              0.5
+            ],
+            [
+              0.03220440819859505,
+              0.5
+            ]
+          ],
+          "threshold": [
+            0.45,
+            0.55
+          ]
+        }
+      ],
+      "test": {
+        "S0": {
+          "TP": 0,
+          "TN": 0,
+          "FP": 0,
+          "FN": 0,
+          "review": 16,
+          "error": 0,
+          "coverage": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "miss_rate": null,
+          "false_alarm_rate": null
+        },
+        "S1": {
+          "TP": 0,
+          "TN": 0,
+          "FP": 0,
+          "FN": 0,
+          "review": 16,
+          "error": 0,
+          "coverage": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "miss_rate": null,
+          "false_alarm_rate": null
+        }
+      },
+      "file": {
+        "count": 16,
+        "seconds": 0.223,
+        "decisions": {
+          "REVIEW": 16
+        },
+        "missing": "ERROR"
+      }
+    }
+  },
+  "gates": {
+    "rights_and_group": "HOLD",
+    "institution_assessment": "HOLD",
+    "manufacturing_M0_M1_M2": "NOT_RUN",
+    "manufacturing_independent_test": "NOT_RUN",
+    "manufacturing_file_inspection": "NOT_RUN",
+    "bolts_yolo": "NOT_RUN",
+    "windows_actual": "NOT_RUN_EXCLUDED",
+    "lecture_rehearsal": "NOT_RUN",
+    "synthetic_execution": "PASS",
+    "synthetic_inspection_effectiveness": "FAIL",
+    "final_acceptance": "HOLD",
+    "r04_execution": "NOT_RUN"
+  },
+  "verification": "PASS: count/ID, 50min map/evidence, asset existence and ZIP prefix, R03 logged CPU/GPU status, prior CI. Full-size visual/content and all-file byte hash validation not rerun in this planning turn."
+}

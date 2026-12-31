@@ -1,0 +1,1298 @@
+[
+  {
+    "slide_id": "P01-S01",
+    "case": "X01",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P01-S02",
+    "case": "X01",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P01-S03",
+    "case": "X01",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": "0.9≥0.5, 0.3<0.5; 관측 (1,0), 요구 (1,1)"
+  },
+  {
+    "slide_id": "P01-S04",
+    "case": "X01",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P01-S05",
+    "case": "X01",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P01-S06",
+    "case": "X01",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P02-S01",
+    "case": "X02",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P02-S02",
+    "case": "X02",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P02-S03",
+    "case": "X02",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": "train A, val B, test C; 교집합 ∅"
+  },
+  {
+    "slide_id": "P02-S04",
+    "case": "X02",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P02-S05",
+    "case": "X02",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P02-S06",
+    "case": "X02",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P03-S01",
+    "case": "X03",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P03-S02",
+    "case": "X03",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P03-S03",
+    "case": "X03",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": "HWC (1,1,3): [200,80,30]; CHW (3,1,1)"
+  },
+  {
+    "slide_id": "P03-S04",
+    "case": "X03",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P03-S05",
+    "case": "X03",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P03-S06",
+    "case": "X03",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P04-S01",
+    "case": "X04",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P04-S02",
+    "case": "X04",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P04-S03",
+    "case": "X04",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": "3×3 입력, 2×2 all-one, 첫 창 1+2+4+5=12; 출력 2×2"
+  },
+  {
+    "slide_id": "P04-S04",
+    "case": "X04",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P04-S05",
+    "case": "X04",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P04-S06",
+    "case": "X04",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P05-S01",
+    "case": "X05",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P05-S02",
+    "case": "X05",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P05-S03",
+    "case": "X05",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": "z=0; p=.5; L=ln2≈.693; grad=−1; w′=.1"
+  },
+  {
+    "slide_id": "P05-S04",
+    "case": "X05",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P05-S05",
+    "case": "X05",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P05-S06",
+    "case": "X05",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P06-S01",
+    "case": "X06",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P06-S02",
+    "case": "X06",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P06-S03",
+    "case": "X06",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": "train=1/5=.2; val=.25+.06·|4−4|=.25"
+  },
+  {
+    "slide_id": "P06-S04",
+    "case": "X06",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P06-S05",
+    "case": "X06",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P06-S06",
+    "case": "X06",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P07-S01",
+    "case": "X07",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P07-S02",
+    "case": "X07",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P07-S03",
+    "case": "X07",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": "4−.1×8=3.2; loss=10.24"
+  },
+  {
+    "slide_id": "P07-S04",
+    "case": "X07",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P07-S05",
+    "case": "X07",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P07-S06",
+    "case": "X07",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P08-S01",
+    "case": "X08",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P08-S02",
+    "case": "X08",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P08-S03",
+    "case": "X08",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": "freeze=1 → w′=2; 해제 시 w−lr·g"
+  },
+  {
+    "slide_id": "P08-S04",
+    "case": "X08",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P08-S05",
+    "case": "X08",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P08-S06",
+    "case": "X08",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P09-S01",
+    "case": "X09",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P09-S02",
+    "case": "X09",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P09-S03",
+    "case": "X09",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": "4→3.2→2.56; 2회 업데이트"
+  },
+  {
+    "slide_id": "P09-S04",
+    "case": "X09",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P09-S05",
+    "case": "X09",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P09-S06",
+    "case": "X09",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P10-S01",
+    "case": "X10",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P10-S02",
+    "case": "X10",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P10-S03",
+    "case": "X10",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": "score=.60≥hi=.60; NG"
+  },
+  {
+    "slide_id": "P10-S04",
+    "case": "X10",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P10-S05",
+    "case": "X10",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P10-S06",
+    "case": "X10",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P11-S01",
+    "case": "X11",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P11-S02",
+    "case": "X11",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P11-S03",
+    "case": "X11",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": "clip([.1,.2,.8,.9]+.2,0,1)"
+  },
+  {
+    "slide_id": "P11-S04",
+    "case": "X11",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P11-S05",
+    "case": "X11",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P11-S06",
+    "case": "X11",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P12-S01",
+    "case": "X12",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P12-S02",
+    "case": "X12",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P12-S03",
+    "case": "X12",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": "target=1, map [OK,NG] → NG"
+  },
+  {
+    "slide_id": "P12-S04",
+    "case": "X12",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P12-S05",
+    "case": "X12",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P12-S06",
+    "case": "X12",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P13-S01",
+    "case": "X13",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P13-S02",
+    "case": "X13",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P13-S03",
+    "case": "X13",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": "(128/255−.5)/.5≈.003922"
+  },
+  {
+    "slide_id": "P13-S04",
+    "case": "X13",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P13-S05",
+    "case": "X13",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P13-S06",
+    "case": "X13",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P14-S01",
+    "case": "X14",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P14-S02",
+    "case": "X14",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P14-S03",
+    "case": "X14",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": "5−1−1=3"
+  },
+  {
+    "slide_id": "P14-S04",
+    "case": "X14",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P14-S05",
+    "case": "X14",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P14-S06",
+    "case": "X14",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P15-S01",
+    "case": "X15",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P15-S02",
+    "case": "X15",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P15-S03",
+    "case": "X15",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": "가상 fixed test T1=NG 일치"
+  },
+  {
+    "slide_id": "P15-S04",
+    "case": "X15",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P15-S05",
+    "case": "X15",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P15-S06",
+    "case": "X15",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P16-S01",
+    "case": "X16",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P16-S02",
+    "case": "X16",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P16-S03",
+    "case": "X16",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": "픽셀 x=0, flip=0 → 0; 변경 시 반대쪽"
+  },
+  {
+    "slide_id": "P16-S04",
+    "case": "X16",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P16-S05",
+    "case": "X16",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P16-S06",
+    "case": "X16",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P17-S01",
+    "case": "X17",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P17-S02",
+    "case": "X17",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P17-S03",
+    "case": "X17",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": "P=1/2, R=1/2, F1=1/2; coverage=4/6"
+  },
+  {
+    "slide_id": "P17-S04",
+    "case": "X17",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P17-S05",
+    "case": "X17",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P17-S06",
+    "case": "X17",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P18-S01",
+    "case": "X18",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P18-S02",
+    "case": "X18",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P18-S03",
+    "case": "X18",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": "가상 score .2<.4 → OK"
+  },
+  {
+    "slide_id": "P18-S04",
+    "case": "X18",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P18-S05",
+    "case": "X18",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P18-S06",
+    "case": "X18",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P19-S01",
+    "case": "X19",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P19-S02",
+    "case": "X19",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P19-S03",
+    "case": "X19",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": "coverage=0/16=0; P/R/F1 분모 0 → N/A"
+  },
+  {
+    "slide_id": "P19-S04",
+    "case": "X19",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P19-S05",
+    "case": "X19",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P19-S06",
+    "case": "X19",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P20-S01",
+    "case": "X20",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P20-S02",
+    "case": "X20",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P20-S03",
+    "case": "X20",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": "Bolt .9 통과, Nut .3 제외; 1+0 vs 요구 2"
+  },
+  {
+    "slide_id": "P20-S04",
+    "case": "X20",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P20-S05",
+    "case": "X20",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P20-S06",
+    "case": "X20",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P21-S01",
+    "case": "X21",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P21-S02",
+    "case": "X21",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P21-S03",
+    "case": "X21",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": "valid=1, score .2<.4 → OK"
+  },
+  {
+    "slide_id": "P21-S04",
+    "case": "X21",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P21-S05",
+    "case": "X21",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P21-S06",
+    "case": "X21",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P22-S01",
+    "case": "X22",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P22-S02",
+    "case": "X22",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P22-S03",
+    "case": "X22",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": "20+10+40+10+20=100ms; 직렬 가정 1000/100=10FPS"
+  },
+  {
+    "slide_id": "P22-S04",
+    "case": "X22",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P22-S05",
+    "case": "X22",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P22-S06",
+    "case": "X22",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P23-S01",
+    "case": "X23",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P23-S02",
+    "case": "X23",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P23-S03",
+    "case": "X23",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": "clip([.1−.1,.2+.1,.8−.1,.9+.1])"
+  },
+  {
+    "slide_id": "P23-S04",
+    "case": "X23",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P23-S05",
+    "case": "X23",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P23-S06",
+    "case": "X23",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P24-S01",
+    "case": "X24",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P24-S02",
+    "case": "X24",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P24-S03",
+    "case": "X24",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": ".4≤.5<.6 → REVIEW"
+  },
+  {
+    "slide_id": "P24-S04",
+    "case": "X24",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P24-S05",
+    "case": "X24",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  },
+  {
+    "slide_id": "P24-S06",
+    "case": "X24",
+    "source": "lecture_content_r02.json/cases.json",
+    "method": "editable native shapes / R01 template",
+    "scope": "own educational concept or inherited synthetic scope",
+    "rights": "own candidate; no external photographs or weights",
+    "trace": null
+  }
+]

@@ -1,0 +1,3470 @@
+[
+  {
+    "period": "P01",
+    "day": 1,
+    "ncs": "N1",
+    "evidence": "E01",
+    "minutes": [
+      5,
+      15,
+      10,
+      15,
+      5
+    ],
+    "source": "P08_DAY1_LECTURE_KO.md",
+    "r01": [
+      2,
+      3
+    ],
+    "slides": [
+      {
+        "title": "무엇을 검사할 것인가?",
+        "type": "compare",
+        "subtitle": "가상 제조 트레이: 같은 제품이라도 검사 질문에 따라 필요한 출력이 달라진다.",
+        "items": [
+          [
+            "누락 검사",
+            "필수 부품이 모두 있는가?",
+            "개수와 위치"
+          ],
+          [
+            "표면 검사",
+            "흠집이 있는가?",
+            "불량 유무 / 영역"
+          ],
+          [
+            "최종 판정",
+            "제품을 통과시킬 것인가?",
+            "OK / NG / REVIEW"
+          ]
+        ],
+        "take": "예측: 제품 전체에 NG 라벨만 있으면 빠진 부품을 찾을 수 있을까?"
+      },
+      {
+        "title": "네 가지 비전 AI 모델의 출력",
+        "type": "four",
+        "subtitle": "같은 가상 부품 이미지에 다른 종류의 결과를 연결한다.",
+        "items": [
+          [
+            "분류",
+            "이미지 라벨: NG",
+            "이미지 전체의 상태"
+          ],
+          [
+            "객체탐지",
+            "bbox + class + score",
+            "부품 위치 / 개수"
+          ],
+          [
+            "이상탐지",
+            "이상 점수 / 위치 맵(모델별)",
+            "정상 패턴과 차이"
+          ],
+          [
+            "세그멘테이션",
+            "픽셀별 영역 마스크",
+            "결함 위치와 범위"
+          ]
+        ],
+        "take": "모델의 출력과 현장 합격 규칙은 별도로 설계한다."
+      },
+      {
+        "title": "검사 요구에서 모델 선택까지",
+        "type": "flow",
+        "subtitle": "가상 요구사항: 표면 결함 유무를 이미지 하나로 판단",
+        "items": [
+          [
+            "요구",
+            "표면 흠집 유무"
+          ],
+          [
+            "검사 단위",
+            "이미지"
+          ],
+          [
+            "모델 출력",
+            "OK/NG 점수"
+          ],
+          [
+            "판정 계약",
+            "보류 기준 포함"
+          ]
+        ],
+        "take": "분류 라벨만으로 누락 위치를 복원할 수 없고, 검출의 bbox와 개수 규칙을 결합해야 한다.",
+        "trace": [
+          "가상 검사 요구",
+          "Bolt 1 / Nut 1 → 관측 Bolt 1 / Nut 0 → NG"
+        ]
+      },
+      {
+        "title": "시연: 검사 규칙 작성",
+        "type": "code",
+        "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+        "code": "required = {'Bolt': 1, 'Nut': 1}\nobserved = {'Bolt': 1, 'Nut': 0}\nstatus = 'OK' if observed == required else 'NG'",
+        "side": [
+          "required: 제품 구성 기준",
+          "observed: 탐지 결과 집계라고 가정",
+          "status: 모델 출력과 분리한 규칙"
+        ],
+        "take": "요구 수량과 탐지 수량을 대조 · 발췌/개념 예시: 단독 실행 아님"
+      },
+      {
+        "title": "팀 실습: 검사 방법 선정",
+        "type": "lab",
+        "subtitle": "15분 기본 활동 (2~3인 팀)",
+        "basic": [
+          "가상 트레이의 누락/흠집/최종 판정을 분리",
+          "필요한 출력 단위와 모델 유형 연결",
+          "선정 이유와 예외 한 가지 기록"
+        ],
+        "deep": [
+          "SIM17: score와 valid 변화로 상태 관찰",
+          "별도 활동: 누락·흠집의 모델 출력 요구 비교"
+        ],
+        "take": "E01 제출: 누락 사례의 판정 근거·흠집 사례의 출력 요구. 가상/합성/실제 및 상태 구분."
+      },
+      {
+        "title": "모델 선택 근거 점검",
+        "type": "check",
+        "subtitle": "결과 해석·제출물 E01 확인 | SIM17는 교육용 개념 실험",
+        "items": [
+          [
+            "검사 목적",
+            "결함 유무 / 위치 / 개수 중 무엇인가?"
+          ],
+          [
+            "예외 처리",
+            "모호한 이미지의 보류 기준은?"
+          ],
+          [
+            "검증 경계",
+            "가상 예시와 실제 제조 결과를 구분했는가?"
+          ]
+        ],
+        "take": "개별 확인: 누락과 표면 결함의 모델 선택 이유를 1분 설명"
+      }
+    ],
+    "exam_proposal": 0,
+    "route": "MANUAL",
+    "topic": "검사 문제와 모델 선택",
+    "source_links": [
+      "P08_DAY1_LECTURE_KO.md",
+      "P04_SESSION_PLAN_KO.md",
+      "P07_STUDENT_LAB_GUIDE_KO.md"
+    ]
+  },
+  {
+    "period": "P02",
+    "day": 1,
+    "ncs": "N2",
+    "evidence": "E02",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "source": "P08_DAY1_LECTURE_KO.md",
+    "r01": [
+      4,
+      5
+    ],
+    "slides": [
+      {
+        "title": "한 제품의 사진이 두 분할에 들어가면?",
+        "subtitle": "같은 물체의 앞·뒷면은 독립 표본처럼 보일 수 있다.",
+        "type": "compare",
+        "items": [
+          [
+            "제품 A",
+            "앞면 train / 뒷면 test"
+          ],
+          [
+            "제품 B",
+            "다른 제품 val"
+          ],
+          [
+            "문제",
+            "제품 A의 특징을 이미 학습"
+          ]
+        ],
+        "take": "예측: 한 제품의 사진이 두 분할에 들어가면?"
+      },
+      {
+        "title": "분할별 역할",
+        "subtitle": "핵심 개념과 검사 설계에서의 역할",
+        "type": "three",
+        "items": [
+          [
+            "Train",
+            "가중치 갱신"
+          ],
+          [
+            "Val",
+            "모델·임계값 선택"
+          ],
+          [
+            "Test",
+            "동결 후 독립 평가"
+          ]
+        ],
+        "take": "같은 물체의 앞·뒷면은 독립 표본처럼 보일 수 있다."
+      },
+      {
+        "title": "그룹 단위 분할 검사",
+        "subtitle": "교육용 개념 도식 및 예시. 실제 제조 모델 결과와 구분한다.",
+        "type": "flow",
+        "items": [
+          [
+            "원본",
+            "파일과 그룹 ID"
+          ],
+          [
+            "Manifest",
+            "label/split/hash"
+          ],
+          [
+            "검증",
+            "그룹·파일·해시 중복"
+          ],
+          [
+            "승인",
+            "각 split에 OK/NG 존재"
+          ]
+        ],
+        "take": "같은 물리 제품의 여러 사진이 train/val 양쪽에 있으면 독립 일반화가 아니라 기억을 평가할 수 있다.",
+        "trace": [
+          "가상 그룹 교차",
+          "제품 A: train + val → 교차 그룹 거부"
+        ]
+      },
+      {
+        "title": "시연: v0 분할·데이터 계보",
+        "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+        "type": "code",
+        "code": "manifest(write_csv(rows), root)\nleak[-1]['group_id'] = leak[0]['group_id']\nmanifest(write_csv(leak), root)",
+        "side": [
+          "첫 호출 정상",
+          "두 번째 호출 group leakage",
+          "CPU 워크북의 변수 사용"
+        ],
+        "take": "같은 그룹이 다른 split이면 거부 · 발췌/개념 예시: 단독 실행 아님"
+      },
+      {
+        "title": "팀 실습: v0 분할·데이터 계보",
+        "subtitle": "20분 기본 활동 (2~3인 팀)",
+        "type": "lab",
+        "basic": [
+          "CPU 워크북 Run all",
+          "manifest_rows와 group_leak 출력 확인",
+          "그룹 교차의 이유를 E02에 기록"
+        ],
+        "deep": [
+          "SIM11: leak을 0→1로 바꿔 교차 그룹 검출",
+          "예상과 다르면 한 변수만 바꿔 재확인"
+        ],
+        "take": "E02 제출: 정상 6행과 누수 거부 로그. 가상/합성/실제 및 상태 구분."
+      },
+      {
+        "title": "동일 그룹 교차는 거부",
+        "subtitle": "결과 해석·제출물 E02 확인 | SIM11는 교육용 개념 실험",
+        "type": "check",
+        "items": [
+          [
+            "정상",
+            "6행"
+          ],
+          [
+            "변경",
+            "group leak REJECTED"
+          ],
+          [
+            "실제 VisA",
+            "물리 그룹 HOLD"
+          ]
+        ],
+        "take": "파일 해시 일치만으로 제품 독립성을 증명할 수 없다."
+      }
+    ],
+    "exam_proposal": 0,
+    "route": "CPU",
+    "topic": "v0 분할·데이터 계보",
+    "source_links": [
+      "P08_DAY1_LECTURE_KO.md",
+      "P04_SESSION_PLAN_KO.md",
+      "P07_STUDENT_LAB_GUIDE_KO.md",
+      "p07_lab/cpu_workshop.py",
+      "p07_lab/cpu_workshop_colab.ipynb",
+      "p05_lab/core.py"
+    ]
+  },
+  {
+    "period": "P03",
+    "day": 1,
+    "ncs": "N2",
+    "evidence": "E03",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "source": "P08_DAY1_LECTURE_KO.md",
+    "r01": [
+      6,
+      7
+    ],
+    "slides": [
+      {
+        "title": "색상 채널이 뒤바뀌면?",
+        "subtitle": "빨간 물체를 파란 물체로 읽는 경우 모델 입력이 달라진다.",
+        "type": "compare",
+        "items": [
+          [
+            "PIL",
+            "RGB"
+          ],
+          [
+            "OpenCV",
+            "BGR 입력"
+          ],
+          [
+            "모델",
+            "학습과 같은 입력 필요"
+          ]
+        ],
+        "take": "예측: 색상 채널이 뒤바뀌면?"
+      },
+      {
+        "title": "입력의 세 가지 계약",
+        "subtitle": "핵심 개념과 검사 설계에서의 역할",
+        "type": "three",
+        "items": [
+          [
+            "크기",
+            "224×224"
+          ],
+          [
+            "채널",
+            "RGB, CHW"
+          ],
+          [
+            "수치",
+            "float, 학습 정규화"
+          ]
+        ],
+        "take": "빨간 물체를 파란 물체로 읽는 경우 모델 입력이 달라진다."
+      },
+      {
+        "title": "이미지에서 모델 텐서까지",
+        "subtitle": "교육용 개념 도식 및 예시. 실제 제조 모델 결과와 구분한다.",
+        "type": "flow",
+        "items": [
+          [
+            "Decode",
+            "PIL RGB"
+          ],
+          [
+            "Resize",
+            "224×224"
+          ],
+          [
+            "ToTensor",
+            "CHW float"
+          ],
+          [
+            "Normalize",
+            "채널별 평균·표준편차"
+          ]
+        ],
+        "take": "HWC의 마지막 채널 축을 CHW로 이동하며 색상 순서와 값 범위는 별도 계약이다.",
+        "trace": [
+          "가상 입력 shape",
+          "HWC (224,224,3) → CHW (3,224,224)"
+        ]
+      },
+      {
+        "title": "시연: 환경·입력 형식",
+        "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+        "type": "code",
+        "code": "import torch\nprint(torch.__version__)\nprint(torch.cuda.is_available())\n# image: RGB → CHW, float\n# GPU 가용 여부와 권리 승인은 별개",
+        "side": [
+          "환경: 버전과 GPU 여부",
+          "입력: 채널·shape·범위",
+          "실행: CPU fixture / Colab 별도"
+        ],
+        "take": "채널과 축을 따로 검증 · 발췌/개념 예시: 단독 실행 아님"
+      },
+      {
+        "title": "팀 실습: 환경·입력 형식",
+        "subtitle": "20분 기본 활동 (2~3인 팀)",
+        "type": "lab",
+        "basic": [
+          "Colab 환경 출력 기록",
+          "CPU 워크북 image 항목 확인",
+          "입력 규격과 권리 HOLD 표시"
+        ],
+        "deep": [
+          "SIM01: swap 0→1에서 입력/CHW를 비교",
+          "예상과 다르면 한 변수만 바꿔 재확인"
+        ],
+        "take": "E03 제출: RGB/BGR 순서·CHW shape·값 범위. 가상/합성/실제 및 상태 구분."
+      },
+      {
+        "title": "환경과 입력 형식 확인",
+        "subtitle": "결과 해석·제출물 E03 확인 | SIM01는 교육용 개념 실험",
+        "type": "check",
+        "items": [
+          [
+            "환경",
+            "GPU 가용 여부"
+          ],
+          [
+            "이미지",
+            "RGB 32×24에서 224×224"
+          ],
+          [
+            "권리",
+            "원본·가중치 HOLD"
+          ]
+        ],
+        "take": "GPU 존재만으로 제조 학습 승인이 되지 않는다."
+      }
+    ],
+    "exam_proposal": 0,
+    "route": "COLAB",
+    "topic": "환경·입력 형식",
+    "source_links": [
+      "P08_DAY1_LECTURE_KO.md",
+      "P04_SESSION_PLAN_KO.md",
+      "P07_STUDENT_LAB_GUIDE_KO.md",
+      "p07_lab/cpu_workshop.py",
+      "p07_lab/cpu_workshop_colab.ipynb",
+      "p05_lab/core.py"
+    ]
+  },
+  {
+    "period": "P04",
+    "day": 1,
+    "ncs": "N3",
+    "evidence": "E04",
+    "minutes": [
+      5,
+      15,
+      10,
+      15,
+      5
+    ],
+    "source": "P08_DAY1_LECTURE_KO.md",
+    "r01": [
+      8,
+      9
+    ],
+    "slides": [
+      {
+        "title": "이미 학습된 특징을 재사용하는 이유",
+        "subtitle": "소량 데이터에서 모든 파라미터를 처음부터 갱신할 필요는 없다.",
+        "type": "compare",
+        "items": [
+          [
+            "특징",
+            "일반 시각 패턴"
+          ],
+          [
+            "Head",
+            "목표 클래스"
+          ],
+          [
+            "조건",
+            "가중치 사용 권리 확인"
+          ]
+        ],
+        "take": "예측: 이미 학습된 특징을 재사용하는 이유"
+      },
+      {
+        "title": "전이학습의 구성",
+        "subtitle": "핵심 개념과 검사 설계에서의 역할",
+        "type": "three",
+        "items": [
+          [
+            "Backbone",
+            "특징 추출"
+          ],
+          [
+            "Classifier",
+            "OK/NG logits"
+          ],
+          [
+            "동결",
+            "gradient 갱신 제한"
+          ]
+        ],
+        "take": "소량 데이터에서 모든 파라미터를 처음부터 갱신할 필요는 없다."
+      },
+      {
+        "title": "MobileNetV3-Small 초기화 흐름",
+        "subtitle": "교육용 개념 도식 및 예시. 실제 제조 모델 결과와 구분한다.",
+        "type": "flow",
+        "items": [
+          [
+            "weights=None",
+            "구조 생성"
+          ],
+          [
+            "load",
+            "승인 가중치"
+          ],
+          [
+            "classifier",
+            "2개 클래스"
+          ],
+          [
+            "freeze",
+            "features 고정"
+          ]
+        ],
+        "take": "커널 공유로 국소 패턴을 계산하고 depthwise는 채널별 공간 연산, pointwise는 채널 결합이다. MobileNetV3에는 SE 및 h-swish를 사용하는 구성도 있다.",
+        "trace": [
+          "개념 연산",
+          "2×2 커널의 가중합 → 특징 값 → head logits 2개"
+        ]
+      },
+      {
+        "title": "시연: 전이학습과 초기 설정",
+        "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+        "type": "code",
+        "code": "m.classifier[-1] = nn.Linear(\n    m.classifier[-1].in_features, 2)\nfor p in m.features.parameters():\n    p.requires_grad = False",
+        "side": [
+          "head: 출력 logits 2개",
+          "freeze: 기울기 갱신 제한",
+          "BN running stats: mode 별도"
+        ],
+        "take": "동결은 기울기 제한; BN 상태는 별도 · 발췌/개념 예시: 단독 실행 아님"
+      },
+      {
+        "title": "팀 실습: 전이학습과 초기 설정",
+        "subtitle": "15분 기본 활동 (2~3인 팀)",
+        "type": "lab",
+        "basic": [
+          "train.py를 읽고 초기화·동결 위치 표시",
+          "M0 LR/epoch/batch 표 작성",
+          "승인 전 실행하지 않음"
+        ],
+        "deep": [
+          "SIM03: stride 1→2로 출력 모양 변화 관찰; SIM05 채널 결합",
+          "예상과 다르면 한 변수만 바꿔 재확인"
+        ],
+        "take": "E04 제출: 교체 head의 출력 2개·동결 설정. 가상/합성/실제 및 상태 구분."
+      },
+      {
+        "title": "초기 설정 확인",
+        "subtitle": "결과 해석·제출물 E04 확인 | SIM03는 교육용 개념 실험",
+        "type": "check",
+        "items": [
+          [
+            "M0",
+            "LR .001"
+          ],
+          [
+            "Batch",
+            "32, epoch 5"
+          ],
+          [
+            "상태",
+            "제조 NOT_RUN, 권리 HOLD"
+          ]
+        ],
+        "take": "설정값은 성능이나 학습시간 실측이 아니다."
+      }
+    ],
+    "exam_proposal": 0,
+    "route": "MANUAL",
+    "topic": "전이학습과 초기 설정",
+    "source_links": [
+      "P08_DAY1_LECTURE_KO.md",
+      "P04_SESSION_PLAN_KO.md",
+      "P07_STUDENT_LAB_GUIDE_KO.md",
+      "P05_EXECUTION_EVIDENCE_KO.md",
+      "p05_lab/train.py",
+      "p05_lab/student/synthetic_colab.ipynb"
+    ]
+  },
+  {
+    "period": "P05",
+    "day": 1,
+    "ncs": "N4",
+    "evidence": "E05",
+    "minutes": [
+      5,
+      10,
+      5,
+      25,
+      5
+    ],
+    "source": "P08_DAY1_LECTURE_KO.md",
+    "r01": [
+      10,
+      11
+    ],
+    "slides": [
+      {
+        "title": "학습은 왜 여러 번 반복하는가?",
+        "type": "compare",
+        "subtitle": "초기 모델은 정답과 다른 예측을 할 수 있다. 오차를 이용해 학습한다.",
+        "items": [
+          [
+            "입력",
+            "이미지와 정답",
+            "정답: NG"
+          ],
+          [
+            "예측",
+            "모델의 클래스 점수",
+            "초기 예측: 가상"
+          ],
+          [
+            "갱신",
+            "손실과 기울기",
+            "파라미터 변화"
+          ]
+        ],
+        "take": "예측: train loss가 낮아지면 val 성능도 반드시 높아질까?"
+      },
+      {
+        "title": "배치, epoch, 손실",
+        "type": "three",
+        "subtitle": "훈련 데이터는 배치 단위로 처리하며 epoch는 한 번의 전체 순회이다.",
+        "items": [
+          [
+            "Batch",
+            "한 번의 갱신에 쓰는 표본 묶음"
+          ],
+          [
+            "Epoch",
+            "학습 데이터 전체를 한 번 순회"
+          ],
+          [
+            "Loss",
+            "예측과 정답의 불일치 측정"
+          ]
+        ],
+        "take": "P05 합성 설정: 224 px, batch 32, epoch 5. 실제 제조 모델과 구분."
+      },
+      {
+        "title": "학습 루프의 내부 동작",
+        "type": "flow",
+        "subtitle": "forward로 logits 계산, loss에서 기울기 계산, optimizer로 갱신",
+        "items": [
+          [
+            "Forward",
+            "모델 logits"
+          ],
+          [
+            "Loss",
+            "정답과 비교"
+          ],
+          [
+            "Backward",
+            "기울기 계산"
+          ],
+          [
+            "Optimizer",
+            "파라미터 갱신"
+          ]
+        ],
+        "take": "logits → CE → backward → optimizer. 정답 확률이 높을수록 CE는 작다. val/test로 가중치 갱신 금지.",
+        "trace": [
+          "가상 손실 비교",
+          "정답 확률 .7 → CE ≈ .357 / .2 → CE ≈ 1.609"
+        ]
+      },
+      {
+        "title": "시연: PyTorch 학습 루프",
+        "type": "code",
+        "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+        "code": "opt.zero_grad()\nlogits = m(x.to(device))\nloss = nn.functional.cross_entropy(logits, y.to(device))\nloss.backward()\nopt.step()",
+        "side": [
+          "zero_grad: 이전 기울기 초기화",
+          "cross_entropy: logits와 정답 비교",
+          "backward / step: 기울기 계산 / 갱신"
+        ],
+        "take": "정답 확률이 작아지면 CE가 증가 · 발췌/개념 예시: 단독 실행 아님"
+      },
+      {
+        "title": "팀 실습: 합성 학습 기록 분석",
+        "type": "lab",
+        "subtitle": "25분 기본 활동: 무료 Colab GPU 사용 가능 시에만 신규 실행",
+        "basic": [
+          "P05 synthetic_colab.ipynb 열기",
+          "S0/S1 설정·loss·시간·해시 확인",
+          "GPU 미배정 시 기존 합성 관측 분석"
+        ],
+        "deep": [
+          "SIM07: p .7→.2에서 손실 변화, SIM06 기울기",
+          "예상과 다르면 한 변수만 바꿔 재확인"
+        ],
+        "take": "E05 제출: 가상 손실 비교·합성 실행 상태. 가상/합성/실제 및 상태 구분."
+      },
+      {
+        "title": "실행 성공과 검사 유효성",
+        "type": "compare",
+        "subtitle": "결과 해석·제출물 E05 확인 | SIM07는 교육용 개념 실험",
+        "items": [
+          [
+            "S0",
+            "학습 2.209초",
+            "val accuracy 0.5"
+          ],
+          [
+            "S1",
+            "학습 0.580초",
+            "val accuracy 0.5"
+          ],
+          [
+            "독립 합성 test",
+            "각 16건 모두 REVIEW",
+            "coverage 0 / 유효성 FAIL"
+          ]
+        ],
+        "take": "실제 M0/M1/M2 NOT_RUN, 권리·그룹 HOLD. 기존 수치를 제조 성능으로 해석하지 않는다."
+      }
+    ],
+    "exam_proposal": 0,
+    "route": "GPU",
+    "topic": "초기 학습과 손실",
+    "source_links": [
+      "P08_DAY1_LECTURE_KO.md",
+      "P04_SESSION_PLAN_KO.md",
+      "P07_STUDENT_LAB_GUIDE_KO.md",
+      "P05_EXECUTION_EVIDENCE_KO.md",
+      "p05_lab/train.py",
+      "p05_lab/student/synthetic_colab.ipynb"
+    ]
+  },
+  {
+    "period": "P06",
+    "day": 1,
+    "ncs": "N4",
+    "evidence": "E06",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "source": "P08_DAY1_LECTURE_KO.md",
+    "r01": [
+      12,
+      13
+    ],
+    "slides": [
+      {
+        "title": "손실이 줄어도 일반화가 나쁠 수 있다",
+        "subtitle": "학습용 데이터에 맞춘 결과가 독립 데이터의 성능을 보장하지 않는다.",
+        "type": "compare",
+        "items": [
+          [
+            "Train loss",
+            "적합도"
+          ],
+          [
+            "Val accuracy",
+            "검증 분포"
+          ],
+          [
+            "Test",
+            "아직 격리"
+          ]
+        ],
+        "take": "예측: 손실이 줄어도 일반화가 나쁠 수 있다"
+      },
+      {
+        "title": "곡선이 보여주는 정보",
+        "subtitle": "핵심 개념과 검사 설계에서의 역할",
+        "type": "three",
+        "items": [
+          [
+            "Train loss",
+            "손실 추세"
+          ],
+          [
+            "Val metric",
+            "별도 검증"
+          ],
+          [
+            "과적합",
+            "가능한 가설"
+          ]
+        ],
+        "take": "학습용 데이터에 맞춘 결과가 독립 데이터의 성능을 보장하지 않는다."
+      },
+      {
+        "title": "가상 곡선 해석",
+        "subtitle": "교육용 개념 도식 및 예시. 실제 제조 모델 결과와 구분한다.",
+        "type": "curve",
+        "items": [
+          [
+            "Epoch 1",
+            "loss .8 / val .6"
+          ],
+          [
+            "Epoch 2",
+            "loss .5 / val .7"
+          ],
+          [
+            "Epoch 3",
+            "loss .3 / val .6"
+          ],
+          [
+            "Epoch 4",
+            "loss .2 / val .5"
+          ]
+        ],
+        "take": "train/val 곡선 차이는 분포 차이·과적합·모드 오류 등의 가설을 제기하지만 단독 증거는 아니다."
+      },
+      {
+        "title": "시연: 곡선 해석과 일반화",
+        "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+        "type": "code",
+        "code": "# 가상 수치, 실제 학습 로그 아님\nloss = [.8, .5, .3, .2]\nval = [.6, .7, .6, .5]\nprint(max(val))",
+        "side": [
+          "손실 감소",
+          "val 최대 .7",
+          "실제 S0/S1 val accuracy .5"
+        ],
+        "take": "val 최고점과 마지막 epoch 비교 · 발췌/개념 예시: 단독 실행 아님"
+      },
+      {
+        "title": "팀 실습: 곡선 해석과 일반화",
+        "subtitle": "20분 기본 활동 (2~3인 팀)",
+        "type": "lab",
+        "basic": [
+          "가상 곡선 또는 기존 S0/S1 로그 비교",
+          "관측값과 원인 가설 분리",
+          "coverage 0의 의미 설명"
+        ],
+        "deep": [
+          "SIM10: epoch 4→12 가상 곡선 비교",
+          "예상과 다르면 한 변수만 바꿔 재확인"
+        ],
+        "take": "E06 제출: 관측 곡선·원인 가설·추가 확인 조건. 가상/합성/실제 및 상태 구분."
+      },
+      {
+        "title": "학습 성공과 검사 유효성 구분",
+        "subtitle": "결과 해석·제출물 E06 확인 | SIM10는 교육용 개념 실험",
+        "type": "check",
+        "items": [
+          [
+            "관측",
+            "S0/S1 val .5"
+          ],
+          [
+            "자동 판정",
+            "0/16 각각"
+          ],
+          [
+            "결론",
+            "검사 유효성 FAIL"
+          ]
+        ],
+        "take": "분포·라벨·설정을 추가 확인하기 전 원인을 단정하지 않는다."
+      }
+    ],
+    "exam_proposal": 0,
+    "route": "MANUAL",
+    "topic": "곡선 해석과 일반화",
+    "source_links": [
+      "P08_DAY1_LECTURE_KO.md",
+      "P04_SESSION_PLAN_KO.md",
+      "P07_STUDENT_LAB_GUIDE_KO.md",
+      "P05_EXECUTION_EVIDENCE_KO.md",
+      "p05_lab/train.py",
+      "p05_lab/student/synthetic_colab.ipynb"
+    ]
+  },
+  {
+    "period": "P07",
+    "day": 1,
+    "ncs": "N3",
+    "evidence": "E07",
+    "minutes": [
+      5,
+      15,
+      10,
+      15,
+      5
+    ],
+    "source": "P08_DAY1_LECTURE_KO.md",
+    "r01": [
+      14,
+      15
+    ],
+    "slides": [
+      {
+        "title": "두 설정을 동시에 바꾸면?",
+        "subtitle": "LR과 batch를 동시에 변경하면 효과를 분리하기 어렵다.",
+        "type": "compare",
+        "items": [
+          [
+            "LR",
+            "갱신 크기"
+          ],
+          [
+            "Batch",
+            "표본 묶음"
+          ],
+          [
+            "Epoch",
+            "전체 순회"
+          ]
+        ],
+        "take": "예측: 두 설정을 동시에 바꾸면?"
+      },
+      {
+        "title": "M0/M1 통제변수",
+        "subtitle": "핵심 개념과 검사 설계에서의 역할",
+        "type": "three",
+        "items": [
+          [
+            "M0",
+            "LR .001"
+          ],
+          [
+            "M1",
+            "LR .0003"
+          ],
+          [
+            "고정",
+            "v0, 초기 상태, seed, batch, epoch"
+          ]
+        ],
+        "take": "LR과 batch를 동시에 변경하면 효과를 분리하기 어렵다."
+      },
+      {
+        "title": "독립 비교의 순서",
+        "subtitle": "교육용 개념 도식 및 예시. 실제 제조 모델 결과와 구분한다.",
+        "type": "flow",
+        "items": [
+          [
+            "초기 상태",
+            "동일 hash"
+          ],
+          [
+            "M0",
+            "LR .001"
+          ],
+          [
+            "M1",
+            "LR .0003"
+          ],
+          [
+            "평가",
+            "동일 val 정책"
+          ]
+        ],
+        "take": "L=x²이면 gradient=2x, LR이 너무 크면 업데이트가 최적점을 지나 진동·발산한다.",
+        "trace": [
+          "가상 갱신: L=x²",
+          "x=4, ∇L=8, η=.1 → x=3.2"
+        ]
+      },
+      {
+        "title": "시연: 단일 인자 조율",
+        "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+        "type": "code",
+        "code": "m0 = {'lr': .001, 'batch': 32}\nm1 = {'lr': .0003, 'batch': 32}\nprint([k for k in m0\n       if m0[k] != m1[k]])",
+        "side": [
+          "가상 설정 비교",
+          "예상 ['lr']",
+          "데이터와 seed도 실제 비교 시 확인"
+        ],
+        "take": "한 번에 LR만 변경 · 발췌/개념 예시: 단독 실행 아님"
+      },
+      {
+        "title": "팀 실습: 단일 인자 조율",
+        "subtitle": "15분 기본 활동 (2~3인 팀)",
+        "type": "lab",
+        "basic": [
+          "M0/M1 설계 diff 작성",
+          "통제 변수와 비교 지표 표시",
+          "기대 결과 대신 가설 기록"
+        ],
+        "deep": [
+          "SIM08: LR .1→.5→1.2, 같은 step 비교",
+          "예상과 다르면 한 변수만 바꿔 재확인"
+        ],
+        "take": "E07 제출: diff·고정 변수·가상 갱신 결과. 가상/합성/실제 및 상태 구분."
+      },
+      {
+        "title": "변경 인자는 하나",
+        "subtitle": "결과 해석·제출물 E07 확인 | SIM08는 교육용 개념 실험",
+        "type": "check",
+        "items": [
+          [
+            "비교",
+            "LR만 변경"
+          ],
+          [
+            "관측",
+            "실제 제조 미실행"
+          ],
+          [
+            "제출",
+            "E07 diff와 가설"
+          ]
+        ],
+        "take": "LR 변경이 개선을 보장하지 않으며 실제 M0/M1 NOT_RUN."
+      }
+    ],
+    "exam_proposal": 0,
+    "route": "MANUAL",
+    "topic": "단일 인자 조율",
+    "source_links": [
+      "P08_DAY1_LECTURE_KO.md",
+      "P04_SESSION_PLAN_KO.md",
+      "P07_STUDENT_LAB_GUIDE_KO.md",
+      "P05_EXECUTION_EVIDENCE_KO.md",
+      "p05_lab/train.py",
+      "p05_lab/student/synthetic_colab.ipynb"
+    ]
+  },
+  {
+    "period": "P08",
+    "day": 1,
+    "ncs": "N4",
+    "evidence": "E08",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "source": "P08_DAY1_LECTURE_KO.md",
+    "r01": [
+      16,
+      17
+    ],
+    "slides": [
+      {
+        "title": "체크포인트 이름이 같으면 같은 모델인가?",
+        "subtitle": "같은 파일명이라도 모델 바이트와 학습 조건이 달라질 수 있다.",
+        "type": "compare",
+        "items": [
+          [
+            "상태",
+            "state_dict"
+          ],
+          [
+            "식별",
+            "SHA256"
+          ],
+          [
+            "재현",
+            "구성·데이터·seed"
+          ]
+        ],
+        "take": "예측: 체크포인트 이름이 같으면 같은 모델인가?"
+      },
+      {
+        "title": "체크포인트 계보",
+        "subtitle": "핵심 개념과 검사 설계에서의 역할",
+        "type": "three",
+        "items": [
+          [
+            "Initial",
+            "공유 초기 상태"
+          ],
+          [
+            "M0/M1",
+            "독립 학습 결과"
+          ],
+          [
+            "Frozen",
+            "선택·임계값 기록"
+          ]
+        ],
+        "take": "같은 파일명이라도 모델 바이트와 학습 조건이 달라질 수 있다."
+      },
+      {
+        "title": "재현 가능한 기록",
+        "subtitle": "교육용 개념 도식 및 예시. 실제 제조 모델 결과와 구분한다.",
+        "type": "flow",
+        "items": [
+          [
+            "Manifest",
+            "v0 hash"
+          ],
+          [
+            "Initial",
+            "초기 hash"
+          ],
+          [
+            "Checkpoint",
+            "모델 hash"
+          ],
+          [
+            "Frozen",
+            "val 선택 저장"
+          ]
+        ],
+        "take": "requires_grad=False는 파라미터 기울기 갱신을 차단하지만 BN running stats·dropout은 mode에 의존한다.",
+        "trace": [
+          "재현성 계약",
+          "동일 initial hash + 설정 + 데이터 → 비교 가능한 출발점"
+        ]
+      },
+      {
+        "title": "시연: 재학습 준비·체크포인트",
+        "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+        "type": "code",
+        "code": "# train.py의 구조 발췌\ninitial = out / 'initial.pt'\nm.load_state_dict(torch.load(\n    initial, weights_only=True))\nck = out / (name + '.pt')",
+        "side": [
+          "초기 state 공유",
+          "실행별 결과 분리",
+          "권리 승인 전 실행 금지"
+        ],
+        "take": "초기값과 모델 계보를 함께 기록 · 발췌/개념 예시: 단독 실행 아님"
+      },
+      {
+        "title": "팀 실습: 재학습 준비·체크포인트",
+        "subtitle": "20분 기본 활동 (2~3인 팀)",
+        "type": "lab",
+        "basic": [
+          "train.py에서 initial/ck/frozen 경로 표시",
+          "필요한 메타데이터 목록 작성",
+          "미실행 상태 기록"
+        ],
+        "deep": [
+          "SIM09: freeze 1→0 비교 후 state_dict/class map 기록",
+          "예상과 다르면 한 변수만 바꿔 재확인"
+        ],
+        "take": "E08 제출: 실제 존재하는 파일만 hash 기록. 가상/합성/실제 및 상태 구분."
+      },
+      {
+        "title": "파일 존재와 증거의 차이",
+        "subtitle": "결과 해석·제출물 E08 확인 | SIM09는 교육용 개념 실험",
+        "type": "check",
+        "items": [
+          [
+            "경로",
+            "계획"
+          ],
+          [
+            "해시",
+            "실제 파일 존재 시"
+          ],
+          [
+            "제조 checkpoint",
+            "NOT_RUN"
+          ]
+        ],
+        "take": "E08 경로·계보·실행 계획. 가상의 해시를 만들지 않는다."
+      }
+    ],
+    "exam_proposal": 0,
+    "route": "MANUAL",
+    "topic": "재학습 준비·체크포인트",
+    "source_links": [
+      "P08_DAY1_LECTURE_KO.md",
+      "P04_SESSION_PLAN_KO.md",
+      "P07_STUDENT_LAB_GUIDE_KO.md",
+      "P05_EXECUTION_EVIDENCE_KO.md",
+      "p05_lab/train.py",
+      "p05_lab/student/synthetic_colab.ipynb"
+    ]
+  },
+  {
+    "period": "P09",
+    "day": 2,
+    "ncs": "N4",
+    "evidence": "E09",
+    "minutes": [
+      5,
+      10,
+      5,
+      25,
+      5
+    ],
+    "source": "P08_DAY2_LECTURE_KO.md",
+    "r01": [
+      18,
+      19
+    ],
+    "slides": [
+      {
+        "title": "M1의 학습 시간이 짧으면 더 좋은가?",
+        "subtitle": "측정 조건과 검사 성능을 같이 비교해야 한다.",
+        "type": "compare",
+        "items": [
+          [
+            "시간",
+            "실행 구간"
+          ],
+          [
+            "Val",
+            "선택용 지표"
+          ],
+          [
+            "Test",
+            "동결 후 평가"
+          ]
+        ],
+        "take": "예측: M1의 학습 시간이 짧으면 더 좋은가?"
+      },
+      {
+        "title": "기존 합성 관측 비교",
+        "subtitle": "핵심 개념과 검사 설계에서의 역할",
+        "type": "three",
+        "items": [
+          [
+            "S0",
+            "LR .001 / 2.209초"
+          ],
+          [
+            "S1",
+            "LR .0003 / .580초"
+          ],
+          [
+            "공통",
+            "val accuracy .5"
+          ]
+        ],
+        "take": "측정 조건과 검사 성능을 같이 비교해야 한다."
+      },
+      {
+        "title": "비교의 통제 조건",
+        "subtitle": "교육용 개념 도식 및 예시. 실제 제조 모델 결과와 구분한다.",
+        "type": "flow",
+        "items": [
+          [
+            "동일 초기화",
+            "seed/weight"
+          ],
+          [
+            "동일 입력",
+            "v0 또는 합성"
+          ],
+          [
+            "단일 변경",
+            "LR"
+          ],
+          [
+            "해석",
+            "시간과 지표"
+          ]
+        ],
+        "take": "동일 초기 상태·split·batch·epoch·평가 모드에서 LR만 변경. 실제 제조 비교 NOT_RUN.",
+        "trace": [
+          "기존 합성 관측",
+          "S0 2.209초 / S1 .580초; 둘 다 val .5 (제조 아님)"
+        ]
+      },
+      {
+        "title": "시연: M1 비교",
+        "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+        "type": "code",
+        "code": "# 기존 P05 관측 전사\ns0, s1 = 2.209, .580\nprint(s0, s1)\n# 시간은 합성 실행 관측값",
+        "side": [
+          "제조 M0/M1 아님",
+          "단일 측정값",
+          "GPU 워밍업 영향 미검증"
+        ],
+        "take": "시간 짧음 ≠ 검사 성능 우수 · 발췌/개념 예시: 단독 실행 아님"
+      },
+      {
+        "title": "팀 실습: M1 비교",
+        "subtitle": "25분 기본 활동 (2~3인 팀)",
+        "type": "lab",
+        "basic": [
+          "기존 로그 또는 GPU 가능 시 합성 notebook 확인",
+          "LR·시간·val·hash 비교",
+          "미실행을 표시"
+        ],
+        "deep": [
+          "SIM08: LR만 변경 후 비교표; SIM10 val 관찰",
+          "예상과 다르면 한 변수만 바꿔 재확인"
+        ],
+        "take": "E09 제출: S0/S1 시간·val·coverage·scope. 가상/합성/실제 및 상태 구분."
+      },
+      {
+        "title": "제조 M1 비교는 미실행",
+        "subtitle": "결과 해석·제출물 E09 확인 | SIM08는 교육용 개념 실험",
+        "type": "check",
+        "items": [
+          [
+            "S0/S1",
+            "학습 실행 PASS"
+          ],
+          [
+            "자동 검사",
+            "coverage 0 FAIL"
+          ],
+          [
+            "M0/M1",
+            "NOT_RUN"
+          ]
+        ],
+        "take": "E09에 관측·조건과 한계를 명시한다."
+      }
+    ],
+    "exam_proposal": 0,
+    "route": "GPU",
+    "topic": "M1 비교",
+    "source_links": [
+      "P08_DAY2_LECTURE_KO.md",
+      "P04_SESSION_PLAN_KO.md",
+      "P07_STUDENT_LAB_GUIDE_KO.md",
+      "P05_EXECUTION_EVIDENCE_KO.md",
+      "p05_lab/train.py",
+      "p05_lab/student/synthetic_colab.ipynb"
+    ]
+  },
+  {
+    "period": "P10",
+    "day": 2,
+    "ncs": "N4",
+    "evidence": "E10",
+    "minutes": [
+      5,
+      5,
+      5,
+      10,
+      5
+    ],
+    "source": "P08_DAY2_LECTURE_KO.md",
+    "r01": [
+      20,
+      21
+    ],
+    "slides": [
+      {
+        "title": "독립 test로 임계값을 고르면?",
+        "subtitle": "test 결과가 모델 선택에 영향을 주면 독립 평가가 약해진다.",
+        "type": "compare",
+        "items": [
+          [
+            "Val",
+            "선택 기준"
+          ],
+          [
+            "Frozen",
+            "모델/정책"
+          ],
+          [
+            "Test",
+            "마지막 평가"
+          ]
+        ],
+        "take": "예측: 독립 test로 임계값을 고르면?"
+      },
+      {
+        "title": "선택과 동결",
+        "subtitle": "핵심 개념과 검사 설계에서의 역할",
+        "type": "three",
+        "items": [
+          [
+            "Checkpoint",
+            "val 기준"
+          ],
+          [
+            "Threshold",
+            "val에서 결정"
+          ],
+          [
+            "Frozen",
+            "test 전 기록"
+          ]
+        ],
+        "take": "test 결과가 모델 선택에 영향을 주면 독립 평가가 약해진다."
+      },
+      {
+        "title": "독립 평가 절차",
+        "subtitle": "교육용 개념 도식 및 예시. 실제 제조 모델 결과와 구분한다.",
+        "type": "flow",
+        "items": [
+          [
+            "Val",
+            "모델 후보 비교"
+          ],
+          [
+            "선택",
+            "기준 적용"
+          ],
+          [
+            "동결",
+            "frozen.json"
+          ],
+          [
+            "Test",
+            "정책 고정 후 평가"
+          ]
+        ],
+        "take": "검증 데이터에서 모델·threshold를 정하고 test를 보기 전에 동결해야 평가 독립성이 유지된다.",
+        "trace": [
+          "평가 순서",
+          "val로 선택 → 모델·임계값 고정 → test 열기"
+        ]
+      },
+      {
+        "title": "시연: 선택·저장 및 W01",
+        "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+        "type": "code",
+        "code": "# train.py 발췌, 실행 전 권리 HOLD\nselected = max(evidence['runs'],\n    key=lambda r: (r['val']['f1'] or 0,\n                   r['val']['coverage'] or 0))",
+        "side": [
+          "val만 사용해 후보 선택",
+          "N/A를 0으로 치환하는 순위 키",
+          "선택 ≠ 유효성 PASS; 동결·검사 별도"
+        ],
+        "take": "val 선택 후 policy 동결; test 격리 · 발췌/개념 예시: 단독 실행 아님"
+      },
+      {
+        "title": "팀 실습: 선택·저장 및 W01",
+        "subtitle": "10분 기본 활동 (2~3인 팀)",
+        "type": "lab",
+        "basic": [
+          "frozen.json 구조와 해시 계획 작성",
+          "val 선택 근거 기록",
+          "20분 일반 개념 복습"
+        ],
+        "deep": [
+          "SIM14: score·lo·hi·invalid 변화",
+          "P05 정책 lo < hi; 가상 경계 정책과 구분"
+        ],
+        "take": "E10 제출: 모델·정책·분모와 동결 계획. 가상/합성/실제 및 상태 구분."
+      },
+      {
+        "title": "W01은 공식 평가 확정 전 HOLD",
+        "subtitle": "결과 해석·제출물 E10 확인 | SIM14는 교육용 개념 실험",
+        "type": "check",
+        "items": [
+          [
+            "E10",
+            "선택 근거"
+          ],
+          [
+            "W01",
+            "20분 제안, 현재 복습"
+          ],
+          [
+            "시험",
+            "기관 회신 후"
+          ]
+        ],
+        "take": "개인 서술형 공식 시험에 AI 금지. 현재 공식 문항·정답 없음."
+      }
+    ],
+    "exam_proposal": 20,
+    "route": "ASSESS",
+    "topic": "선택·저장 및 W01",
+    "source_links": [
+      "P08_DAY2_LECTURE_KO.md",
+      "P04_SESSION_PLAN_KO.md",
+      "P07_STUDENT_LAB_GUIDE_KO.md",
+      "P05_EXECUTION_EVIDENCE_KO.md",
+      "p05_lab/train.py",
+      "p05_lab/student/synthetic_colab.ipynb"
+    ]
+  },
+  {
+    "period": "P11",
+    "day": 2,
+    "ncs": "-",
+    "evidence": "E11",
+    "minutes": [
+      5,
+      15,
+      10,
+      15,
+      5
+    ],
+    "source": "P08_DAY2_LECTURE_KO.md",
+    "r01": [
+      22,
+      23
+    ],
+    "slides": [
+      {
+        "title": "흠집의 허용 범위를 누가 결정하는가?",
+        "subtitle": "검사 기준은 제품 요구사항과 관측 가능성에서 출발한다.",
+        "type": "compare",
+        "items": [
+          [
+            "OK",
+            "기준 충족"
+          ],
+          [
+            "NG",
+            "기준 위반"
+          ],
+          [
+            "REVIEW",
+            "모호한 관측"
+          ]
+        ],
+        "take": "예측: 흠집의 허용 범위를 누가 결정하는가?"
+      },
+      {
+        "title": "판정 계약과 촬영",
+        "subtitle": "핵심 개념과 검사 설계에서의 역할",
+        "type": "three",
+        "items": [
+          [
+            "기준",
+            "허용 결함 정의"
+          ],
+          [
+            "촬영",
+            "조명·거리·자세"
+          ],
+          [
+            "예외",
+            "모호함과 오류 구분"
+          ]
+        ],
+        "take": "검사 기준은 제품 요구사항과 관측 가능성에서 출발한다."
+      },
+      {
+        "title": "가상 표면 검사 기준",
+        "subtitle": "교육용 개념 도식 및 예시. 실제 제조 모델 결과와 구분한다.",
+        "type": "surface",
+        "items": [
+          [
+            "가상 정상",
+            "흠집 없음"
+          ],
+          [
+            "가상 NG",
+            "기준 초과 흠집"
+          ],
+          [
+            "모호",
+            "반사·가림"
+          ],
+          [
+            "ERROR",
+            "촬영 실패"
+          ]
+        ],
+        "take": "조명, 자세, 배경이 바뀌면 관측 분포가 달라져 점수와 결함 구분에 영향을 준다."
+      },
+      {
+        "title": "시연: 판정 기준·실물 촬영 설계",
+        "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+        "type": "code",
+        "code": "# 가상 규칙 예시, 기준은 교육용\nif not readable: status = 'ERROR'\nelif uncertain: status = 'REVIEW'\nelse: status = label",
+        "side": [
+          "readable: 취득 성공",
+          "uncertain: 모호함",
+          "label: 합의된 기준"
+        ],
+        "take": "관측 불가와 기준 위반은 다르다 · 발췌/개념 예시: 단독 실행 아님"
+      },
+      {
+        "title": "팀 실습: 판정 기준·실물 촬영 설계",
+        "subtitle": "15분 기본 활동 (2~3인 팀)",
+        "type": "lab",
+        "basic": [
+          "가상 제품 OK/NG 기준 작성",
+          "조명·카메라 위치 기록",
+          "보류 조건과 오류 조건 구분"
+        ],
+        "deep": [
+          "SIM18: shift 0→.2 가상 점수 이동과 실제 촬영 조건 목록",
+          "예상과 다르면 한 변수만 바꿔 재확인"
+        ],
+        "take": "E11 제출: 가상 기준표·촬영 조건·REVIEW/ERROR. 가상/합성/실제 및 상태 구분."
+      },
+      {
+        "title": "라벨과 검사 조건을 기록",
+        "subtitle": "결과 해석·제출물 E11 확인 | SIM18는 교육용 개념 실험",
+        "type": "check",
+        "items": [
+          [
+            "기준",
+            "근거 문서"
+          ],
+          [
+            "촬영",
+            "조건 기록"
+          ],
+          [
+            "모호",
+            "REVIEW 정책"
+          ]
+        ],
+        "take": "실물 및 사진은 권리 승인 이후 사용. E11 기준표 제출."
+      }
+    ],
+    "exam_proposal": 0,
+    "route": "MANUAL",
+    "topic": "판정 기준·실물 촬영 설계",
+    "source_links": [
+      "P08_DAY2_LECTURE_KO.md",
+      "P04_SESSION_PLAN_KO.md",
+      "P07_STUDENT_LAB_GUIDE_KO.md"
+    ]
+  },
+  {
+    "period": "P12",
+    "day": 2,
+    "ncs": "-",
+    "evidence": "E12",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "source": "P08_DAY2_LECTURE_KO.md",
+    "r01": [
+      24,
+      25
+    ],
+    "slides": [
+      {
+        "title": "라벨을 바꾸면 어떤 기록이 필요한가?",
+        "subtitle": "원본 파일은 보존하고 라벨 변경과 이유를 추적한다.",
+        "type": "compare",
+        "items": [
+          [
+            "원본",
+            "파일 hash"
+          ],
+          [
+            "Label",
+            "OK/NG"
+          ],
+          [
+            "계보",
+            "변경자·근거"
+          ]
+        ],
+        "take": "예측: 라벨을 바꾸면 어떤 기록이 필요한가?"
+      },
+      {
+        "title": "라벨링과 분류의 관계",
+        "subtitle": "핵심 개념과 검사 설계에서의 역할",
+        "type": "three",
+        "items": [
+          [
+            "원본",
+            "이미지 보존"
+          ],
+          [
+            "변경",
+            "train/val 라벨"
+          ],
+          [
+            "Test",
+            "잠금 유지"
+          ]
+        ],
+        "take": "원본 파일은 보존하고 라벨 변경과 이유를 추적한다."
+      },
+      {
+        "title": "라벨 변경 이력",
+        "subtitle": "교육용 개념 도식 및 예시. 실제 제조 모델 결과와 구분한다.",
+        "type": "flow",
+        "items": [
+          [
+            "v0",
+            "train 샘플 OK"
+          ],
+          [
+            "검토",
+            "기준 위반 발견(가상)"
+          ],
+          [
+            "v1",
+            "NG 및 근거"
+          ],
+          [
+            "검증",
+            "변경표·test 고정"
+          ]
+        ],
+        "take": "class index를 학습·추론에서 일치시켜야 p(NG)가 의미를 유지하며 라벨 불일치는 모델 평가를 왜곡한다.",
+        "trace": [
+          "가상 라벨 변경",
+          "train OK → NG + 변경 근거; test 변경 금지"
+        ]
+      },
+      {
+        "title": "시연: 라벨링 및 분류",
+        "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+        "type": "code",
+        "code": "# 가상 변경 기록\nchange = {'split': 'train',\n          'before': 'OK', 'after': 'NG',\n          'reason': '기준 재검토'}\nprint(change['split'])",
+        "side": [
+          "교육용 예시",
+          "실제 원본 수정 금지",
+          "test 변경 금지"
+        ],
+        "take": "라벨 변환은 class map과 일치해야 함 · 발췌/개념 예시: 단독 실행 아님"
+      },
+      {
+        "title": "팀 실습: 라벨링 및 분류",
+        "subtitle": "20분 기본 활동 (2~3인 팀)",
+        "type": "lab",
+        "basic": [
+          "CPU 합성 manifest 확인",
+          "변경 전후 라벨 표 작성",
+          "그룹·해시·근거 기록"
+        ],
+        "deep": [
+          "SIM11: 그룹 누수 감지",
+          "별도 활동: class map 왕복 확인"
+        ],
+        "take": "E12 제출: 변경 전후·근거·test 고정. 가상/합성/실제 및 상태 구분."
+      },
+      {
+        "title": "라벨 변경은 증거와 함께",
+        "subtitle": "결과 해석·제출물 E12 확인 | SIM11는 교육용 개념 실험",
+        "type": "check",
+        "items": [
+          [
+            "원본",
+            "보존"
+          ],
+          [
+            "변경",
+            "train/val 범위"
+          ],
+          [
+            "test",
+            "고정"
+          ]
+        ],
+        "take": "E12 변경 전후·근거. 실제 데이터 라벨링 NOT_RUN."
+      }
+    ],
+    "exam_proposal": 0,
+    "route": "CPU",
+    "topic": "라벨링 및 분류",
+    "source_links": [
+      "P08_DAY2_LECTURE_KO.md",
+      "P04_SESSION_PLAN_KO.md",
+      "P07_STUDENT_LAB_GUIDE_KO.md",
+      "p07_lab/cpu_workshop.py",
+      "p07_lab/cpu_workshop_colab.ipynb",
+      "p05_lab/core.py"
+    ]
+  },
+  {
+    "period": "P13",
+    "day": 2,
+    "ncs": "-",
+    "evidence": "E13",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "source": "P08_DAY2_LECTURE_KO.md",
+    "r01": [
+      26,
+      27
+    ],
+    "slides": [
+      {
+        "title": "직사각형 이미지를 정사각형으로 바꾸면?",
+        "subtitle": "단순 resize는 종횡비를 바꾸며 결함의 형태가 달라질 수 있다.",
+        "type": "compare",
+        "items": [
+          [
+            "원본",
+            "32×24"
+          ],
+          [
+            "Resize",
+            "224×224"
+          ],
+          [
+            "Letterbox",
+            "비율 보존·여백"
+          ]
+        ],
+        "take": "예측: 직사각형 이미지를 정사각형으로 바꾸면?"
+      },
+      {
+        "title": "전처리 규격의 역할",
+        "subtitle": "핵심 개념과 검사 설계에서의 역할",
+        "type": "three",
+        "items": [
+          [
+            "RGB",
+            "채널 순서"
+          ],
+          [
+            "ROI",
+            "검사 영역"
+          ],
+          [
+            "Normalize",
+            "학습과 추론 일치"
+          ]
+        ],
+        "take": "단순 resize는 종횡비를 바꾸며 결함의 형태가 달라질 수 있다."
+      },
+      {
+        "title": "크기 변환 비교",
+        "subtitle": "교육용 개념 도식 및 예시. 실제 제조 모델 결과와 구분한다.",
+        "type": "aspect",
+        "items": [
+          [
+            "원본",
+            "32×24 (4:3)"
+          ],
+          [
+            "Resize",
+            "224×224 (1:1)"
+          ],
+          [
+            "Letterbox",
+            "224×168 + 여백"
+          ],
+          [
+            "계약",
+            "학습과 동일"
+          ]
+        ],
+        "take": "resize는 공간 샘플링, ToTensor는 축·범위, normalize는 채널별 affine 변환이다."
+      },
+      {
+        "title": "시연: 이미지 전처리",
+        "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+        "type": "code",
+        "code": "with Image.open(path) as im:\n    print(im.mode, im.size)\n    resized = im.resize((224,224))\n    print(resized.size)",
+        "side": [
+          "PIL 기존 notebook 변수 확인",
+          "원본 불변",
+          "크기 출력"
+        ],
+        "take": "비율·채널·정규화는 별도 계약 · 발췌/개념 예시: 단독 실행 아님"
+      },
+      {
+        "title": "팀 실습: 이미지 전처리",
+        "subtitle": "20분 기본 활동 (2~3인 팀)",
+        "type": "lab",
+        "basic": [
+          "워크북 image 결과 확인",
+          "원본·224×224 크기 비교",
+          "왜곡의 영향 설명"
+        ],
+        "deep": [
+          "SIM02: pixel 128→255, std .5→0 오류; SIM01",
+          "예상과 다르면 한 변수만 바꿔 재확인"
+        ],
+        "take": "E13 제출: 원본/변환 shape·왜곡·정규화 조건. 가상/합성/실제 및 상태 구분."
+      },
+      {
+        "title": "입력 규격을 비교",
+        "subtitle": "결과 해석·제출물 E13 확인 | SIM02는 교육용 개념 실험",
+        "type": "check",
+        "items": [
+          [
+            "기존 fixture",
+            "RGB, 32×24"
+          ],
+          [
+            "결과",
+            "224×224"
+          ],
+          [
+            "실제 모델",
+            "NOT_RUN"
+          ]
+        ],
+        "take": "E13 shape, mode, 왜곡 관찰. 실제 학습은 resize 계약을 유지."
+      }
+    ],
+    "exam_proposal": 0,
+    "route": "CPU",
+    "topic": "이미지 전처리",
+    "source_links": [
+      "P08_DAY2_LECTURE_KO.md",
+      "P04_SESSION_PLAN_KO.md",
+      "P07_STUDENT_LAB_GUIDE_KO.md",
+      "p07_lab/cpu_workshop.py",
+      "p07_lab/cpu_workshop_colab.ipynb",
+      "p05_lab/core.py"
+    ]
+  },
+  {
+    "period": "P14",
+    "day": 2,
+    "ncs": "-",
+    "evidence": "E14",
+    "minutes": [
+      5,
+      15,
+      10,
+      15,
+      5
+    ],
+    "source": "P08_DAY2_LECTURE_KO.md",
+    "r01": [
+      28,
+      29
+    ],
+    "slides": [
+      {
+        "title": "증강으로 작은 흠집이 사라지면?",
+        "subtitle": "변환 후에도 불량 라벨의 의미가 유지되어야 한다.",
+        "type": "compare",
+        "items": [
+          [
+            "밝기",
+            "조명 변화"
+          ],
+          [
+            "회전",
+            "자세 변화"
+          ],
+          [
+            "위험",
+            "결함 소실"
+          ]
+        ],
+        "take": "예측: 증강으로 작은 흠집이 사라지면?"
+      },
+      {
+        "title": "증강과 클래스 불균형",
+        "subtitle": "핵심 개념과 검사 설계에서의 역할",
+        "type": "three",
+        "items": [
+          [
+            "Train",
+            "증강 후보"
+          ],
+          [
+            "Val/test",
+            "고정 평가"
+          ],
+          [
+            "불균형",
+            "클래스별 관측 수 차이"
+          ]
+        ],
+        "take": "변환 후에도 불량 라벨의 의미가 유지되어야 한다."
+      },
+      {
+        "title": "가상 증강 정책 점검",
+        "subtitle": "교육용 개념 도식 및 예시. 실제 제조 모델 결과와 구분한다.",
+        "type": "augment",
+        "items": [
+          [
+            "원본",
+            "NG 흠집"
+          ],
+          [
+            "변환",
+            "작은 회전"
+          ],
+          [
+            "확인",
+            "흠집 유지"
+          ],
+          [
+            "선택",
+            "유지 시만 채택"
+          ]
+        ],
+        "take": "증강은 train에만 적용하며 bbox/mask 변환은 이미지와 동기화해야 결함 라벨이 유지된다."
+      },
+      {
+        "title": "시연: 증강과 불균형",
+        "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+        "type": "code",
+        "code": "# 가상 클래스 수 예시\ncounts = {'OK': 90, 'NG': 10}\nprint(counts['NG'] / sum(counts.values()))",
+        "side": [
+          "가상 10% NG",
+          "실제 VisA 분포 아님",
+          "accuracy 해석 주의"
+        ],
+        "take": "train 증강 후에도 결함 의미 유지 · 발췌/개념 예시: 단독 실행 아님"
+      },
+      {
+        "title": "팀 실습: 증강과 불균형",
+        "subtitle": "15분 기본 활동 (2~3인 팀)",
+        "type": "lab",
+        "basic": [
+          "가상 클래스 수 및 증강표 작성",
+          "불량 의미 보존 확인",
+          "train만 변경"
+        ],
+        "deep": [
+          "SIM12: flip 0→1, 반전 역변환과 원래 좌표 비교",
+          "예상과 다르면 한 변수만 바꿔 재확인"
+        ],
+        "take": "E14 제출: 변환 전후·변경 범위·결함 보존. 가상/합성/실제 및 상태 구분."
+      },
+      {
+        "title": "증강 적용 범위 확인",
+        "subtitle": "결과 해석·제출물 E14 확인 | SIM12는 교육용 개념 실험",
+        "type": "check",
+        "items": [
+          [
+            "train",
+            "변환 허용"
+          ],
+          [
+            "val/test",
+            "고정"
+          ],
+          [
+            "결함 소실",
+            "정책 거부"
+          ]
+        ],
+        "take": "E14 증강 정책과 근거. 실제 제조 증강 미실행."
+      }
+    ],
+    "exam_proposal": 0,
+    "route": "MANUAL",
+    "topic": "증강과 불균형",
+    "source_links": [
+      "P08_DAY2_LECTURE_KO.md",
+      "P04_SESSION_PLAN_KO.md",
+      "P07_STUDENT_LAB_GUIDE_KO.md"
+    ]
+  },
+  {
+    "period": "P15",
+    "day": 2,
+    "ncs": "-",
+    "evidence": "E15",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "source": "P08_DAY2_LECTURE_KO.md",
+    "r01": [
+      30,
+      31
+    ],
+    "slides": [
+      {
+        "title": "test 라벨을 바꾼 뒤 점수가 올랐다면?",
+        "subtitle": "평가 대상이 바뀌면 개선 전후의 동일 조건 비교가 무너진다.",
+        "type": "compare",
+        "items": [
+          [
+            "v0",
+            "기준 데이터"
+          ],
+          [
+            "v1",
+            "train/val 개선"
+          ],
+          [
+            "Test",
+            "동일 행/해시"
+          ]
+        ],
+        "take": "예측: test 라벨을 바꾼 뒤 점수가 올랐다면?"
+      },
+      {
+        "title": "v0/v1 데이터 계보",
+        "subtitle": "핵심 개념과 검사 설계에서의 역할",
+        "type": "three",
+        "items": [
+          [
+            "Train",
+            "변경 가능"
+          ],
+          [
+            "Val",
+            "변경 가능"
+          ],
+          [
+            "Test",
+            "불변"
+          ]
+        ],
+        "take": "평가 대상이 바뀌면 개선 전후의 동일 조건 비교가 무너진다."
+      },
+      {
+        "title": "고정 test 검증",
+        "subtitle": "교육용 개념 도식 및 예시. 실제 제조 모델 결과와 구분한다.",
+        "type": "flow",
+        "items": [
+          [
+            "v0",
+            "manifest"
+          ],
+          [
+            "v1",
+            "변경표"
+          ],
+          [
+            "fixed_test",
+            "test 행 전체 대조"
+          ],
+          [
+            "결과",
+            "차이 시 거부"
+          ]
+        ],
+        "take": "train/val 개선과 별개로 test 행·그룹·라벨·해시를 고정해야 비교 결과가 의미 있다.",
+        "trace": [
+          "가상 행 비교",
+          "test 행/라벨/hash 하나라도 변경 → 비교 거부"
+        ]
+      },
+      {
+        "title": "시연: v1 데이터 구축",
+        "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+        "type": "code",
+        "code": "fixed_test(approved, approved)\nchanged[-1]['label'] = 'OK'\nfixed_test(approved, changed)",
+        "side": [
+          "CPU 워크북 변수 사용",
+          "동일 입력 통과",
+          "변경은 ValueError"
+        ],
+        "take": "test 전체 행을 고정해 비교 · 발췌/개념 예시: 단독 실행 아님"
+      },
+      {
+        "title": "팀 실습: v1 데이터 구축",
+        "subtitle": "20분 기본 활동 (2~3인 팀)",
+        "type": "lab",
+        "basic": [
+          "CPU 워크북 fixed_test 확인",
+          "changed_test 결과 기록",
+          "v0/v1 diff 표 제출"
+        ],
+        "deep": [
+          "SIM11: 그룹 교차 변화 관찰",
+          "CPU fixture: test 행 변경 거부 확인"
+        ],
+        "take": "E15 제출: 정상 통과·changed_test 거부. 가상/합성/실제 및 상태 구분."
+      },
+      {
+        "title": "test 변경은 비교 실패",
+        "subtitle": "결과 해석·제출물 E15 확인 | SIM11는 교육용 개념 실험",
+        "type": "check",
+        "items": [
+          [
+            "고정 test",
+            "PASS"
+          ],
+          [
+            "changed_test",
+            "REJECTED"
+          ],
+          [
+            "실제 v1",
+            "HOLD"
+          ]
+        ],
+        "take": "E15에 test 행·해시 고정 근거를 기록한다."
+      }
+    ],
+    "exam_proposal": 0,
+    "route": "CPU",
+    "topic": "v1 데이터 구축",
+    "source_links": [
+      "P08_DAY2_LECTURE_KO.md",
+      "P04_SESSION_PLAN_KO.md",
+      "P07_STUDENT_LAB_GUIDE_KO.md",
+      "p07_lab/cpu_workshop.py",
+      "p07_lab/cpu_workshop_colab.ipynb",
+      "p05_lab/core.py"
+    ]
+  },
+  {
+    "period": "P16",
+    "day": 2,
+    "ncs": "-",
+    "evidence": "E16",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "source": "P08_DAY2_LECTURE_KO.md",
+    "r01": [
+      32,
+      33
+    ],
+    "slides": [
+      {
+        "title": "M2에서 LR도 바꾸면?",
+        "subtitle": "데이터 개선 효과를 확인하려면 M1 설정을 유지해야 한다.",
+        "type": "compare",
+        "items": [
+          [
+            "M0",
+            "v0 / .001"
+          ],
+          [
+            "M1",
+            "v0 / .0003"
+          ],
+          [
+            "M2",
+            "v1 / .0003"
+          ]
+        ],
+        "take": "예측: M2에서 LR도 바꾸면?"
+      },
+      {
+        "title": "세 실험의 변경 인자",
+        "subtitle": "핵심 개념과 검사 설계에서의 역할",
+        "type": "three",
+        "items": [
+          [
+            "M0→M1",
+            "LR 변경"
+          ],
+          [
+            "M1→M2",
+            "데이터 변경"
+          ],
+          [
+            "공통",
+            "같은 초기 상태"
+          ]
+        ],
+        "take": "데이터 개선 효과를 확인하려면 M1 설정을 유지해야 한다."
+      },
+      {
+        "title": "M2의 평가 흐름",
+        "subtitle": "교육용 개념 도식 및 예시. 실제 제조 모델 결과와 구분한다.",
+        "type": "flow",
+        "items": [
+          [
+            "v0/v1",
+            "고정 test 확인"
+          ],
+          [
+            "M2",
+            "M1과 동일 설정"
+          ],
+          [
+            "Val",
+            "선택 및 정책 확정"
+          ],
+          [
+            "Test",
+            "동결 후 비교"
+          ]
+        ],
+        "take": "M2를 비교할 때 M1 모델 조건을 고정하고 train/val 구성만 변화시키면 데이터 효과를 탐구할 수 있다.",
+        "trace": [
+          "계획 비교",
+          "M1(v0, LR .0003) → M2(v1, LR .0003); 실제 NOT_RUN"
+        ]
+      },
+      {
+        "title": "시연: M2 데이터 개선 실험",
+        "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+        "type": "code",
+        "code": "# train.py의 실험 목록 구조\nplan = [('M0', .001, 'v0'),\n        ('M1', .0003, 'v0'),\n        ('M2', .0003, 'v1')]",
+        "side": [
+          "설계값",
+          "M2는 승인된 v1 존재 시만",
+          "학습 실행 아님"
+        ],
+        "take": "M1→M2는 데이터만 변경 · 발췌/개념 예시: 단독 실행 아님"
+      },
+      {
+        "title": "팀 실습: M2 데이터 개선 실험",
+        "subtitle": "20분 기본 활동 (2~3인 팀)",
+        "type": "lab",
+        "basic": [
+          "M0/M1/M2 비교표 작성",
+          "각 변화 인자 설명",
+          "실제 값은 NOT_RUN"
+        ],
+        "deep": [
+          "SIM12: 증강 전후 좌표 비교, 변경 목록 작성",
+          "예상과 다르면 한 변수만 바꿔 재확인"
+        ],
+        "take": "E16 제출: 변수 비교표·실행 NOT_RUN. 가상/합성/실제 및 상태 구분."
+      },
+      {
+        "title": "M2는 데이터 효과 가설",
+        "subtitle": "결과 해석·제출물 E16 확인 | SIM12는 교육용 개념 실험",
+        "type": "check",
+        "items": [
+          [
+            "학습 설정",
+            "M1 유지"
+          ],
+          [
+            "평가",
+            "동일 test"
+          ],
+          [
+            "실행",
+            "M2 NOT_RUN"
+          ]
+        ],
+        "take": "E16 계획표 및 승인 상태. S0/S1은 제조 M2와 다르다."
+      }
+    ],
+    "exam_proposal": 0,
+    "route": "MANUAL",
+    "topic": "M2 데이터 개선 실험",
+    "source_links": [
+      "P08_DAY2_LECTURE_KO.md",
+      "P04_SESSION_PLAN_KO.md",
+      "P07_STUDENT_LAB_GUIDE_KO.md",
+      "P05_EXECUTION_EVIDENCE_KO.md",
+      "p05_lab/train.py",
+      "p05_lab/student/synthetic_colab.ipynb"
+    ]
+  },
+  {
+    "period": "P17",
+    "day": 3,
+    "ncs": "-",
+    "evidence": "E17",
+    "minutes": [
+      5,
+      15,
+      10,
+      15,
+      5
+    ],
+    "source": "P08_DAY3_LECTURE_KO.md",
+    "r01": [
+      34,
+      35
+    ],
+    "slides": [
+      {
+        "title": "정확도가 높으면 검사를 믿어도 될까?",
+        "type": "compare",
+        "subtitle": "가상 제조 사례: 불량을 정상으로 통과시키는 오류와 정상 제품을 거부하는 오류의 비용은 다를 수 있다.",
+        "items": [
+          [
+            "오검 FP",
+            "정상인데 NG",
+            "불필요한 배제"
+          ],
+          [
+            "미검 FN",
+            "불량인데 OK",
+            "불량 유출 가능성"
+          ],
+          [
+            "보류/오류",
+            "REVIEW / ERROR",
+            "사람 확인 / 장애 처리"
+          ]
+        ],
+        "take": "NG를 positive로 고정한다. 전체 검사 건수와 자동 판정 건수를 구분."
+      },
+      {
+        "title": "혼동행렬: 자동 판정 4건",
+        "type": "matrix",
+        "subtitle": "P07 가상 fixture 6건 가운데 OK/NG 자동 판정 4건만 사용",
+        "take": "REVIEW 1건과 ERROR 1건은 행렬 밖에서 별도 집계한다."
+      },
+      {
+        "title": "지표의 분모가 서로 다르다",
+        "type": "formula",
+        "subtitle": "P07 가상 fixture: TP=TN=FP=FN=1, REVIEW=1, ERROR=1",
+        "items": [
+          [
+            "Precision",
+            "TP / (TP + FP) = 1/2 = 50%"
+          ],
+          [
+            "Recall",
+            "TP / (TP + FN) = 1/2 = 50%"
+          ],
+          [
+            "F1",
+            "2TP / (2TP + FP + FN) = 2/4 = 50%"
+          ],
+          [
+            "Coverage",
+            "자동 판정 / 전체 = 4/6 ≈ 66.7%"
+          ]
+        ],
+        "take": "NG positive: 자동 판정 조건부 지표와 전체 coverage 분리. 분모 0은 N/A."
+      },
+      {
+        "title": "시연: 판정쌍에서 지표 계산",
+        "type": "code",
+        "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+        "code": "pairs = [('OK','OK'), ('NG','NG'),\n         ('OK','NG'), ('NG','OK'),\n         ('NG','REVIEW'), ('OK','ERROR')]\nm = metrics(pairs)\nprint(m['coverage'], m['precision'])",
+        "side": [
+          "순서: (정답, 예측)",
+          "NG positive; REVIEW/ERROR 별도",
+          "분모 0 → N/A, coverage 별도"
+        ],
+        "take": "자동 판정 분모와 전체 분모 분리 · 발췌/개념 예시: 단독 실행 아님"
+      },
+      {
+        "title": "팀 실습: 숫자와 분모 검증",
+        "type": "lab",
+        "subtitle": "15분 기본 활동: 기존 CPU 워크북 재사용",
+        "basic": [
+          "cpu_workshop_colab.ipynb Run all",
+          "6개의 판정쌍으로 혼동행렬 수동 계산",
+          "출력과 수동 계산 비교, 보류/오류 별도 기록"
+        ],
+        "deep": [
+          "SIM13: 16 REVIEW 및 0 자동판정에서 N/A 확인",
+          "예상과 다르면 한 변수만 바꿔 재확인"
+        ],
+        "take": "E17 제출: 혼동행렬·coverage·N/A 처리. 가상/합성/실제 및 상태 구분."
+      },
+      {
+        "title": "지표 보고 시 반드시 확인할 항목",
+        "type": "check",
+        "subtitle": "결과 해석·제출물 E17 확인 | SIM13는 교육용 개념 실험",
+        "items": [
+          [
+            "분모",
+            "자동 판정 조건부인지, 전체 기준인지"
+          ],
+          [
+            "실패",
+            "REVIEW/ERROR를 누락하지 않았는지"
+          ],
+          [
+            "해석",
+            "가상·합성·실제 관측을 구별했는지"
+          ]
+        ],
+        "take": "기존 P05 합성 coverage 0: 자동 판정 precision/recall/F1은 N/A."
+      }
+    ],
+    "exam_proposal": 0,
+    "route": "CPU",
+    "topic": "혼동행렬·coverage",
+    "source_links": [
+      "P08_DAY3_LECTURE_KO.md",
+      "P04_SESSION_PLAN_KO.md",
+      "P07_STUDENT_LAB_GUIDE_KO.md",
+      "p07_lab/cpu_workshop.py",
+      "p07_lab/cpu_workshop_colab.ipynb",
+      "p05_lab/core.py"
+    ]
+  },
+  {
+    "period": "P18",
+    "day": 3,
+    "ncs": "-",
+    "evidence": "E18",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "source": "P08_DAY3_LECTURE_KO.md",
+    "r01": [
+      36,
+      37
+    ],
+    "slides": [
+      {
+        "title": "미검이 발생하면 어디서 원인을 찾는가?",
+        "subtitle": "한 사례를 보고 조명이나 모델에 책임을 단정할 수 없다.",
+        "type": "compare",
+        "items": [
+          [
+            "FP",
+            "정상→NG"
+          ],
+          [
+            "FN",
+            "불량→OK"
+          ],
+          [
+            "REVIEW",
+            "별도 보류"
+          ]
+        ],
+        "take": "예측: 미검이 발생하면 어디서 원인을 찾는가?"
+      },
+      {
+        "title": "오류의 가능한 원인",
+        "subtitle": "핵심 개념과 검사 설계에서의 역할",
+        "type": "three",
+        "items": [
+          [
+            "데이터",
+            "라벨·분포"
+          ],
+          [
+            "촬영",
+            "조명·자세·ROI"
+          ],
+          [
+            "모델",
+            "점수·임계값"
+          ]
+        ],
+        "take": "한 사례를 보고 조명이나 모델에 책임을 단정할 수 없다."
+      },
+      {
+        "title": "관측에서 재검증까지",
+        "subtitle": "교육용 개념 도식 및 예시. 실제 제조 모델 결과와 구분한다.",
+        "type": "flow",
+        "items": [
+          [
+            "관측",
+            "NG를 OK로 판정"
+          ],
+          [
+            "가설",
+            "반사로 결함 약화"
+          ],
+          [
+            "확인",
+            "같은 조건 비교"
+          ],
+          [
+            "검증",
+            "새 승인 데이터"
+          ]
+        ],
+        "take": "판정 정책은 score와 구간을 사용한다. score invalid면 ERROR 우선, REVIEW를 정상으로 바꾸면 위험을 숨긴다.",
+        "trace": [
+          "가상 미검",
+          "정답 NG / 판정 OK → FN → 가설 → 통제 재검증"
+        ]
+      },
+      {
+        "title": "시연: 오검·미검 사례 분석",
+        "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+        "type": "code",
+        "code": "# 가상 판정쌍 (정답, 판정)\npairs = [('OK','NG'), ('NG','OK')]\nprint(metrics(pairs))",
+        "side": [
+          "첫 항목 FP",
+          "둘째 FN",
+          "metrics는 기존 core 함수"
+        ],
+        "take": "FP/FN 관측과 원인 가설 분리 · 발췌/개념 예시: 단독 실행 아님"
+      },
+      {
+        "title": "팀 실습: 오검·미검 사례 분석",
+        "subtitle": "20분 기본 활동 (2~3인 팀)",
+        "type": "lab",
+        "basic": [
+          "CPU 가상 판정쌍에서 FP/FN 표시",
+          "사례별 관측·가설·검증 표 작성",
+          "오류와 보류 분리"
+        ],
+        "deep": [
+          "SIM14: score 경계 및 invalid 변경 후 오류 유형 기록",
+          "예상과 다르면 한 변수만 바꿔 재확인"
+        ],
+        "take": "E18 제출: 사례·통제 변수·검증 계획. 가상/합성/실제 및 상태 구분."
+      },
+      {
+        "title": "관측과 가설을 분리",
+        "subtitle": "결과 해석·제출물 E18 확인 | SIM14는 교육용 개념 실험",
+        "type": "check",
+        "items": [
+          [
+            "오류",
+            "FP/FN"
+          ],
+          [
+            "가설",
+            "가능 원인"
+          ],
+          [
+            "검증",
+            "통제 조건"
+          ]
+        ],
+        "take": "E18 원인 확정은 추가 관측 이후. 실제 제조 오류 사례 미확보."
+      }
+    ],
+    "exam_proposal": 0,
+    "route": "CPU",
+    "topic": "오검·미검 사례 분석",
+    "source_links": [
+      "P08_DAY3_LECTURE_KO.md",
+      "P04_SESSION_PLAN_KO.md",
+      "P07_STUDENT_LAB_GUIDE_KO.md",
+      "p07_lab/cpu_workshop.py",
+      "p07_lab/cpu_workshop_colab.ipynb",
+      "p05_lab/core.py"
+    ]
+  },
+  {
+    "period": "P19",
+    "day": 3,
+    "ncs": "-",
+    "evidence": "E19",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "source": "P08_DAY3_LECTURE_KO.md",
+    "r01": [
+      38,
+      39
+    ],
+    "slides": [
+      {
+        "title": "합성 모델과 제조 모델을 한 순위에 놓을까?",
+        "subtitle": "비교 대상, 데이터, 판정 정책이 같은 경우만 의미가 있다.",
+        "type": "compare",
+        "items": [
+          [
+            "S0/S1",
+            "합성"
+          ],
+          [
+            "M0/M1/M2",
+            "제조 계획"
+          ],
+          [
+            "동일 test",
+            "비교 전제"
+          ]
+        ],
+        "take": "예측: 합성 모델과 제조 모델을 한 순위에 놓을까?"
+      },
+      {
+        "title": "기존 관측과 미실행 모델",
+        "subtitle": "핵심 개념과 검사 설계에서의 역할",
+        "type": "three",
+        "items": [
+          [
+            "S0",
+            "REVIEW 16/16"
+          ],
+          [
+            "S1",
+            "REVIEW 16/16"
+          ],
+          [
+            "제조",
+            "전부 NOT_RUN"
+          ]
+        ],
+        "take": "비교 대상, 데이터, 판정 정책이 같은 경우만 의미가 있다."
+      },
+      {
+        "title": "비교표의 필수 항목",
+        "subtitle": "교육용 개념 도식 및 예시. 실제 제조 모델 결과와 구분한다.",
+        "type": "flow",
+        "items": [
+          [
+            "데이터",
+            "test ID/hash"
+          ],
+          [
+            "모델",
+            "checkpoint"
+          ],
+          [
+            "정책",
+            "threshold"
+          ],
+          [
+            "지표",
+            "분모·coverage"
+          ]
+        ],
+        "take": "동일 test와 frozen policy에서 비교해야 하며 평가 결과를 보고 임계값을 고치면 새 holdout이 필요하다.",
+        "trace": [
+          "기존 합성 관측",
+          "16개 중 자동 판정 0 → coverage 0/16; 조건부 지표 N/A"
+        ]
+      },
+      {
+        "title": "시연: 동일 test 모델 비교",
+        "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+        "type": "code",
+        "code": "# 합성 관측, 자동 판정 없음\nreview, total = 16, 16\ncoverage = (total-review)/total\nprint(coverage)",
+        "side": [
+          "coverage = 0",
+          "자동 판정 precision N/A",
+          "실제 제조 지표 없음"
+        ],
+        "take": "coverage 0이면 자동 지표 N/A · 발췌/개념 예시: 단독 실행 아님"
+      },
+      {
+        "title": "팀 실습: 동일 test 모델 비교",
+        "subtitle": "20분 기본 활동 (2~3인 팀)",
+        "type": "lab",
+        "basic": [
+          "S0/S1 관측 표 작성",
+          "제조 M0/M1/M2 값은 NOT_RUN",
+          "비교 한계 설명"
+        ],
+        "deep": [
+          "SIM13: 같은 분모의 가상 두 판정표 비교",
+          "예상과 다르면 한 변수만 바꿔 재확인"
+        ],
+        "take": "E19 제출: 동일 test 조건·실행 PASS와 유효성 FAIL. 가상/합성/실제 및 상태 구분."
+      },
+      {
+        "title": "검사 유효성은 FAIL",
+        "subtitle": "결과 해석·제출물 E19 확인 | SIM13는 교육용 개념 실험",
+        "type": "check",
+        "items": [
+          [
+            "합성 평가 실행",
+            "PASS"
+          ],
+          [
+            "자동 판정 coverage",
+            "0 FAIL"
+          ],
+          [
+            "제조",
+            "NOT_RUN"
+          ]
+        ],
+        "take": "E19 실제 없는 모델은 성능 순위를 매기지 않는다."
+      }
+    ],
+    "exam_proposal": 0,
+    "route": "MANUAL",
+    "topic": "동일 test 모델 비교",
+    "source_links": [
+      "P08_DAY3_LECTURE_KO.md",
+      "P04_SESSION_PLAN_KO.md",
+      "P07_STUDENT_LAB_GUIDE_KO.md",
+      "P05_EXECUTION_EVIDENCE_KO.md",
+      "p05_lab/train.py",
+      "p05_lab/student/synthetic_colab.ipynb"
+    ]
+  },
+  {
+    "period": "P20",
+    "day": 3,
+    "ncs": "-",
+    "evidence": "E20",
+    "minutes": [
+      5,
+      10,
+      15,
+      15,
+      5
+    ],
+    "source": "P08_DAY3_LECTURE_KO.md",
+    "r01": [
+      40,
+      41
+    ],
+    "slides": [
+      {
+        "title": "부품을 모두 탐지했으면 OK인가?",
+        "subtitle": "탐지 점수와 제품의 합격 구성 규칙은 별개다.",
+        "type": "compare",
+        "items": [
+          [
+            "분류",
+            "이미지 점수"
+          ],
+          [
+            "탐지",
+            "bbox/class/score"
+          ],
+          [
+            "규칙",
+            "요구 수량"
+          ]
+        ],
+        "take": "예측: 부품을 모두 탐지했으면 OK인가?"
+      },
+      {
+        "title": "가상 부품 검사의 출력",
+        "subtitle": "핵심 개념과 검사 설계에서의 역할",
+        "type": "three",
+        "items": [
+          [
+            "Bolt",
+            "1개 필요"
+          ],
+          [
+            "Nut",
+            "1개 필요"
+          ],
+          [
+            "기준",
+            "class별 정확한 수량"
+          ]
+        ],
+        "take": "탐지 점수와 제품의 합격 구성 규칙은 별개다."
+      },
+      {
+        "title": "탐지에서 제품 판정까지",
+        "subtitle": "교육용 개념 도식 및 예시. 실제 제조 모델 결과와 구분한다.",
+        "type": "boxes",
+        "items": [
+          [
+            "BBox",
+            "위치와 클래스"
+          ],
+          [
+            "Filter",
+            "점수 기준"
+          ],
+          [
+            "Count",
+            "클래스 집계"
+          ],
+          [
+            "Rule",
+            "요구 수량 비교"
+          ]
+        ],
+        "take": "IoU는 두 박스의 교집합/합집합. NMS 중복 억제 후 수량 규칙 적용. 실제 YOLO NOT_RUN."
+      },
+      {
+        "title": "시연: 객체탐지 비교 미니",
+        "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+        "type": "code",
+        "code": "required = {'Bolt': 1, 'Nut': 1}\nstatus, counts = bbox_rule(\n    detections, required)\nprint(status, counts)",
+        "side": [
+          "bbox_rule: 기존 CPU fixture",
+          "클래스 수량 규칙, 실제 YOLO 아님",
+          "누락·중복 NG / 잘못된 bbox ERROR"
+        ],
+        "take": "탐지와 수량 규칙은 별개 · 발췌/개념 예시: 단독 실행 아님"
+      },
+      {
+        "title": "팀 실습: 객체탐지 비교 미니",
+        "subtitle": "15분 기본 활동 (2~3인 팀)",
+        "type": "lab",
+        "basic": [
+          "CPU 워크북 bbox 출력 확인",
+          "중복·누락 결과 설명",
+          "점수 미달 가상 사례 추가 설계"
+        ],
+        "deep": [
+          "SIM15: dx 0→10, SIM16 threshold 비교",
+          "예상과 다르면 한 변수만 바꿔 재확인"
+        ],
+        "take": "E20 제출: 정상·누락·중복·오류 결과. 가상/합성/실제 및 상태 구분."
+      },
+      {
+        "title": "탐지 모형과 검사 규칙",
+        "subtitle": "결과 해석·제출물 E20 확인 | SIM15는 교육용 개념 실험",
+        "type": "check",
+        "items": [
+          [
+            "정상 수량",
+            "OK"
+          ],
+          [
+            "누락/중복",
+            "NG"
+          ],
+          [
+            "잘못된 bbox",
+            "ERROR"
+          ]
+        ],
+        "take": "BOLTS/YOLO11s 실제 학습 NOT_RUN/HOLD. E20 가상 출력 제출."
+      }
+    ],
+    "exam_proposal": 0,
+    "route": "CPU",
+    "topic": "객체탐지 비교 미니",
+    "source_links": [
+      "P08_DAY3_LECTURE_KO.md",
+      "P04_SESSION_PLAN_KO.md",
+      "P07_STUDENT_LAB_GUIDE_KO.md",
+      "p07_lab/cpu_workshop.py",
+      "p07_lab/cpu_workshop_colab.ipynb",
+      "p05_lab/core.py"
+    ]
+  },
+  {
+    "period": "P21",
+    "day": 3,
+    "ncs": "-",
+    "evidence": "E21",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "source": "P08_DAY3_LECTURE_KO.md",
+    "r01": [
+      42,
+      43
+    ],
+    "slides": [
+      {
+        "title": "파일 읽기에 실패했는데 OK를 반환하면?",
+        "subtitle": "예외를 합격으로 처리하면 오류가 제품 판정으로 전파된다.",
+        "type": "compare",
+        "items": [
+          [
+            "입력",
+            "파일"
+          ],
+          [
+            "모델",
+            "점수"
+          ],
+          [
+            "정책",
+            "판정 또는 ERROR"
+          ]
+        ],
+        "take": "예측: 파일 읽기에 실패했는데 OK를 반환하면?"
+      },
+      {
+        "title": "공통 판정 규칙",
+        "subtitle": "핵심 개념과 검사 설계에서의 역할",
+        "type": "three",
+        "items": [
+          [
+            "p < lo",
+            "OK"
+          ],
+          [
+            "lo ≤ p < hi",
+            "REVIEW"
+          ],
+          [
+            "p ≥ hi",
+            "NG"
+          ]
+        ],
+        "take": "예외를 합격으로 처리하면 오류가 제품 판정으로 전파된다."
+      },
+      {
+        "title": "검사 엔진의 흐름",
+        "subtitle": "교육용 개념 도식 및 예시. 실제 제조 모델 결과와 구분한다.",
+        "type": "threshold",
+        "items": [
+          [
+            "Decode",
+            "파일→RGB"
+          ],
+          [
+            "Predict",
+            "NG 점수"
+          ],
+          [
+            "Decision",
+            "threshold"
+          ],
+          [
+            "Log",
+            "상태와 오류"
+          ]
+        ],
+        "take": "유효하지 않은 입력·점수는 ERROR 우선. lo < hi 정책; 유효 점수만 구간 판정."
+      },
+      {
+        "title": "시연: 공통 검사 엔진",
+        "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+        "type": "code",
+        "code": "# 자체 가상 점수 함수\nr = inspect_file(path, lambda _: .5,\n                 .4, .6)\nprint(r['decision'])",
+        "side": [
+          "CPU fixture path",
+          ".5는 가상 점수",
+          "REVIEW 예상"
+        ],
+        "take": "유효하지 않은 입력은 ERROR 우선 · 발췌/개념 예시: 단독 실행 아님"
+      },
+      {
+        "title": "팀 실습: 공통 검사 엔진",
+        "subtitle": "20분 기본 활동 (2~3인 팀)",
+        "type": "lab",
+        "basic": [
+          "CPU 워크북 file/boundaries 출력 확인",
+          "missing/corrupt ERROR 기록",
+          "실제 모델 구분"
+        ],
+        "deep": [
+          "SIM17: valid 1→0, score .2에서도 ERROR 확인",
+          "예상과 다르면 한 변수만 바꿔 재확인"
+        ],
+        "take": "E21 제출: 경계·missing/corrupt·mock 결과. 가상/합성/실제 및 상태 구분."
+      },
+      {
+        "title": "오류를 별도로 처리",
+        "subtitle": "결과 해석·제출물 E21 확인 | SIM17는 교육용 개념 실험",
+        "type": "check",
+        "items": [
+          [
+            "정상 mock",
+            "OK/REVIEW/NG"
+          ],
+          [
+            "누락·손상",
+            "ERROR"
+          ],
+          [
+            "실제 추론",
+            "NOT_RUN"
+          ]
+        ],
+        "take": "E21 입력·가상 점수·판정 및 오류 경로 제출."
+      }
+    ],
+    "exam_proposal": 0,
+    "route": "CPU",
+    "topic": "공통 검사 엔진",
+    "source_links": [
+      "P08_DAY3_LECTURE_KO.md",
+      "P04_SESSION_PLAN_KO.md",
+      "P07_STUDENT_LAB_GUIDE_KO.md",
+      "p07_lab/cpu_workshop.py",
+      "p07_lab/cpu_workshop_colab.ipynb",
+      "p05_lab/core.py"
+    ]
+  },
+  {
+    "period": "P22",
+    "day": 3,
+    "ncs": "-",
+    "evidence": "E22",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "source": "P08_DAY3_LECTURE_KO.md",
+    "r01": [
+      44,
+      45
+    ],
+    "slides": [
+      {
+        "title": "파일 처리시간으로 웹캠 FPS를 알 수 있을까?",
+        "subtitle": "프레임 취득과 화면 표시가 추가되므로 동일한 측정이 아니다.",
+        "type": "compare",
+        "items": [
+          [
+            "파일",
+            "decode"
+          ],
+          [
+            "웹캠",
+            "capture"
+          ],
+          [
+            "공통",
+            "RGB·추론·판정"
+          ]
+        ],
+        "take": "예측: 파일 처리시간으로 웹캠 FPS를 알 수 있을까?"
+      },
+      {
+        "title": "검사 화면에서 확인할 정보",
+        "subtitle": "핵심 개념과 검사 설계에서의 역할",
+        "type": "three",
+        "items": [
+          [
+            "입력",
+            "파일 또는 프레임"
+          ],
+          [
+            "결과",
+            "OK/NG/REVIEW/ERROR"
+          ],
+          [
+            "시간",
+            "측정 범위 명시"
+          ]
+        ],
+        "take": "프레임 취득과 화면 표시가 추가되므로 동일한 측정이 아니다."
+      },
+      {
+        "title": "웹캠 검사 설계",
+        "subtitle": "교육용 개념 도식 및 예시. 실제 제조 모델 결과와 구분한다.",
+        "type": "flow",
+        "items": [
+          [
+            "Capture",
+            "BGR frame"
+          ],
+          [
+            "Convert",
+            "RGB"
+          ],
+          [
+            "Inference",
+            "점수·판정"
+          ],
+          [
+            "Display",
+            "상태와 종료"
+          ]
+        ],
+        "take": "파일 검사와 카메라는 입력원이 다르지만 색상 및 모델 계약은 일치해야 한다. FPS는 capture→display 범위를 정의해야 한다.",
+        "trace": [
+          "가상 시간 환산",
+          "한 프레임 100 ms → 10 FPS (직렬 처리 가정; 실측 아님)"
+        ]
+      },
+      {
+        "title": "시연: 파일·카메라 입력과 사용자 화면",
+        "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+        "type": "code",
+        "code": "# 설계 예시: Windows 실측 제외\nok, frame = cap.read()\nif not ok or frame is None:\n    status = 'ERROR'\nelse:\n    img = Image.fromarray(cv2.cvtColor(\n        frame, cv2.COLOR_BGR2RGB))",
+        "side": [
+          "프레임 취득 실패를 먼저 확인",
+          "BGR → RGB 후 공통 검사",
+          "종료·카메라 release는 원본 코드 참조"
+        ],
+        "take": "capture→display를 포함해 측정 · 발췌/개념 예시: 단독 실행 아님"
+      },
+      {
+        "title": "팀 실습: 파일·카메라 입력과 사용자 화면",
+        "subtitle": "20분 기본 활동 (2~3인 팀)",
+        "type": "lab",
+        "basic": [
+          "CPU 파일 검사 화면/상태 관찰",
+          "Windows 코드 흐름 읽기",
+          "실제 카메라 실행 제외"
+        ],
+        "deep": [
+          "SIM17: valid=0에서 ERROR 확인",
+          "CPU fixture: 누락·손상 파일 점검"
+        ],
+        "take": "E22 제출: 파일 결과·측정 범위·Windows NOT_RUN. 가상/합성/실제 및 상태 구분."
+      },
+      {
+        "title": "목표와 측정 구분",
+        "subtitle": "결과 해석·제출물 E22 확인 | SIM17는 교육용 개념 실험",
+        "type": "check",
+        "items": [
+          [
+            "목표",
+            "640×480, 10 FPS 이상"
+          ],
+          [
+            "파일",
+            "가상 점수"
+          ],
+          [
+            "Windows",
+            "NOT_RUN"
+          ]
+        ],
+        "take": "E22 실행 환경과 상태를 기록한다. FPS 실측값 없음."
+      }
+    ],
+    "exam_proposal": 0,
+    "route": "CPU",
+    "topic": "파일·카메라 입력과 사용자 화면",
+    "source_links": [
+      "P08_DAY3_LECTURE_KO.md",
+      "P04_SESSION_PLAN_KO.md",
+      "P07_STUDENT_LAB_GUIDE_KO.md",
+      "p07_lab/cpu_workshop.py",
+      "p07_lab/cpu_workshop_colab.ipynb",
+      "p05_lab/core.py",
+      "p05_lab/windows_webcam.py"
+    ]
+  },
+  {
+    "period": "P23",
+    "day": 3,
+    "ncs": "-",
+    "evidence": "E23",
+    "minutes": [
+      5,
+      10,
+      10,
+      20,
+      5
+    ],
+    "source": "P08_DAY3_LECTURE_KO.md",
+    "r01": [
+      46,
+      47
+    ],
+    "slides": [
+      {
+        "title": "검사 보고서에는 어떤 증거가 필요한가?",
+        "subtitle": "관측 결과와 개선 가설을 따로 기록해야 한다.",
+        "type": "compare",
+        "items": [
+          [
+            "관측",
+            "실제 로그"
+          ],
+          [
+            "가설",
+            "원인 가능성"
+          ],
+          [
+            "개선",
+            "다음 검증 계획"
+          ]
+        ],
+        "take": "예측: 검사 보고서에는 어떤 증거가 필요한가?"
+      },
+      {
+        "title": "보고서의 핵심 근거",
+        "subtitle": "핵심 개념과 검사 설계에서의 역할",
+        "type": "three",
+        "items": [
+          [
+            "데이터",
+            "provenance/hash"
+          ],
+          [
+            "모델",
+            "config/checkpoint"
+          ],
+          [
+            "지표",
+            "분모·한계"
+          ]
+        ],
+        "take": "관측 결과와 개선 가설을 따로 기록해야 한다."
+      },
+      {
+        "title": "개선 절차",
+        "subtitle": "교육용 개념 도식 및 예시. 실제 제조 모델 결과와 구분한다.",
+        "type": "flow",
+        "items": [
+          [
+            "관측",
+            "오류·coverage"
+          ],
+          [
+            "가설",
+            "변경 인자"
+          ],
+          [
+            "실험",
+            "train/val 개선"
+          ],
+          [
+            "검증",
+            "test 활용 시 새 holdout"
+          ]
+        ],
+        "take": "관측→가설→통제 변수→재실행→결론 순서로 작성하고 기존 실패 증거를 삭제하지 않는다.",
+        "trace": [
+          "기록의 연결",
+          "관측 FAIL → 원인 가설 → 단일 변경 → 새 검증 계획"
+        ]
+      },
+      {
+        "title": "시연: 개선 및 결과보고서",
+        "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+        "type": "code",
+        "code": "# 가상 보고서 항목 예시\nreport = {'scope': 'SYNTHETIC',\n          'coverage': 0,\n          'status': 'FAIL'}\nprint(report['status'])",
+        "side": [
+          "P05 합성 coverage 0 관측 반영",
+          "제조 수치 아님",
+          "근거 링크 별도"
+        ],
+        "take": "관측 기록을 보존하고 가설을 분리 · 발췌/개념 예시: 단독 실행 아님"
+      },
+      {
+        "title": "팀 실습: 개선 및 결과보고서",
+        "subtitle": "20분 기본 활동 (2~3인 팀)",
+        "type": "lab",
+        "basic": [
+          "팀 보고서에 출처·설정·결과·오류 작성",
+          "개선 가설과 검증 계획",
+          "AI 생성 코드 검증 기록"
+        ],
+        "deep": [
+          "SIM18: shift 변화 전후 가상 점수 비교",
+          "관측·가설·검증 계획을 구분해 작성"
+        ],
+        "take": "E23 제출: 출처·분모·변경 변수·다음 검증. 가상/합성/실제 및 상태 구분."
+      },
+      {
+        "title": "검증 증거를 함께 제출",
+        "subtitle": "결과 해석·제출물 E23 확인 | SIM18는 교육용 개념 실험",
+        "type": "check",
+        "items": [
+          [
+            "수치",
+            "분모와 출처"
+          ],
+          [
+            "실행",
+            "PASS/FAIL/NOT_RUN/HOLD"
+          ],
+          [
+            "AI",
+            "검증 기록"
+          ]
+        ],
+        "take": "E23 보고서에 미실행과 권리 제한을 지킨다."
+      }
+    ],
+    "exam_proposal": 0,
+    "route": "MANUAL",
+    "topic": "개선 및 결과보고서",
+    "source_links": [
+      "P08_DAY3_LECTURE_KO.md",
+      "P04_SESSION_PLAN_KO.md",
+      "P07_STUDENT_LAB_GUIDE_KO.md"
+    ]
+  },
+  {
+    "period": "P24",
+    "day": 3,
+    "ncs": "-",
+    "evidence": "E24",
+    "minutes": [
+      5,
+      5,
+      5,
+      10,
+      5
+    ],
+    "source": "P08_DAY3_LECTURE_KO.md",
+    "r01": [
+      48,
+      49
+    ],
+    "slides": [
+      {
+        "title": "팀 발표와 개인 평가를 왜 분리하는가?",
+        "subtitle": "공동 결과만으로 개인 이해를 확인할 수 없다.",
+        "type": "compare",
+        "items": [
+          [
+            "팀",
+            "산출물·시연"
+          ],
+          [
+            "개인",
+            "기여와 설명"
+          ],
+          [
+            "공식 평가",
+            "기관 기준"
+          ]
+        ],
+        "take": "예측: 팀 발표와 개인 평가를 왜 분리하는가?"
+      },
+      {
+        "title": "형성평가의 확인 항목",
+        "subtitle": "핵심 개념과 검사 설계에서의 역할",
+        "type": "three",
+        "items": [
+          [
+            "실행",
+            "증거와 상태"
+          ],
+          [
+            "해석",
+            "오류·한계"
+          ],
+          [
+            "개인",
+            "담당 부분 설명"
+          ]
+        ],
+        "take": "공동 결과만으로 개인 이해를 확인할 수 없다."
+      },
+      {
+        "title": "발표와 피드백 흐름",
+        "subtitle": "교육용 개념 도식 및 예시. 실제 제조 모델 결과와 구분한다.",
+        "type": "flow",
+        "items": [
+          [
+            "팀",
+            "결과 요약"
+          ],
+          [
+            "시연",
+            "승인 범위"
+          ],
+          [
+            "개인",
+            "담당·근거"
+          ],
+          [
+            "피드백",
+            "개선 계획"
+          ]
+        ],
+        "take": "팀 산출물·시연과 개인의 의사결정 이유를 별도로 평가해야 참여와 이해를 확인할 수 있다.",
+        "trace": [
+          "형성평가 기록",
+          "팀 E24 증거 + 각 개인의 설명 → 피드백; W02 HOLD"
+        ]
+      },
+      {
+        "title": "시연: 발표·피드백 및 W02",
+        "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+        "type": "code",
+        "code": "# 발표용 기록 형식 (예시)\nrecord = {'evidence': 'E24',\n          'scope': 'FORMATIVE',\n          'ai_verified': False}",
+        "side": [
+          "공식 점수 코드 아님",
+          "AI 사용 기록은 팀에 허용",
+          "실제 확인 후 값 기입"
+        ],
+        "take": "팀 결과와 개인 설명은 별도 · 발췌/개념 예시: 단독 실행 아님"
+      },
+      {
+        "title": "팀 실습: 발표·피드백 및 W02",
+        "subtitle": "10분 기본 활동 (2~3인 팀)",
+        "type": "lab",
+        "basic": [
+          "팀 결과·한계 발표",
+          "개인 기여 설명",
+          "20분 일반 복습 및 피드백"
+        ],
+        "deep": [
+          "SIM17: valid 및 score 변화로 상태 확인",
+          "팀원마다 정책·오류 사례 하나 설명"
+        ],
+        "take": "E24 제출: 팀 증거·개인 설명·공식 W02 HOLD. 가상/합성/실제 및 상태 구분."
+      },
+      {
+        "title": "공식 W02는 기관 HOLD",
+        "subtitle": "결과 해석·제출물 E24 확인 | SIM17는 교육용 개념 실험",
+        "type": "check",
+        "items": [
+          [
+            "팀 형성평가",
+            "실행 근거"
+          ],
+          [
+            "개인 서술형",
+            "별도"
+          ],
+          [
+            "W02",
+            "승인 전 미실시"
+          ]
+        ],
+        "take": "E24 발표·개인 설명 기록. 공식 문항과 정답 공개 금지."
+      }
+    ],
+    "exam_proposal": 20,
+    "route": "ASSESS",
+    "topic": "발표·피드백 및 W02",
+    "source_links": [
+      "P08_DAY3_LECTURE_KO.md",
+      "P04_SESSION_PLAN_KO.md",
+      "P07_STUDENT_LAB_GUIDE_KO.md"
+    ]
+  }
+]

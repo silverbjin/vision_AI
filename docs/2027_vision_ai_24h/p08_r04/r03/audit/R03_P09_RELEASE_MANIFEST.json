@@ -1,0 +1,371 @@
+{
+  "scope": "R03 candidate, exclude manifest self, no private solution",
+  "artifacts": [
+    {
+      "path": "R03_MASTER_PLAN_KO.md",
+      "sha256": "f49e7ec683e40fd1552d3eecfdc7e873de68aa1c2203e50ec87cf7e9ba6fdd36",
+      "size": 3551,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "R03_P02_MECHANISM_GUIDE_KO.md",
+      "sha256": "bb3a18d037ecae6589f92a8bd21911de114bd52c9e11f8959deb589e7458b91e",
+      "size": 10896,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "README.md",
+      "sha256": "57c1892b43d4c445f382afb6d0161a5c2555da16227b7d1e0e4866042459df14",
+      "size": 707,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "audit/R03_P00_ASSET_INVENTORY.json",
+      "sha256": "c759265ccfa416398dd22f6887400894c94caa7ed97e0e3235d302408e90bbf9",
+      "size": 20169,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "audit/R03_P00_BASELINE_REPORT_KO.md",
+      "sha256": "c93c0403197a777b568a895260ab080e53feff5a95009038044aaf5c527f85eb",
+      "size": 516,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "audit/R03_P00_GATE_SNAPSHOT.json",
+      "sha256": "3453cc92f953b540b5a611de7869c3c2221287bf37299f45dd02bdb49f514a1f",
+      "size": 3329,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "audit/R03_P00_SCORE_GAP.csv",
+      "sha256": "e10a555ab7c9c0ba4047257d324920b23582f7673d460bcd8c3f58b1f8c3c4fd",
+      "size": 11418,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "audit/R03_P00_SCORE_GAP.json",
+      "sha256": "4aa02d2862f294d118a25c158543821f6de83a887ed05df904f239a06db767ca",
+      "size": 683,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "audit/R03_P04_MODEL_PARITY.json",
+      "sha256": "a4ca5a13371c3ac271236feb61a72daa234dc714df590cf30633c8c65205208c",
+      "size": 153,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "audit/R03_P06_SLIDE_MANIFEST.json",
+      "sha256": "793ee328e58acc88bee36ba57a1cab23ddc4d1fd5f9a3a2994eee7e7e64b8946",
+      "size": 40610,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "audit/R03_P06_TRACEABILITY_MATRIX.csv",
+      "sha256": "07e54fd478ed7f982a1e92b6804328e27c343792b149ceaace185be4591715af",
+      "size": 3005,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "audit/R03_P09_ACCEPTANCE_REPORT_KO.md",
+      "sha256": "f9e909550f5bdb825d7d0f607580e1d6e072e50996f73104123dffc3989485a4",
+      "size": 2044,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "audit/R03_P09_EVIDENCE_INDEX.json",
+      "sha256": "10328526a2353720accc7058159b4c12237059b78c3802bf3b72e1858ebc3617",
+      "size": 633,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "audit/R03_P09_GATE_REGISTER.json",
+      "sha256": "252bd5901b0ff61fc619806e8ae5c677d3755394d20bfd81b9d8ac3014dc228c",
+      "size": 3027,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "audit/R03_P09_REMAINING_WORK_KO.md",
+      "sha256": "52b9e837dcb93163f0de45681a10dd3e4f329640c0ae76231d8aa558f4689d30",
+      "size": 472,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "labs/mechanism_labs.py",
+      "sha256": "c05070d94a721023f4c3fd9abebc4a184e78f50932d057b31a7c84f8f7d91d7c",
+      "size": 8815,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "qa/R03_P01_P03_P05_CI_EXECUTION.json",
+      "sha256": "8ce440f4fcdda7d6b767258d2f72e24ff6191fd33dc3f750762e75040277470f",
+      "size": 21813,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "qa/R03_P01_PILOT_KO.md",
+      "sha256": "c69301dabc7e59a8fa1e235ee134d27e5c14eadaf55ec7926b0721690ded7876",
+      "size": 541,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "qa/R03_P07_EDUCATIONAL_QA_KO.md",
+      "sha256": "29a7a924f4456da9db9dd4c547c3c41edd61961ba004db1558007eb23e59b5c9",
+      "size": 737,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "qa/R03_P07_REGRESSION_KO.md",
+      "sha256": "cf1f7b8bdcb81904b8ade763e60744f9c23b7ad5268a8236af0f569484763643",
+      "size": 648,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "qa/R03_P07_RENDERING_QA.json",
+      "sha256": "156b1fc223500328171f07ea2b54ef86ecaa3e0c9e7a29ca444a29a92ba78b15",
+      "size": 1165,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "qa/R03_P07_SLIDE_QUALITY_SCORES.csv",
+      "sha256": "68af8eaec2efae8bf941fa00e391a7eaa45b931c185a2a47e11356cd08d4f796",
+      "size": 36826,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "qa/mutation_checks.py",
+      "sha256": "70bbb89eed251069565313293976e2e72f1c30d135809987b986bfc1b7d0d7c7",
+      "size": 4433,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "qa/test_r03_browser.py",
+      "sha256": "b986aad1837dbc4723c44bb800d184e293a5e2a571d897f628db5d3999f30e38",
+      "size": 3839,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "rehearsal/R03_P08_OPERATION_KO.md",
+      "sha256": "512e162beaba8345821f3b21078f0032b1cb41f56122490ba34fbfe51a7e9d6f",
+      "size": 701,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "rehearsal/R03_P08_TIME_MATRIX.csv",
+      "sha256": "db3479ffba588b65a9e399861a898aa133dfbee4a42fcb51e6249f94ff275961",
+      "size": 1397,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "student/lab_guides/P01_LAB_KO.md",
+      "sha256": "38fbe3ed904e16494a839179821f581939e45e4d68dae01fd3fd45be1adaf1a3",
+      "size": 3138,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "student/lab_guides/P02_LAB_KO.md",
+      "sha256": "5d15d52ac7f06ed45e47e697d2db95006468571045d461e8fca564f9f2bd5ac7",
+      "size": 3055,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "student/lab_guides/P03_LAB_KO.md",
+      "sha256": "9b2e1100a3580e4908a71248d2e2b540d0e9fed8a5b60a9ca9c2b64adab7d893",
+      "size": 3014,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "student/lab_guides/P04_LAB_KO.md",
+      "sha256": "505a644c7ff72b50bd242d06b11453468474b77f8da61898c1f4878c7116ede6",
+      "size": 3189,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "student/lab_guides/P05_LAB_KO.md",
+      "sha256": "a04020317c763348813a7b12a06fc4233028877050a298e79db36c7b56dbde0f",
+      "size": 3133,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "student/lab_guides/P06_LAB_KO.md",
+      "sha256": "5224bc06010340862a3df3601f64c1ad70f4357698b4136c2571687dec95b04d",
+      "size": 3075,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "student/lab_guides/P07_LAB_KO.md",
+      "sha256": "f0f02ba69c25e72bb8fcaf4a12fc33a9f609f830db326dfa967a2d19a029a8f5",
+      "size": 2988,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "student/lab_guides/P08_LAB_KO.md",
+      "sha256": "3656b5dd70507c800b040625913981acfd5d33542aea0f882f1ae165eaa804b2",
+      "size": 3160,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "student/lab_guides/P09_LAB_KO.md",
+      "sha256": "49d306e363764a8c66c7ecd49835872961a990c9fc10976a93582a02e39a1239",
+      "size": 2970,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "student/lab_guides/P10_LAB_KO.md",
+      "sha256": "6e9ad0e2d8b49dfb0174d1e51c8026fce3ab070610cf9cd6c8f18d76a2f68b7e",
+      "size": 3166,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "student/lab_guides/P11_LAB_KO.md",
+      "sha256": "1fc907f824e734dc494ae9ca17d91add356a3d48f4523852249e691912a5f367",
+      "size": 3117,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "student/lab_guides/P12_LAB_KO.md",
+      "sha256": "d229a83c4b394877633692e72df4b2e8c406a24f165e01ee4c4f27d8d723f201",
+      "size": 2952,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "student/lab_guides/P13_LAB_KO.md",
+      "sha256": "dbcbc2aa1f0df9b12701e775287ec18d1352ea664c08b2bb5769985b9aae586d",
+      "size": 3056,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "student/lab_guides/P14_LAB_KO.md",
+      "sha256": "9912d68a01b613542ab28e1e33337568da3b810436a85590df9d6bd496f939c4",
+      "size": 3035,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "student/lab_guides/P15_LAB_KO.md",
+      "sha256": "5966d879692d6fbc9f44502972e4e2a9a75284a6f4d46d829bde09b593da4fab",
+      "size": 2943,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "student/lab_guides/P16_LAB_KO.md",
+      "sha256": "65a6375e4df329ee8112c6cd6ffe9765164ff51a0db3e9a2330480a27d6e90b2",
+      "size": 3027,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "student/lab_guides/P17_LAB_KO.md",
+      "sha256": "67b2025df778c1ad660b1c7adf2b9e92a185d02189b5363040c370aa3a952d8d",
+      "size": 3169,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "student/lab_guides/P18_LAB_KO.md",
+      "sha256": "11a2511aa94679475cb79655c5ffd35ea93dba37a4beeee03bbcb44a10fdd13e",
+      "size": 3001,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "student/lab_guides/P19_LAB_KO.md",
+      "sha256": "1da84b9257d214708c59a3d7f16f9de59e37715e57287919aeab6bc728c04c17",
+      "size": 3087,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "student/lab_guides/P20_LAB_KO.md",
+      "sha256": "f3c0e811aeec80a2a7cb0eb6dfdf93062aaf6a03328d589d1d0896b5c837d409",
+      "size": 3124,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "student/lab_guides/P21_LAB_KO.md",
+      "sha256": "3bee7697b91f0326976393f31bad0ec6b85c1a521013fb461199b86b189b36f0",
+      "size": 3017,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "student/lab_guides/P22_LAB_KO.md",
+      "sha256": "2b9f003e875543fb77c5989c8da26767dd4a3a24d0200972fdde62cfc1e055b7",
+      "size": 3052,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "student/lab_guides/P23_LAB_KO.md",
+      "sha256": "d7a700ed215e3f66ed0ee60f4a1c23b4ad85e3f456d3296eda1fd10a1b4c3280",
+      "size": 3041,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "student/lab_guides/P24_LAB_KO.md",
+      "sha256": "416a662ca4e938a0c0b5305c9baeca0feda4e660981047866bbe582d1f348f06",
+      "size": 3222,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "student/lectures/P08_R04_R03_24_PERIODS_KO.pptx",
+      "sha256": "8602f43f181d72d3cad1f5872e2def98001fa88d30a1dcc8df0e6ab88d4d6152",
+      "size": 603687,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "student/lectures/P08_R04_R03_DAY1_KO.pptx",
+      "sha256": "51d77440471100013ec5b164a7719255e8491e147e5b36b72d5df90727a7be0e",
+      "size": 217403,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "student/lectures/P08_R04_R03_DAY2_KO.pptx",
+      "sha256": "1feca72b79c086e0a0d511370c240200973796e57fdebb2a1a1347d5bc6dcdb6",
+      "size": 212183,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "student/lectures/P08_R04_R03_DAY3_KO.pptx",
+      "sha256": "e7ddd002ec6f031f37120387bf3194dbb0e59f8f43dcfb8a5b863020d22b3a7e",
+      "size": 213868,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "student/lectures/build_r03.mjs",
+      "sha256": "4167e58f9148b290d12fdee41ce64c6e3405bd98b00e859ec5a5ace40fddc25e",
+      "size": 11743,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "student/lectures/lecture_content_r03.json",
+      "sha256": "0282baba11233a9a45883fb3ab722de72557421a02a5301ce7a87d4979415f82",
+      "size": 124538,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "student/simulations/R03_SIMULATION_GUIDE_KO.md",
+      "sha256": "fe36aaf490e5c0b6d4c5bea8397819b94d58cb7977cff56e97f392a8224ffe00",
+      "size": 5291,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "student/simulations/Vision_AI_Interactive_Lab_KO_R03.html",
+      "sha256": "a07ffe90fae7ab72708712f8a50449454b26d9aa3312601b928dba4dba567867",
+      "size": 36610,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "student/workbooks/R03_AI_TUTOR_KO.md",
+      "sha256": "daff1c3d855581f9af10c849ce3c380e590f2f08bff52fa2d9051a290bd3e88d",
+      "size": 457,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": "student/workbooks/R03_MUTATION_WORKBOOK_KO.md",
+      "sha256": "73c12bc78e8afee8d61fd60b81d97bfaf5f19078764eec9e63406cbc3395a933",
+      "size": 8341,
+      "disposition": "review_candidate_only"
+    },
+    {
+      "path": ".github/workflows/p08-r04-r03-candidate.yml",
+      "sha256": "d7ec6b7c7f8246d61b9bb6e7f03c9b3f22f8bd87d2ba4ebe866347fcf6aa45a7",
+      "size": 2243,
+      "disposition": "review_candidate_only"
+    }
+  ]
+}

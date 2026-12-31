@@ -1,0 +1,2709 @@
+[
+  {
+    "slide_id": "P01-S03",
+    "evidence": "E01",
+    "sim_id": "SIM17",
+    "fields": [
+      "take",
+      "trace"
+    ],
+    "before": {
+      "take": "VisA candle + MobileNetV3-Small은 주력 후보. 실제 학습은 권리·그룹 HOLD.",
+      "trace": null
+    },
+    "after": {
+      "take": "분류 라벨만으로 누락 위치를 복원할 수 없고, 검출의 bbox와 개수 규칙을 결합해야 한다.",
+      "trace": [
+        "가상 검사 요구",
+        "Bolt 1 / Nut 1 → 관측 Bolt 1 / Nut 0 → NG"
+      ]
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P01-S03",
+    "old_id": "P01-S03",
+    "new_id": "P01-S03",
+    "lab": "../lab_guides/P01_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P01-S04",
+    "evidence": "E01",
+    "sim_id": "SIM17",
+    "fields": [
+      "subtitle",
+      "take"
+    ],
+    "before": {
+      "subtitle": "가상 탐지 결과를 제품 단위 수량 검사로 연결 (개념 예시)",
+      "take": "이 예시는 실제 YOLO/BOLTS 추론이 아니다."
+    },
+    "after": {
+      "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+      "take": "요구 수량과 탐지 수량을 대조 · 발췌/개념 예시: 단독 실행 아님"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P01-S04",
+    "old_id": "P01-S04",
+    "new_id": "P01-S04",
+    "lab": "../lab_guides/P01_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P01-S05",
+    "evidence": "E01",
+    "sim_id": "SIM17",
+    "fields": [
+      "deep",
+      "take"
+    ],
+    "before": {
+      "deep": [
+        "이상 점수와 픽셀 마스크의 차이",
+        "라벨 비용과 현장 검토의 trade-off"
+      ],
+      "take": "E01 검사 목적·모델 출력·판정 규칙·한계 표 제출"
+    },
+    "after": {
+      "deep": [
+        "SIM17: score와 valid 변화로 상태 관찰",
+        "별도 활동: 누락·흠집의 모델 출력 요구 비교"
+      ],
+      "take": "E01 제출: 누락 사례의 판정 근거·흠집 사례의 출력 요구. 가상/합성/실제 및 상태 구분."
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P01-S05",
+    "old_id": "P01-S05",
+    "new_id": "P01-S05",
+    "lab": "../lab_guides/P01_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P01-S06",
+    "evidence": "E01",
+    "sim_id": "SIM17",
+    "fields": [
+      "subtitle"
+    ],
+    "before": {
+      "subtitle": "결과를 설명할 때 어떤 근거를 남길까?"
+    },
+    "after": {
+      "subtitle": "결과 해석·제출물 E01 확인 | SIM17는 교육용 개념 실험"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P01-S06",
+    "old_id": "P01-S06",
+    "new_id": "P01-S06",
+    "lab": "../lab_guides/P01_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P02-S03",
+    "evidence": "E02",
+    "sim_id": "SIM11",
+    "fields": [
+      "take",
+      "trace"
+    ],
+    "before": {
+      "take": "각 단계의 입력과 출력, 검증 조건을 구별한다.",
+      "trace": null
+    },
+    "after": {
+      "take": "같은 물리 제품의 여러 사진이 train/val 양쪽에 있으면 독립 일반화가 아니라 기억을 평가할 수 있다.",
+      "trace": [
+        "가상 그룹 교차",
+        "제품 A: train + val → 교차 그룹 거부"
+      ]
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P02-S03",
+    "old_id": "P02-S03",
+    "new_id": "P02-S03",
+    "lab": "../lab_guides/P02_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P02-S04",
+    "evidence": "E02",
+    "sim_id": "SIM11",
+    "fields": [
+      "subtitle",
+      "take"
+    ],
+    "before": {
+      "subtitle": "기존 코드의 설명용 발췌 또는 자체 예시 (단독 실행용 아님)",
+      "take": "실제 실행은 기존 검증된 워크북의 안내를 따른다."
+    },
+    "after": {
+      "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+      "take": "같은 그룹이 다른 split이면 거부 · 발췌/개념 예시: 단독 실행 아님"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P02-S04",
+    "old_id": "P02-S04",
+    "new_id": "P02-S04",
+    "lab": "../lab_guides/P02_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P02-S05",
+    "evidence": "E02",
+    "sim_id": "SIM11",
+    "fields": [
+      "deep",
+      "take"
+    ],
+    "before": {
+      "deep": [
+        "근접 중복은 해시만으로 발견되지 않음을 설명",
+        "물리 그룹 근거 제안"
+      ],
+      "take": "E02 제출. 가상·합성·실제 관측 및 실행 상태 구분."
+    },
+    "after": {
+      "deep": [
+        "SIM11: leak을 0→1로 바꿔 교차 그룹 검출",
+        "예상과 다르면 한 변수만 바꿔 재확인"
+      ],
+      "take": "E02 제출: 정상 6행과 누수 거부 로그. 가상/합성/실제 및 상태 구분."
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P02-S05",
+    "old_id": "P02-S05",
+    "new_id": "P02-S05",
+    "lab": "../lab_guides/P02_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P02-S06",
+    "evidence": "E02",
+    "sim_id": "SIM11",
+    "fields": [
+      "subtitle"
+    ],
+    "before": {
+      "subtitle": "결과 해석과 제출물 확인"
+    },
+    "after": {
+      "subtitle": "결과 해석·제출물 E02 확인 | SIM11는 교육용 개념 실험"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P02-S06",
+    "old_id": "P02-S06",
+    "new_id": "P02-S06",
+    "lab": "../lab_guides/P02_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P03-S03",
+    "evidence": "E03",
+    "sim_id": "SIM01",
+    "fields": [
+      "take",
+      "trace"
+    ],
+    "before": {
+      "take": "각 단계의 입력과 출력, 검증 조건을 구별한다.",
+      "trace": null
+    },
+    "after": {
+      "take": "HWC의 마지막 채널 축을 CHW로 이동하며 색상 순서와 값 범위는 별도 계약이다.",
+      "trace": [
+        "가상 입력 shape",
+        "HWC (224,224,3) → CHW (3,224,224)"
+      ]
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P03-S03",
+    "old_id": "P03-S03",
+    "new_id": "P03-S03",
+    "lab": "../lab_guides/P03_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P03-S04",
+    "evidence": "E03",
+    "sim_id": "SIM01",
+    "fields": [
+      "subtitle",
+      "code",
+      "side",
+      "take"
+    ],
+    "before": {
+      "subtitle": "기존 코드의 설명용 발췌 또는 자체 예시 (단독 실행용 아님)",
+      "code": "import torch\nprint(torch.__version__)\nprint(torch.cuda.is_available())\n# 워크북 image 출력 확인",
+      "side": [
+        "CUDA 상태 확인",
+        "PIL mode/size와 tensor shape 구분",
+        "미배정은 NOT_RUN"
+      ],
+      "take": "실제 실행은 기존 검증된 워크북의 안내를 따른다."
+    },
+    "after": {
+      "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+      "code": "import torch\nprint(torch.__version__)\nprint(torch.cuda.is_available())\n# image: RGB → CHW, float\n# GPU 가용 여부와 권리 승인은 별개",
+      "side": [
+        "환경: 버전과 GPU 여부",
+        "입력: 채널·shape·범위",
+        "실행: CPU fixture / Colab 별도"
+      ],
+      "take": "채널과 축을 따로 검증 · 발췌/개념 예시: 단독 실행 아님"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P03-S04",
+    "old_id": "P03-S04",
+    "new_id": "P03-S04",
+    "lab": "../lab_guides/P03_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P03-S05",
+    "evidence": "E03",
+    "sim_id": "SIM01",
+    "fields": [
+      "deep",
+      "take"
+    ],
+    "before": {
+      "deep": [
+        "BGR/RGB 전환 설명",
+        "종횡비 왜곡 가설"
+      ],
+      "take": "E03 제출. 가상·합성·실제 관측 및 실행 상태 구분."
+    },
+    "after": {
+      "deep": [
+        "SIM01: swap 0→1에서 입력/CHW를 비교",
+        "예상과 다르면 한 변수만 바꿔 재확인"
+      ],
+      "take": "E03 제출: RGB/BGR 순서·CHW shape·값 범위. 가상/합성/실제 및 상태 구분."
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P03-S05",
+    "old_id": "P03-S05",
+    "new_id": "P03-S05",
+    "lab": "../lab_guides/P03_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P03-S06",
+    "evidence": "E03",
+    "sim_id": "SIM01",
+    "fields": [
+      "subtitle"
+    ],
+    "before": {
+      "subtitle": "결과 해석과 제출물 확인"
+    },
+    "after": {
+      "subtitle": "결과 해석·제출물 E03 확인 | SIM01는 교육용 개념 실험"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P03-S06",
+    "old_id": "P03-S06",
+    "new_id": "P03-S06",
+    "lab": "../lab_guides/P03_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P04-S03",
+    "evidence": "E04",
+    "sim_id": "SIM03",
+    "fields": [
+      "take",
+      "trace"
+    ],
+    "before": {
+      "take": "각 단계의 입력과 출력, 검증 조건을 구별한다.",
+      "trace": null
+    },
+    "after": {
+      "take": "커널 공유로 국소 패턴을 계산하고 depthwise는 채널별 공간 연산, pointwise는 채널 결합이다. MobileNetV3에는 SE 및 h-swish를 사용하는 구성도 있다.",
+      "trace": [
+        "개념 연산",
+        "2×2 커널의 가중합 → 특징 값 → head logits 2개"
+      ]
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P04-S03",
+    "old_id": "P04-S03",
+    "new_id": "P04-S03",
+    "lab": "../lab_guides/P04_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P04-S04",
+    "evidence": "E04",
+    "sim_id": "SIM03",
+    "fields": [
+      "subtitle",
+      "side",
+      "take"
+    ],
+    "before": {
+      "subtitle": "기존 코드의 설명용 발췌 또는 자체 예시 (단독 실행용 아님)",
+      "side": [
+        "train.py 발췌",
+        "마지막 Linear 교체",
+        "features.eval()도 적용"
+      ],
+      "take": "실제 실행은 기존 검증된 워크북의 안내를 따른다."
+    },
+    "after": {
+      "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+      "side": [
+        "head: 출력 logits 2개",
+        "freeze: 기울기 갱신 제한",
+        "BN running stats: mode 별도"
+      ],
+      "take": "동결은 기울기 제한; BN 상태는 별도 · 발췌/개념 예시: 단독 실행 아님"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P04-S04",
+    "old_id": "P04-S04",
+    "new_id": "P04-S04",
+    "lab": "../lab_guides/P04_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P04-S05",
+    "evidence": "E04",
+    "sim_id": "SIM03",
+    "fields": [
+      "deep",
+      "take"
+    ],
+    "before": {
+      "deep": [
+        "전체 backbone 학습의 비용",
+        "BatchNorm 상태와 동결 차이"
+      ],
+      "take": "E04 제출. 가상·합성·실제 관측 및 실행 상태 구분."
+    },
+    "after": {
+      "deep": [
+        "SIM03: stride 1→2로 출력 모양 변화 관찰; SIM05 채널 결합",
+        "예상과 다르면 한 변수만 바꿔 재확인"
+      ],
+      "take": "E04 제출: 교체 head의 출력 2개·동결 설정. 가상/합성/실제 및 상태 구분."
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P04-S05",
+    "old_id": "P04-S05",
+    "new_id": "P04-S05",
+    "lab": "../lab_guides/P04_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P04-S06",
+    "evidence": "E04",
+    "sim_id": "SIM03",
+    "fields": [
+      "subtitle"
+    ],
+    "before": {
+      "subtitle": "결과 해석과 제출물 확인"
+    },
+    "after": {
+      "subtitle": "결과 해석·제출물 E04 확인 | SIM03는 교육용 개념 실험"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P04-S06",
+    "old_id": "P04-S06",
+    "new_id": "P04-S06",
+    "lab": "../lab_guides/P04_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P05-S03",
+    "evidence": "E05",
+    "sim_id": "SIM07",
+    "fields": [
+      "take",
+      "trace"
+    ],
+    "before": {
+      "take": "다음 batch에서 갱신된 모델 사용. val은 별도 평가, test는 동결 전 미사용.",
+      "trace": null
+    },
+    "after": {
+      "take": "logits → CE → backward → optimizer. 정답 확률이 높을수록 CE는 작다. val/test로 가중치 갱신 금지.",
+      "trace": [
+        "가상 손실 비교",
+        "정답 확률 .7 → CE ≈ .357 / .2 → CE ≈ 1.609"
+      ]
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P05-S03",
+    "old_id": "P05-S03",
+    "new_id": "P05-S03",
+    "lab": "../lab_guides/P05_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P05-S04",
+    "evidence": "E05",
+    "sim_id": "SIM07",
+    "fields": [
+      "subtitle",
+      "take"
+    ],
+    "before": {
+      "subtitle": "P05 train.py의 핵심 구간을 설명용으로 간소화",
+      "take": "이 코드 조각은 단독 실행용이 아니다. 승인 전 제조 M0 실행 금지."
+    },
+    "after": {
+      "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+      "take": "정답 확률이 작아지면 CE가 증가 · 발췌/개념 예시: 단독 실행 아님"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P05-S04",
+    "old_id": "P05-S04",
+    "new_id": "P05-S04",
+    "lab": "../lab_guides/P05_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P05-S05",
+    "evidence": "E05",
+    "sim_id": "SIM07",
+    "fields": [
+      "deep",
+      "take"
+    ],
+    "before": {
+      "deep": [
+        "seed 변경 영향 가설 작성",
+        "시간 차이만으로 속도 우열 판단 가능한지 토의"
+      ],
+      "take": "E05 실행환경·시간·loss·checkpoint hash 또는 NOT_RUN"
+    },
+    "after": {
+      "deep": [
+        "SIM07: p .7→.2에서 손실 변화, SIM06 기울기",
+        "예상과 다르면 한 변수만 바꿔 재확인"
+      ],
+      "take": "E05 제출: 가상 손실 비교·합성 실행 상태. 가상/합성/실제 및 상태 구분."
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P05-S05",
+    "old_id": "P05-S05",
+    "new_id": "P05-S05",
+    "lab": "../lab_guides/P05_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P05-S06",
+    "evidence": "E05",
+    "sim_id": "SIM07",
+    "fields": [
+      "subtitle"
+    ],
+    "before": {
+      "subtitle": "P05 기존 관측: 자체 합성, 무료 Colab T4 (제조 모델 학습 아님)"
+    },
+    "after": {
+      "subtitle": "결과 해석·제출물 E05 확인 | SIM07는 교육용 개념 실험"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P05-S06",
+    "old_id": "P05-S06",
+    "new_id": "P05-S06",
+    "lab": "../lab_guides/P05_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P06-S03",
+    "evidence": "E06",
+    "sim_id": "SIM10",
+    "fields": [
+      "take"
+    ],
+    "before": {
+      "take": "각 단계의 입력과 출력, 검증 조건을 구별한다."
+    },
+    "after": {
+      "take": "train/val 곡선 차이는 분포 차이·과적합·모드 오류 등의 가설을 제기하지만 단독 증거는 아니다."
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P06-S03",
+    "old_id": "P06-S03",
+    "new_id": "P06-S03",
+    "lab": "../lab_guides/P06_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P06-S04",
+    "evidence": "E06",
+    "sim_id": "SIM10",
+    "fields": [
+      "subtitle",
+      "take"
+    ],
+    "before": {
+      "subtitle": "기존 코드의 설명용 발췌 또는 자체 예시 (단독 실행용 아님)",
+      "take": "실제 실행은 기존 검증된 워크북의 안내를 따른다."
+    },
+    "after": {
+      "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+      "take": "val 최고점과 마지막 epoch 비교 · 발췌/개념 예시: 단독 실행 아님"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P06-S04",
+    "old_id": "P06-S04",
+    "new_id": "P06-S04",
+    "lab": "../lab_guides/P06_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P06-S05",
+    "evidence": "E06",
+    "sim_id": "SIM10",
+    "fields": [
+      "deep",
+      "take"
+    ],
+    "before": {
+      "deep": [
+        "클래스 불균형 검토",
+        "seed와 분포의 영향 가설"
+      ],
+      "take": "E06 제출. 가상·합성·실제 관측 및 실행 상태 구분."
+    },
+    "after": {
+      "deep": [
+        "SIM10: epoch 4→12 가상 곡선 비교",
+        "예상과 다르면 한 변수만 바꿔 재확인"
+      ],
+      "take": "E06 제출: 관측 곡선·원인 가설·추가 확인 조건. 가상/합성/실제 및 상태 구분."
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P06-S05",
+    "old_id": "P06-S05",
+    "new_id": "P06-S05",
+    "lab": "../lab_guides/P06_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P06-S06",
+    "evidence": "E06",
+    "sim_id": "SIM10",
+    "fields": [
+      "subtitle"
+    ],
+    "before": {
+      "subtitle": "결과 해석과 제출물 확인"
+    },
+    "after": {
+      "subtitle": "결과 해석·제출물 E06 확인 | SIM10는 교육용 개념 실험"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P06-S06",
+    "old_id": "P06-S06",
+    "new_id": "P06-S06",
+    "lab": "../lab_guides/P06_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P07-S03",
+    "evidence": "E07",
+    "sim_id": "SIM08",
+    "fields": [
+      "take",
+      "trace"
+    ],
+    "before": {
+      "take": "각 단계의 입력과 출력, 검증 조건을 구별한다.",
+      "trace": null
+    },
+    "after": {
+      "take": "L=x²이면 gradient=2x, LR이 너무 크면 업데이트가 최적점을 지나 진동·발산한다.",
+      "trace": [
+        "가상 갱신: L=x²",
+        "x=4, ∇L=8, η=.1 → x=3.2"
+      ]
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P07-S03",
+    "old_id": "P07-S03",
+    "new_id": "P07-S03",
+    "lab": "../lab_guides/P07_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P07-S04",
+    "evidence": "E07",
+    "sim_id": "SIM08",
+    "fields": [
+      "subtitle",
+      "take"
+    ],
+    "before": {
+      "subtitle": "기존 코드의 설명용 발췌 또는 자체 예시 (단독 실행용 아님)",
+      "take": "실제 실행은 기존 검증된 워크북의 안내를 따른다."
+    },
+    "after": {
+      "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+      "take": "한 번에 LR만 변경 · 발췌/개념 예시: 단독 실행 아님"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P07-S04",
+    "old_id": "P07-S04",
+    "new_id": "P07-S04",
+    "lab": "../lab_guides/P07_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P07-S05",
+    "evidence": "E07",
+    "sim_id": "SIM08",
+    "fields": [
+      "deep",
+      "take"
+    ],
+    "before": {
+      "deep": [
+        "batch만 변경하는 별도 실험",
+        "예산과 반복 설계"
+      ],
+      "take": "E07 제출. 가상·합성·실제 관측 및 실행 상태 구분."
+    },
+    "after": {
+      "deep": [
+        "SIM08: LR .1→.5→1.2, 같은 step 비교",
+        "예상과 다르면 한 변수만 바꿔 재확인"
+      ],
+      "take": "E07 제출: diff·고정 변수·가상 갱신 결과. 가상/합성/실제 및 상태 구분."
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P07-S05",
+    "old_id": "P07-S05",
+    "new_id": "P07-S05",
+    "lab": "../lab_guides/P07_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P07-S06",
+    "evidence": "E07",
+    "sim_id": "SIM08",
+    "fields": [
+      "subtitle"
+    ],
+    "before": {
+      "subtitle": "결과 해석과 제출물 확인"
+    },
+    "after": {
+      "subtitle": "결과 해석·제출물 E07 확인 | SIM08는 교육용 개념 실험"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P07-S06",
+    "old_id": "P07-S06",
+    "new_id": "P07-S06",
+    "lab": "../lab_guides/P07_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P08-S03",
+    "evidence": "E08",
+    "sim_id": "SIM09",
+    "fields": [
+      "take",
+      "trace"
+    ],
+    "before": {
+      "take": "각 단계의 입력과 출력, 검증 조건을 구별한다.",
+      "trace": null
+    },
+    "after": {
+      "take": "requires_grad=False는 파라미터 기울기 갱신을 차단하지만 BN running stats·dropout은 mode에 의존한다.",
+      "trace": [
+        "재현성 계약",
+        "동일 initial hash + 설정 + 데이터 → 비교 가능한 출발점"
+      ]
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P08-S03",
+    "old_id": "P08-S03",
+    "new_id": "P08-S03",
+    "lab": "../lab_guides/P08_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P08-S04",
+    "evidence": "E08",
+    "sim_id": "SIM09",
+    "fields": [
+      "subtitle",
+      "take"
+    ],
+    "before": {
+      "subtitle": "기존 코드의 설명용 발췌 또는 자체 예시 (단독 실행용 아님)",
+      "take": "실제 실행은 기존 검증된 워크북의 안내를 따른다."
+    },
+    "after": {
+      "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+      "take": "초기값과 모델 계보를 함께 기록 · 발췌/개념 예시: 단독 실행 아님"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P08-S04",
+    "old_id": "P08-S04",
+    "new_id": "P08-S04",
+    "lab": "../lab_guides/P08_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P08-S05",
+    "evidence": "E08",
+    "sim_id": "SIM09",
+    "fields": [
+      "deep",
+      "take"
+    ],
+    "before": {
+      "deep": [
+        "중단 재개와 독립 초기화의 구분",
+        "optimizer 상태 필요성"
+      ],
+      "take": "E08 제출. 가상·합성·실제 관측 및 실행 상태 구분."
+    },
+    "after": {
+      "deep": [
+        "SIM09: freeze 1→0 비교 후 state_dict/class map 기록",
+        "예상과 다르면 한 변수만 바꿔 재확인"
+      ],
+      "take": "E08 제출: 실제 존재하는 파일만 hash 기록. 가상/합성/실제 및 상태 구분."
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P08-S05",
+    "old_id": "P08-S05",
+    "new_id": "P08-S05",
+    "lab": "../lab_guides/P08_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P08-S06",
+    "evidence": "E08",
+    "sim_id": "SIM09",
+    "fields": [
+      "subtitle"
+    ],
+    "before": {
+      "subtitle": "결과 해석과 제출물 확인"
+    },
+    "after": {
+      "subtitle": "결과 해석·제출물 E08 확인 | SIM09는 교육용 개념 실험"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P08-S06",
+    "old_id": "P08-S06",
+    "new_id": "P08-S06",
+    "lab": "../lab_guides/P08_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P09-S03",
+    "evidence": "E09",
+    "sim_id": "SIM08",
+    "fields": [
+      "take",
+      "trace"
+    ],
+    "before": {
+      "take": "각 단계의 입력과 출력, 검증 조건을 구별한다.",
+      "trace": null
+    },
+    "after": {
+      "take": "동일 초기 상태·split·batch·epoch·평가 모드에서 LR만 변경. 실제 제조 비교 NOT_RUN.",
+      "trace": [
+        "기존 합성 관측",
+        "S0 2.209초 / S1 .580초; 둘 다 val .5 (제조 아님)"
+      ]
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P09-S03",
+    "old_id": "P09-S03",
+    "new_id": "P09-S03",
+    "lab": "../lab_guides/P09_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P09-S04",
+    "evidence": "E09",
+    "sim_id": "SIM08",
+    "fields": [
+      "subtitle",
+      "take"
+    ],
+    "before": {
+      "subtitle": "기존 코드의 설명용 발췌 또는 자체 예시 (단독 실행용 아님)",
+      "take": "실제 실행은 기존 검증된 워크북의 안내를 따른다."
+    },
+    "after": {
+      "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+      "take": "시간 짧음 ≠ 검사 성능 우수 · 발췌/개념 예시: 단독 실행 아님"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P09-S04",
+    "old_id": "P09-S04",
+    "new_id": "P09-S04",
+    "lab": "../lab_guides/P09_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P09-S05",
+    "evidence": "E09",
+    "sim_id": "SIM08",
+    "fields": [
+      "deep",
+      "take"
+    ],
+    "before": {
+      "deep": [
+        "반복 측정·워밍업 통제안",
+        "시간과 품질 별도 비교"
+      ],
+      "take": "E09 제출. 가상·합성·실제 관측 및 실행 상태 구분."
+    },
+    "after": {
+      "deep": [
+        "SIM08: LR만 변경 후 비교표; SIM10 val 관찰",
+        "예상과 다르면 한 변수만 바꿔 재확인"
+      ],
+      "take": "E09 제출: S0/S1 시간·val·coverage·scope. 가상/합성/실제 및 상태 구분."
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P09-S05",
+    "old_id": "P09-S05",
+    "new_id": "P09-S05",
+    "lab": "../lab_guides/P09_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P09-S06",
+    "evidence": "E09",
+    "sim_id": "SIM08",
+    "fields": [
+      "subtitle"
+    ],
+    "before": {
+      "subtitle": "결과 해석과 제출물 확인"
+    },
+    "after": {
+      "subtitle": "결과 해석·제출물 E09 확인 | SIM08는 교육용 개념 실험"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P09-S06",
+    "old_id": "P09-S06",
+    "new_id": "P09-S06",
+    "lab": "../lab_guides/P09_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P10-S03",
+    "evidence": "E10",
+    "sim_id": "SIM14",
+    "fields": [
+      "take",
+      "trace"
+    ],
+    "before": {
+      "take": "각 단계의 입력과 출력, 검증 조건을 구별한다.",
+      "trace": null
+    },
+    "after": {
+      "take": "검증 데이터에서 모델·threshold를 정하고 test를 보기 전에 동결해야 평가 독립성이 유지된다.",
+      "trace": [
+        "평가 순서",
+        "val로 선택 → 모델·임계값 고정 → test 열기"
+      ]
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P10-S03",
+    "old_id": "P10-S03",
+    "new_id": "P10-S03",
+    "lab": "../lab_guides/P10_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P10-S04",
+    "evidence": "E10",
+    "sim_id": "SIM14",
+    "fields": [
+      "subtitle",
+      "side",
+      "take"
+    ],
+    "before": {
+      "subtitle": "기존 코드의 설명용 발췌 또는 자체 예시 (단독 실행용 아님)",
+      "side": [
+        "val F1 우선",
+        "coverage 다음 기준",
+        "최종 정책은 적용 전 검토"
+      ],
+      "take": "실제 실행은 기존 검증된 워크북의 안내를 따른다."
+    },
+    "after": {
+      "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+      "side": [
+        "val만 사용해 후보 선택",
+        "N/A를 0으로 치환하는 순위 키",
+        "선택 ≠ 유효성 PASS; 동결·검사 별도"
+      ],
+      "take": "val 선택 후 policy 동결; test 격리 · 발췌/개념 예시: 단독 실행 아님"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P10-S04",
+    "old_id": "P10-S04",
+    "new_id": "P10-S04",
+    "lab": "../lab_guides/P10_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P10-S05",
+    "evidence": "E10",
+    "sim_id": "SIM14",
+    "fields": [
+      "deep",
+      "take"
+    ],
+    "before": {
+      "deep": [
+        "실패 실험과 재현 정보 기록",
+        "비용별 선택 기준 논의"
+      ],
+      "take": "E10 제출. 가상·합성·실제 관측 및 실행 상태 구분."
+    },
+    "after": {
+      "deep": [
+        "SIM14: score·lo·hi·invalid 변화",
+        "P05 정책 lo < hi; 가상 경계 정책과 구분"
+      ],
+      "take": "E10 제출: 모델·정책·분모와 동결 계획. 가상/합성/실제 및 상태 구분."
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P10-S05",
+    "old_id": "P10-S05",
+    "new_id": "P10-S05",
+    "lab": "../lab_guides/P10_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P10-S06",
+    "evidence": "E10",
+    "sim_id": "SIM14",
+    "fields": [
+      "subtitle"
+    ],
+    "before": {
+      "subtitle": "결과 해석과 제출물 확인"
+    },
+    "after": {
+      "subtitle": "결과 해석·제출물 E10 확인 | SIM14는 교육용 개념 실험"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P10-S06",
+    "old_id": "P10-S06",
+    "new_id": "P10-S06",
+    "lab": "../lab_guides/P10_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P11-S03",
+    "evidence": "E11",
+    "sim_id": "SIM18",
+    "fields": [
+      "take"
+    ],
+    "before": {
+      "take": "각 단계의 입력과 출력, 검증 조건을 구별한다."
+    },
+    "after": {
+      "take": "조명, 자세, 배경이 바뀌면 관측 분포가 달라져 점수와 결함 구분에 영향을 준다."
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P11-S03",
+    "old_id": "P11-S03",
+    "new_id": "P11-S03",
+    "lab": "../lab_guides/P11_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P11-S04",
+    "evidence": "E11",
+    "sim_id": "SIM18",
+    "fields": [
+      "subtitle",
+      "take"
+    ],
+    "before": {
+      "subtitle": "기존 코드의 설명용 발췌 또는 자체 예시 (단독 실행용 아님)",
+      "take": "실제 실행은 기존 검증된 워크북의 안내를 따른다."
+    },
+    "after": {
+      "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+      "take": "관측 불가와 기준 위반은 다르다 · 발췌/개념 예시: 단독 실행 아님"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P11-S04",
+    "old_id": "P11-S04",
+    "new_id": "P11-S04",
+    "lab": "../lab_guides/P11_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P11-S05",
+    "evidence": "E11",
+    "sim_id": "SIM18",
+    "fields": [
+      "deep",
+      "take"
+    ],
+    "before": {
+      "deep": [
+        "검사자 간 불일치 원인",
+        "동일 제품 반복 촬영 설계"
+      ],
+      "take": "E11 제출. 가상·합성·실제 관측 및 실행 상태 구분."
+    },
+    "after": {
+      "deep": [
+        "SIM18: shift 0→.2 가상 점수 이동과 실제 촬영 조건 목록",
+        "예상과 다르면 한 변수만 바꿔 재확인"
+      ],
+      "take": "E11 제출: 가상 기준표·촬영 조건·REVIEW/ERROR. 가상/합성/실제 및 상태 구분."
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P11-S05",
+    "old_id": "P11-S05",
+    "new_id": "P11-S05",
+    "lab": "../lab_guides/P11_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P11-S06",
+    "evidence": "E11",
+    "sim_id": "SIM18",
+    "fields": [
+      "subtitle"
+    ],
+    "before": {
+      "subtitle": "결과 해석과 제출물 확인"
+    },
+    "after": {
+      "subtitle": "결과 해석·제출물 E11 확인 | SIM18는 교육용 개념 실험"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P11-S06",
+    "old_id": "P11-S06",
+    "new_id": "P11-S06",
+    "lab": "../lab_guides/P11_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P12-S03",
+    "evidence": "E12",
+    "sim_id": "SIM11",
+    "fields": [
+      "take",
+      "trace"
+    ],
+    "before": {
+      "take": "각 단계의 입력과 출력, 검증 조건을 구별한다.",
+      "trace": null
+    },
+    "after": {
+      "take": "class index를 학습·추론에서 일치시켜야 p(NG)가 의미를 유지하며 라벨 불일치는 모델 평가를 왜곡한다.",
+      "trace": [
+        "가상 라벨 변경",
+        "train OK → NG + 변경 근거; test 변경 금지"
+      ]
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P12-S03",
+    "old_id": "P12-S03",
+    "new_id": "P12-S03",
+    "lab": "../lab_guides/P12_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P12-S04",
+    "evidence": "E12",
+    "sim_id": "SIM11",
+    "fields": [
+      "subtitle",
+      "take"
+    ],
+    "before": {
+      "subtitle": "기존 코드의 설명용 발췌 또는 자체 예시 (단독 실행용 아님)",
+      "take": "실제 실행은 기존 검증된 워크북의 안내를 따른다."
+    },
+    "after": {
+      "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+      "take": "라벨 변환은 class map과 일치해야 함 · 발췌/개념 예시: 단독 실행 아님"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P12-S04",
+    "old_id": "P12-S04",
+    "new_id": "P12-S04",
+    "lab": "../lab_guides/P12_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P12-S05",
+    "evidence": "E12",
+    "sim_id": "SIM11",
+    "fields": [
+      "deep",
+      "take"
+    ],
+    "before": {
+      "deep": [
+        "검사자 두 명 불일치 처리",
+        "데이터 계보 감사 방식"
+      ],
+      "take": "E12 제출. 가상·합성·실제 관측 및 실행 상태 구분."
+    },
+    "after": {
+      "deep": [
+        "SIM11: 그룹 누수 감지",
+        "별도 활동: class map 왕복 확인"
+      ],
+      "take": "E12 제출: 변경 전후·근거·test 고정. 가상/합성/실제 및 상태 구분."
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P12-S05",
+    "old_id": "P12-S05",
+    "new_id": "P12-S05",
+    "lab": "../lab_guides/P12_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P12-S06",
+    "evidence": "E12",
+    "sim_id": "SIM11",
+    "fields": [
+      "subtitle"
+    ],
+    "before": {
+      "subtitle": "결과 해석과 제출물 확인"
+    },
+    "after": {
+      "subtitle": "결과 해석·제출물 E12 확인 | SIM11는 교육용 개념 실험"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P12-S06",
+    "old_id": "P12-S06",
+    "new_id": "P12-S06",
+    "lab": "../lab_guides/P12_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P13-S03",
+    "evidence": "E13",
+    "sim_id": "SIM02",
+    "fields": [
+      "take"
+    ],
+    "before": {
+      "take": "각 단계의 입력과 출력, 검증 조건을 구별한다."
+    },
+    "after": {
+      "take": "resize는 공간 샘플링, ToTensor는 축·범위, normalize는 채널별 affine 변환이다."
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P13-S03",
+    "old_id": "P13-S03",
+    "new_id": "P13-S03",
+    "lab": "../lab_guides/P13_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P13-S04",
+    "evidence": "E13",
+    "sim_id": "SIM02",
+    "fields": [
+      "subtitle",
+      "take"
+    ],
+    "before": {
+      "subtitle": "기존 코드의 설명용 발췌 또는 자체 예시 (단독 실행용 아님)",
+      "take": "실제 실행은 기존 검증된 워크북의 안내를 따른다."
+    },
+    "after": {
+      "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+      "take": "비율·채널·정규화는 별도 계약 · 발췌/개념 예시: 단독 실행 아님"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P13-S04",
+    "old_id": "P13-S04",
+    "new_id": "P13-S04",
+    "lab": "../lab_guides/P13_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P13-S05",
+    "evidence": "E13",
+    "sim_id": "SIM02",
+    "fields": [
+      "deep",
+      "take"
+    ],
+    "before": {
+      "deep": [
+        "비율 보존과 padding의 영향",
+        "ROI 누락 사례 검토"
+      ],
+      "take": "E13 제출. 가상·합성·실제 관측 및 실행 상태 구분."
+    },
+    "after": {
+      "deep": [
+        "SIM02: pixel 128→255, std .5→0 오류; SIM01",
+        "예상과 다르면 한 변수만 바꿔 재확인"
+      ],
+      "take": "E13 제출: 원본/변환 shape·왜곡·정규화 조건. 가상/합성/실제 및 상태 구분."
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P13-S05",
+    "old_id": "P13-S05",
+    "new_id": "P13-S05",
+    "lab": "../lab_guides/P13_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P13-S06",
+    "evidence": "E13",
+    "sim_id": "SIM02",
+    "fields": [
+      "subtitle"
+    ],
+    "before": {
+      "subtitle": "결과 해석과 제출물 확인"
+    },
+    "after": {
+      "subtitle": "결과 해석·제출물 E13 확인 | SIM02는 교육용 개념 실험"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P13-S06",
+    "old_id": "P13-S06",
+    "new_id": "P13-S06",
+    "lab": "../lab_guides/P13_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P14-S03",
+    "evidence": "E14",
+    "sim_id": "SIM12",
+    "fields": [
+      "take"
+    ],
+    "before": {
+      "take": "각 단계의 입력과 출력, 검증 조건을 구별한다."
+    },
+    "after": {
+      "take": "증강은 train에만 적용하며 bbox/mask 변환은 이미지와 동기화해야 결함 라벨이 유지된다."
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P14-S03",
+    "old_id": "P14-S03",
+    "new_id": "P14-S03",
+    "lab": "../lab_guides/P14_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P14-S04",
+    "evidence": "E14",
+    "sim_id": "SIM12",
+    "fields": [
+      "subtitle",
+      "take"
+    ],
+    "before": {
+      "subtitle": "기존 코드의 설명용 발췌 또는 자체 예시 (단독 실행용 아님)",
+      "take": "실제 실행은 기존 검증된 워크북의 안내를 따른다."
+    },
+    "after": {
+      "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+      "take": "train 증강 후에도 결함 의미 유지 · 발췌/개념 예시: 단독 실행 아님"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P14-S04",
+    "old_id": "P14-S04",
+    "new_id": "P14-S04",
+    "lab": "../lab_guides/P14_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P14-S05",
+    "evidence": "E14",
+    "sim_id": "SIM12",
+    "fields": [
+      "deep",
+      "take"
+    ],
+    "before": {
+      "deep": [
+        "class weighting과 oversampling 비교",
+        "중복 샘플 위험"
+      ],
+      "take": "E14 제출. 가상·합성·실제 관측 및 실행 상태 구분."
+    },
+    "after": {
+      "deep": [
+        "SIM12: flip 0→1, 반전 역변환과 원래 좌표 비교",
+        "예상과 다르면 한 변수만 바꿔 재확인"
+      ],
+      "take": "E14 제출: 변환 전후·변경 범위·결함 보존. 가상/합성/실제 및 상태 구분."
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P14-S05",
+    "old_id": "P14-S05",
+    "new_id": "P14-S05",
+    "lab": "../lab_guides/P14_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P14-S06",
+    "evidence": "E14",
+    "sim_id": "SIM12",
+    "fields": [
+      "subtitle"
+    ],
+    "before": {
+      "subtitle": "결과 해석과 제출물 확인"
+    },
+    "after": {
+      "subtitle": "결과 해석·제출물 E14 확인 | SIM12는 교육용 개념 실험"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P14-S06",
+    "old_id": "P14-S06",
+    "new_id": "P14-S06",
+    "lab": "../lab_guides/P14_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P15-S03",
+    "evidence": "E15",
+    "sim_id": "SIM11",
+    "fields": [
+      "take",
+      "trace"
+    ],
+    "before": {
+      "take": "각 단계의 입력과 출력, 검증 조건을 구별한다.",
+      "trace": null
+    },
+    "after": {
+      "take": "train/val 개선과 별개로 test 행·그룹·라벨·해시를 고정해야 비교 결과가 의미 있다.",
+      "trace": [
+        "가상 행 비교",
+        "test 행/라벨/hash 하나라도 변경 → 비교 거부"
+      ]
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P15-S03",
+    "old_id": "P15-S03",
+    "new_id": "P15-S03",
+    "lab": "../lab_guides/P15_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P15-S04",
+    "evidence": "E15",
+    "sim_id": "SIM11",
+    "fields": [
+      "subtitle",
+      "take"
+    ],
+    "before": {
+      "subtitle": "기존 코드의 설명용 발췌 또는 자체 예시 (단독 실행용 아님)",
+      "take": "실제 실행은 기존 검증된 워크북의 안내를 따른다."
+    },
+    "after": {
+      "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+      "take": "test 전체 행을 고정해 비교 · 발췌/개념 예시: 단독 실행 아님"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P15-S04",
+    "old_id": "P15-S04",
+    "new_id": "P15-S04",
+    "lab": "../lab_guides/P15_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P15-S05",
+    "evidence": "E15",
+    "sim_id": "SIM11",
+    "fields": [
+      "deep",
+      "take"
+    ],
+    "before": {
+      "deep": [
+        "근접중복과 분포 변경 검토",
+        "새 holdout 준비 원칙"
+      ],
+      "take": "E15 제출. 가상·합성·실제 관측 및 실행 상태 구분."
+    },
+    "after": {
+      "deep": [
+        "SIM11: 그룹 교차 변화 관찰",
+        "CPU fixture: test 행 변경 거부 확인"
+      ],
+      "take": "E15 제출: 정상 통과·changed_test 거부. 가상/합성/실제 및 상태 구분."
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P15-S05",
+    "old_id": "P15-S05",
+    "new_id": "P15-S05",
+    "lab": "../lab_guides/P15_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P15-S06",
+    "evidence": "E15",
+    "sim_id": "SIM11",
+    "fields": [
+      "subtitle"
+    ],
+    "before": {
+      "subtitle": "결과 해석과 제출물 확인"
+    },
+    "after": {
+      "subtitle": "결과 해석·제출물 E15 확인 | SIM11는 교육용 개념 실험"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P15-S06",
+    "old_id": "P15-S06",
+    "new_id": "P15-S06",
+    "lab": "../lab_guides/P15_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P16-S03",
+    "evidence": "E16",
+    "sim_id": "SIM12",
+    "fields": [
+      "take",
+      "trace"
+    ],
+    "before": {
+      "take": "각 단계의 입력과 출력, 검증 조건을 구별한다.",
+      "trace": null
+    },
+    "after": {
+      "take": "M2를 비교할 때 M1 모델 조건을 고정하고 train/val 구성만 변화시키면 데이터 효과를 탐구할 수 있다.",
+      "trace": [
+        "계획 비교",
+        "M1(v0, LR .0003) → M2(v1, LR .0003); 실제 NOT_RUN"
+      ]
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P16-S03",
+    "old_id": "P16-S03",
+    "new_id": "P16-S03",
+    "lab": "../lab_guides/P16_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P16-S04",
+    "evidence": "E16",
+    "sim_id": "SIM12",
+    "fields": [
+      "subtitle",
+      "take"
+    ],
+    "before": {
+      "subtitle": "기존 코드의 설명용 발췌 또는 자체 예시 (단독 실행용 아님)",
+      "take": "실제 실행은 기존 검증된 워크북의 안내를 따른다."
+    },
+    "after": {
+      "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+      "take": "M1→M2는 데이터만 변경 · 발췌/개념 예시: 단독 실행 아님"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P16-S04",
+    "old_id": "P16-S04",
+    "new_id": "P16-S04",
+    "lab": "../lab_guides/P16_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P16-S05",
+    "evidence": "E16",
+    "sim_id": "SIM12",
+    "fields": [
+      "deep",
+      "take"
+    ],
+    "before": {
+      "deep": [
+        "반복 측정 및 신규 holdout",
+        "v1 분포 영향"
+      ],
+      "take": "E16 제출. 가상·합성·실제 관측 및 실행 상태 구분."
+    },
+    "after": {
+      "deep": [
+        "SIM12: 증강 전후 좌표 비교, 변경 목록 작성",
+        "예상과 다르면 한 변수만 바꿔 재확인"
+      ],
+      "take": "E16 제출: 변수 비교표·실행 NOT_RUN. 가상/합성/실제 및 상태 구분."
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P16-S05",
+    "old_id": "P16-S05",
+    "new_id": "P16-S05",
+    "lab": "../lab_guides/P16_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P16-S06",
+    "evidence": "E16",
+    "sim_id": "SIM12",
+    "fields": [
+      "subtitle"
+    ],
+    "before": {
+      "subtitle": "결과 해석과 제출물 확인"
+    },
+    "after": {
+      "subtitle": "결과 해석·제출물 E16 확인 | SIM12는 교육용 개념 실험"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P16-S06",
+    "old_id": "P16-S06",
+    "new_id": "P16-S06",
+    "lab": "../lab_guides/P16_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P17-S03",
+    "evidence": "E17",
+    "sim_id": "SIM13",
+    "fields": [
+      "take"
+    ],
+    "before": {
+      "take": "Precision/Recall/F1은 자동 판정 조건부. 분모가 0이면 N/A."
+    },
+    "after": {
+      "take": "NG positive: 자동 판정 조건부 지표와 전체 coverage 분리. 분모 0은 N/A."
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P17-S03",
+    "old_id": "P17-S03",
+    "new_id": "P17-S03",
+    "lab": "../lab_guides/P17_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P17-S04",
+    "evidence": "E17",
+    "sim_id": "SIM13",
+    "fields": [
+      "subtitle",
+      "side",
+      "take"
+    ],
+    "before": {
+      "subtitle": "P07 CPU 워크북의 가상 정답/판정쌍 및 P05 core.metrics",
+      "side": [
+        "각 튜플: (정답, 판정)",
+        "기존 워크북에서 metrics import",
+        "기대: 4/6, 0.5 (가상 fixture)"
+      ],
+      "take": "실제 제조 이미지 추론 지표가 아니다."
+    },
+    "after": {
+      "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+      "side": [
+        "순서: (정답, 예측)",
+        "NG positive; REVIEW/ERROR 별도",
+        "분모 0 → N/A, coverage 별도"
+      ],
+      "take": "자동 판정 분모와 전체 분모 분리 · 발췌/개념 예시: 단독 실행 아님"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P17-S04",
+    "old_id": "P17-S04",
+    "new_id": "P17-S04",
+    "lab": "../lab_guides/P17_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P17-S05",
+    "evidence": "E17",
+    "sim_id": "SIM13",
+    "fields": [
+      "deep",
+      "take"
+    ],
+    "before": {
+      "deep": [
+        "가상 판정쌍에서 REVIEW를 늘려 보기",
+        "coverage 저하와 조건부 지표 관계 설명"
+      ],
+      "take": "E17 혼동행렬·지표·전체/자동 판정 분모·해석 제출"
+    },
+    "after": {
+      "deep": [
+        "SIM13: 16 REVIEW 및 0 자동판정에서 N/A 확인",
+        "예상과 다르면 한 변수만 바꿔 재확인"
+      ],
+      "take": "E17 제출: 혼동행렬·coverage·N/A 처리. 가상/합성/실제 및 상태 구분."
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P17-S05",
+    "old_id": "P17-S05",
+    "new_id": "P17-S05",
+    "lab": "../lab_guides/P17_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P17-S06",
+    "evidence": "E17",
+    "sim_id": "SIM13",
+    "fields": [
+      "subtitle"
+    ],
+    "before": {
+      "subtitle": "실제 검사 성능은 모델·임계값·고정 test의 실행 증거가 필요하다."
+    },
+    "after": {
+      "subtitle": "결과 해석·제출물 E17 확인 | SIM13는 교육용 개념 실험"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P17-S06",
+    "old_id": "P17-S06",
+    "new_id": "P17-S06",
+    "lab": "../lab_guides/P17_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P18-S03",
+    "evidence": "E18",
+    "sim_id": "SIM14",
+    "fields": [
+      "take",
+      "trace"
+    ],
+    "before": {
+      "take": "각 단계의 입력과 출력, 검증 조건을 구별한다.",
+      "trace": null
+    },
+    "after": {
+      "take": "판정 정책은 score와 구간을 사용한다. score invalid면 ERROR 우선, REVIEW를 정상으로 바꾸면 위험을 숨긴다.",
+      "trace": [
+        "가상 미검",
+        "정답 NG / 판정 OK → FN → 가설 → 통제 재검증"
+      ]
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P18-S03",
+    "old_id": "P18-S03",
+    "new_id": "P18-S03",
+    "lab": "../lab_guides/P18_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P18-S04",
+    "evidence": "E18",
+    "sim_id": "SIM14",
+    "fields": [
+      "subtitle",
+      "take"
+    ],
+    "before": {
+      "subtitle": "기존 코드의 설명용 발췌 또는 자체 예시 (단독 실행용 아님)",
+      "take": "실제 실행은 기존 검증된 워크북의 안내를 따른다."
+    },
+    "after": {
+      "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+      "take": "FP/FN 관측과 원인 가설 분리 · 발췌/개념 예시: 단독 실행 아님"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P18-S04",
+    "old_id": "P18-S04",
+    "new_id": "P18-S04",
+    "lab": "../lab_guides/P18_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P18-S05",
+    "evidence": "E18",
+    "sim_id": "SIM14",
+    "fields": [
+      "deep",
+      "take"
+    ],
+    "before": {
+      "deep": [
+        "원인별 재현 조건",
+        "현장 분포 편차 확인"
+      ],
+      "take": "E18 제출. 가상·합성·실제 관측 및 실행 상태 구분."
+    },
+    "after": {
+      "deep": [
+        "SIM14: score 경계 및 invalid 변경 후 오류 유형 기록",
+        "예상과 다르면 한 변수만 바꿔 재확인"
+      ],
+      "take": "E18 제출: 사례·통제 변수·검증 계획. 가상/합성/실제 및 상태 구분."
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P18-S05",
+    "old_id": "P18-S05",
+    "new_id": "P18-S05",
+    "lab": "../lab_guides/P18_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P18-S06",
+    "evidence": "E18",
+    "sim_id": "SIM14",
+    "fields": [
+      "subtitle"
+    ],
+    "before": {
+      "subtitle": "결과 해석과 제출물 확인"
+    },
+    "after": {
+      "subtitle": "결과 해석·제출물 E18 확인 | SIM14는 교육용 개념 실험"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P18-S06",
+    "old_id": "P18-S06",
+    "new_id": "P18-S06",
+    "lab": "../lab_guides/P18_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P19-S03",
+    "evidence": "E19",
+    "sim_id": "SIM13",
+    "fields": [
+      "take",
+      "trace"
+    ],
+    "before": {
+      "take": "각 단계의 입력과 출력, 검증 조건을 구별한다.",
+      "trace": null
+    },
+    "after": {
+      "take": "동일 test와 frozen policy에서 비교해야 하며 평가 결과를 보고 임계값을 고치면 새 holdout이 필요하다.",
+      "trace": [
+        "기존 합성 관측",
+        "16개 중 자동 판정 0 → coverage 0/16; 조건부 지표 N/A"
+      ]
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P19-S03",
+    "old_id": "P19-S03",
+    "new_id": "P19-S03",
+    "lab": "../lab_guides/P19_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P19-S04",
+    "evidence": "E19",
+    "sim_id": "SIM13",
+    "fields": [
+      "subtitle",
+      "take"
+    ],
+    "before": {
+      "subtitle": "기존 코드의 설명용 발췌 또는 자체 예시 (단독 실행용 아님)",
+      "take": "실제 실행은 기존 검증된 워크북의 안내를 따른다."
+    },
+    "after": {
+      "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+      "take": "coverage 0이면 자동 지표 N/A · 발췌/개념 예시: 단독 실행 아님"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P19-S04",
+    "old_id": "P19-S04",
+    "new_id": "P19-S04",
+    "lab": "../lab_guides/P19_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P19-S05",
+    "evidence": "E19",
+    "sim_id": "SIM13",
+    "fields": [
+      "deep",
+      "take"
+    ],
+    "before": {
+      "deep": [
+        "REVIEW 비용 및 미검 비용",
+        "새로운 고정 holdout 설계"
+      ],
+      "take": "E19 제출. 가상·합성·실제 관측 및 실행 상태 구분."
+    },
+    "after": {
+      "deep": [
+        "SIM13: 같은 분모의 가상 두 판정표 비교",
+        "예상과 다르면 한 변수만 바꿔 재확인"
+      ],
+      "take": "E19 제출: 동일 test 조건·실행 PASS와 유효성 FAIL. 가상/합성/실제 및 상태 구분."
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P19-S05",
+    "old_id": "P19-S05",
+    "new_id": "P19-S05",
+    "lab": "../lab_guides/P19_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P19-S06",
+    "evidence": "E19",
+    "sim_id": "SIM13",
+    "fields": [
+      "subtitle"
+    ],
+    "before": {
+      "subtitle": "결과 해석과 제출물 확인"
+    },
+    "after": {
+      "subtitle": "결과 해석·제출물 E19 확인 | SIM13는 교육용 개념 실험"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P19-S06",
+    "old_id": "P19-S06",
+    "new_id": "P19-S06",
+    "lab": "../lab_guides/P19_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P20-S03",
+    "evidence": "E20",
+    "sim_id": "SIM15",
+    "fields": [
+      "take"
+    ],
+    "before": {
+      "take": "각 단계의 입력과 출력, 검증 조건을 구별한다."
+    },
+    "after": {
+      "take": "IoU는 두 박스의 교집합/합집합. NMS 중복 억제 후 수량 규칙 적용. 실제 YOLO NOT_RUN."
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P20-S03",
+    "old_id": "P20-S03",
+    "new_id": "P20-S03",
+    "lab": "../lab_guides/P20_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P20-S04",
+    "evidence": "E20",
+    "sim_id": "SIM15",
+    "fields": [
+      "subtitle",
+      "side",
+      "take"
+    ],
+    "before": {
+      "subtitle": "기존 코드의 설명용 발췌 또는 자체 예시 (단독 실행용 아님)",
+      "side": [
+        "CPU fixture detections 사용",
+        "정상/누락/중복 비교",
+        "YOLO 추론 아님"
+      ],
+      "take": "실제 실행은 기존 검증된 워크북의 안내를 따른다."
+    },
+    "after": {
+      "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+      "side": [
+        "bbox_rule: 기존 CPU fixture",
+        "클래스 수량 규칙, 실제 YOLO 아님",
+        "누락·중복 NG / 잘못된 bbox ERROR"
+      ],
+      "take": "탐지와 수량 규칙은 별개 · 발췌/개념 예시: 단독 실행 아님"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P20-S04",
+    "old_id": "P20-S04",
+    "new_id": "P20-S04",
+    "lab": "../lab_guides/P20_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P20-S05",
+    "evidence": "E20",
+    "sim_id": "SIM15",
+    "fields": [
+      "deep",
+      "take"
+    ],
+    "before": {
+      "deep": [
+        "NMS는 겹침 후보를 억제하는 방법",
+        "실제 중복 제거 정책 한계"
+      ],
+      "take": "E20 제출. 가상·합성·실제 관측 및 실행 상태 구분."
+    },
+    "after": {
+      "deep": [
+        "SIM15: dx 0→10, SIM16 threshold 비교",
+        "예상과 다르면 한 변수만 바꿔 재확인"
+      ],
+      "take": "E20 제출: 정상·누락·중복·오류 결과. 가상/합성/실제 및 상태 구분."
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P20-S05",
+    "old_id": "P20-S05",
+    "new_id": "P20-S05",
+    "lab": "../lab_guides/P20_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P20-S06",
+    "evidence": "E20",
+    "sim_id": "SIM15",
+    "fields": [
+      "subtitle"
+    ],
+    "before": {
+      "subtitle": "결과 해석과 제출물 확인"
+    },
+    "after": {
+      "subtitle": "결과 해석·제출물 E20 확인 | SIM15는 교육용 개념 실험"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P20-S06",
+    "old_id": "P20-S06",
+    "new_id": "P20-S06",
+    "lab": "../lab_guides/P20_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P21-S03",
+    "evidence": "E21",
+    "sim_id": "SIM17",
+    "fields": [
+      "take"
+    ],
+    "before": {
+      "take": "각 단계의 입력과 출력, 검증 조건을 구별한다."
+    },
+    "after": {
+      "take": "유효하지 않은 입력·점수는 ERROR 우선. lo < hi 정책; 유효 점수만 구간 판정."
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P21-S03",
+    "old_id": "P21-S03",
+    "new_id": "P21-S03",
+    "lab": "../lab_guides/P21_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P21-S04",
+    "evidence": "E21",
+    "sim_id": "SIM17",
+    "fields": [
+      "subtitle",
+      "take"
+    ],
+    "before": {
+      "subtitle": "기존 코드의 설명용 발췌 또는 자체 예시 (단독 실행용 아님)",
+      "take": "실제 실행은 기존 검증된 워크북의 안내를 따른다."
+    },
+    "after": {
+      "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+      "take": "유효하지 않은 입력은 ERROR 우선 · 발췌/개념 예시: 단독 실행 아님"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P21-S04",
+    "old_id": "P21-S04",
+    "new_id": "P21-S04",
+    "lab": "../lab_guides/P21_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P21-S05",
+    "evidence": "E21",
+    "sim_id": "SIM17",
+    "fields": [
+      "deep",
+      "take"
+    ],
+    "before": {
+      "deep": [
+        "NaN·범위 밖 점수",
+        "임계값 경계의 회귀 테스트"
+      ],
+      "take": "E21 제출. 가상·합성·실제 관측 및 실행 상태 구분."
+    },
+    "after": {
+      "deep": [
+        "SIM17: valid 1→0, score .2에서도 ERROR 확인",
+        "예상과 다르면 한 변수만 바꿔 재확인"
+      ],
+      "take": "E21 제출: 경계·missing/corrupt·mock 결과. 가상/합성/실제 및 상태 구분."
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P21-S05",
+    "old_id": "P21-S05",
+    "new_id": "P21-S05",
+    "lab": "../lab_guides/P21_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P21-S06",
+    "evidence": "E21",
+    "sim_id": "SIM17",
+    "fields": [
+      "subtitle"
+    ],
+    "before": {
+      "subtitle": "결과 해석과 제출물 확인"
+    },
+    "after": {
+      "subtitle": "결과 해석·제출물 E21 확인 | SIM17는 교육용 개념 실험"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P21-S06",
+    "old_id": "P21-S06",
+    "new_id": "P21-S06",
+    "lab": "../lab_guides/P21_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P22-S03",
+    "evidence": "E22",
+    "sim_id": "SIM17",
+    "fields": [
+      "take",
+      "trace"
+    ],
+    "before": {
+      "take": "각 단계의 입력과 출력, 검증 조건을 구별한다.",
+      "trace": null
+    },
+    "after": {
+      "take": "파일 검사와 카메라는 입력원이 다르지만 색상 및 모델 계약은 일치해야 한다. FPS는 capture→display 범위를 정의해야 한다.",
+      "trace": [
+        "가상 시간 환산",
+        "한 프레임 100 ms → 10 FPS (직렬 처리 가정; 실측 아님)"
+      ]
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P22-S03",
+    "old_id": "P22-S03",
+    "new_id": "P22-S03",
+    "lab": "../lab_guides/P22_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P22-S04",
+    "evidence": "E22",
+    "sim_id": "SIM17",
+    "fields": [
+      "subtitle",
+      "code",
+      "side",
+      "take"
+    ],
+    "before": {
+      "subtitle": "기존 코드의 설명용 발췌 또는 자체 예시 (단독 실행용 아님)",
+      "code": "# windows_webcam.py 발췌, 실행 제외\nok, frame = cap.read()\nimg = Image.fromarray(\n    cv2.cvtColor(frame, cv2.COLOR_BGR2RGB))",
+      "side": [
+        "취득 실패는 ERROR",
+        "RGB 전환",
+        "화면 출력은 별도"
+      ],
+      "take": "실제 실행은 기존 검증된 워크북의 안내를 따른다."
+    },
+    "after": {
+      "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+      "code": "# 설계 예시: Windows 실측 제외\nok, frame = cap.read()\nif not ok or frame is None:\n    status = 'ERROR'\nelse:\n    img = Image.fromarray(cv2.cvtColor(\n        frame, cv2.COLOR_BGR2RGB))",
+      "side": [
+        "프레임 취득 실패를 먼저 확인",
+        "BGR → RGB 후 공통 검사",
+        "종료·카메라 release는 원본 코드 참조"
+      ],
+      "take": "capture→display를 포함해 측정 · 발췌/개념 예시: 단독 실행 아님"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P22-S04",
+    "old_id": "P22-S04",
+    "new_id": "P22-S04",
+    "lab": "../lab_guides/P22_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P22-S05",
+    "evidence": "E22",
+    "sim_id": "SIM17",
+    "fields": [
+      "deep",
+      "take"
+    ],
+    "before": {
+      "deep": [
+        "640×480 FPS 측정 계획",
+        "실패 프레임·지연 로그 설계"
+      ],
+      "take": "E22 제출. 가상·합성·실제 관측 및 실행 상태 구분."
+    },
+    "after": {
+      "deep": [
+        "SIM17: valid=0에서 ERROR 확인",
+        "CPU fixture: 누락·손상 파일 점검"
+      ],
+      "take": "E22 제출: 파일 결과·측정 범위·Windows NOT_RUN. 가상/합성/실제 및 상태 구분."
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P22-S05",
+    "old_id": "P22-S05",
+    "new_id": "P22-S05",
+    "lab": "../lab_guides/P22_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P22-S06",
+    "evidence": "E22",
+    "sim_id": "SIM17",
+    "fields": [
+      "subtitle"
+    ],
+    "before": {
+      "subtitle": "결과 해석과 제출물 확인"
+    },
+    "after": {
+      "subtitle": "결과 해석·제출물 E22 확인 | SIM17는 교육용 개념 실험"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P22-S06",
+    "old_id": "P22-S06",
+    "new_id": "P22-S06",
+    "lab": "../lab_guides/P22_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P23-S03",
+    "evidence": "E23",
+    "sim_id": "SIM18",
+    "fields": [
+      "items",
+      "take",
+      "trace"
+    ],
+    "before": {
+      "items": [
+        [
+          "관측",
+          "오류·coverage"
+        ],
+        [
+          "가설",
+          "변경 인자"
+        ],
+        [
+          "실험",
+          "train/val 개선"
+        ],
+        [
+          "검증",
+          "새 holdout 필요"
+        ]
+      ],
+      "take": "각 단계의 입력과 출력, 검증 조건을 구별한다.",
+      "trace": null
+    },
+    "after": {
+      "items": [
+        [
+          "관측",
+          "오류·coverage"
+        ],
+        [
+          "가설",
+          "변경 인자"
+        ],
+        [
+          "실험",
+          "train/val 개선"
+        ],
+        [
+          "검증",
+          "test 활용 시 새 holdout"
+        ]
+      ],
+      "take": "관측→가설→통제 변수→재실행→결론 순서로 작성하고 기존 실패 증거를 삭제하지 않는다.",
+      "trace": [
+        "기록의 연결",
+        "관측 FAIL → 원인 가설 → 단일 변경 → 새 검증 계획"
+      ]
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P23-S03",
+    "old_id": "P23-S03",
+    "new_id": "P23-S03",
+    "lab": "../lab_guides/P23_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P23-S04",
+    "evidence": "E23",
+    "sim_id": "SIM18",
+    "fields": [
+      "subtitle",
+      "take"
+    ],
+    "before": {
+      "subtitle": "기존 코드의 설명용 발췌 또는 자체 예시 (단독 실행용 아님)",
+      "take": "실제 실행은 기존 검증된 워크북의 안내를 따른다."
+    },
+    "after": {
+      "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+      "take": "관측 기록을 보존하고 가설을 분리 · 발췌/개념 예시: 단독 실행 아님"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P23-S04",
+    "old_id": "P23-S04",
+    "new_id": "P23-S04",
+    "lab": "../lab_guides/P23_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P23-S05",
+    "evidence": "E23",
+    "sim_id": "SIM18",
+    "fields": [
+      "deep",
+      "take"
+    ],
+    "before": {
+      "deep": [
+        "회귀 테스트 선택",
+        "비용·위험 기준으로 개선 순서 결정"
+      ],
+      "take": "E23 제출. 가상·합성·실제 관측 및 실행 상태 구분."
+    },
+    "after": {
+      "deep": [
+        "SIM18: shift 변화 전후 가상 점수 비교",
+        "관측·가설·검증 계획을 구분해 작성"
+      ],
+      "take": "E23 제출: 출처·분모·변경 변수·다음 검증. 가상/합성/실제 및 상태 구분."
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P23-S05",
+    "old_id": "P23-S05",
+    "new_id": "P23-S05",
+    "lab": "../lab_guides/P23_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P23-S06",
+    "evidence": "E23",
+    "sim_id": "SIM18",
+    "fields": [
+      "subtitle"
+    ],
+    "before": {
+      "subtitle": "결과 해석과 제출물 확인"
+    },
+    "after": {
+      "subtitle": "결과 해석·제출물 E23 확인 | SIM18는 교육용 개념 실험"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P23-S06",
+    "old_id": "P23-S06",
+    "new_id": "P23-S06",
+    "lab": "../lab_guides/P23_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P24-S03",
+    "evidence": "E24",
+    "sim_id": "SIM17",
+    "fields": [
+      "take",
+      "trace"
+    ],
+    "before": {
+      "take": "각 단계의 입력과 출력, 검증 조건을 구별한다.",
+      "trace": null
+    },
+    "after": {
+      "take": "팀 산출물·시연과 개인의 의사결정 이유를 별도로 평가해야 참여와 이해를 확인할 수 있다.",
+      "trace": [
+        "형성평가 기록",
+        "팀 E24 증거 + 각 개인의 설명 → 피드백; W02 HOLD"
+      ]
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P24-S03",
+    "old_id": "P24-S03",
+    "new_id": "P24-S03",
+    "lab": "../lab_guides/P24_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P24-S04",
+    "evidence": "E24",
+    "sim_id": "SIM17",
+    "fields": [
+      "subtitle",
+      "take"
+    ],
+    "before": {
+      "subtitle": "기존 코드의 설명용 발췌 또는 자체 예시 (단독 실행용 아님)",
+      "take": "실제 실행은 기존 검증된 워크북의 안내를 따른다."
+    },
+    "after": {
+      "subtitle": "코드 읽기: 입력 → 처리 → 관측 (기존 실습 가이드와 대조)",
+      "take": "팀 결과와 개인 설명은 별도 · 발췌/개념 예시: 단독 실행 아님"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P24-S04",
+    "old_id": "P24-S04",
+    "new_id": "P24-S04",
+    "lab": "../lab_guides/P24_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P24-S05",
+    "evidence": "E24",
+    "sim_id": "SIM17",
+    "fields": [
+      "deep",
+      "take"
+    ],
+    "before": {
+      "deep": [
+        "새 검사 대상 적용 조건",
+        "추가 검증 항목 제안"
+      ],
+      "take": "E24 제출. 가상·합성·실제 관측 및 실행 상태 구분."
+    },
+    "after": {
+      "deep": [
+        "SIM17: valid 및 score 변화로 상태 확인",
+        "팀원마다 정책·오류 사례 하나 설명"
+      ],
+      "take": "E24 제출: 팀 증거·개인 설명·공식 W02 HOLD. 가상/합성/실제 및 상태 구분."
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P24-S05",
+    "old_id": "P24-S05",
+    "new_id": "P24-S05",
+    "lab": "../lab_guides/P24_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  },
+  {
+    "slide_id": "P24-S06",
+    "evidence": "E24",
+    "sim_id": "SIM17",
+    "fields": [
+      "subtitle"
+    ],
+    "before": {
+      "subtitle": "결과 해석과 제출물 확인"
+    },
+    "after": {
+      "subtitle": "결과 해석·제출물 E24 확인 | SIM17는 교육용 개념 실험"
+    },
+    "status": "APPLIED_SOURCE",
+    "render_status": "PASS",
+    "source_blob_sha": "f91d3dc6e48fbaf71e9e3ec52d14698426d4fcff",
+    "issue_id": "Q-P24-S06",
+    "old_id": "P24-S06",
+    "new_id": "P24-S06",
+    "lab": "../lab_guides/P24_LAB_KO.md",
+    "visual_review": "contact_sheet; full-size sampled",
+    "acceptance": "HOLD"
+  }
+]

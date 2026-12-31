@@ -1,0 +1,125 @@
+{
+  "run_id": "R04-F-CPU_FIXTURE-20261231-01",
+  "stage": "F",
+  "period": [
+    "P02",
+    "P13",
+    "P17",
+    "P20",
+    "P21",
+    "P22"
+  ],
+  "evidence_id": [
+    "E02",
+    "E13",
+    "E17",
+    "E20",
+    "E21",
+    "E22"
+  ],
+  "source_commit": "f7ea7c74f1e7dd76a952c86f226e443418e404dc",
+  "source_blob_sha": [
+    {
+      "path": "p05_lab/core.py",
+      "sha": "f761dac9303b757dd145f4f31241affa8ef461ee",
+      "error": false
+    },
+    {
+      "path": "p05_lab/train.py",
+      "sha": "824ead97d417aadca3fdd7542f11a8ba1bfcfa6a",
+      "error": false
+    },
+    {
+      "path": "p05_lab/test_core.py",
+      "sha": "6d41e790f9fcf2425afa838bddd8dcce7bf1b303",
+      "error": false
+    },
+    {
+      "path": "p07_lab/cpu_workshop.py",
+      "sha": "c9514c7c3f07e80b34833d515f524a5429357291",
+      "error": false
+    },
+    {
+      "path": "p05_lab/student/synthetic_colab.ipynb",
+      "sha": "1894539b8bacd0cb9dfafa3e225b4a67bc2091e1",
+      "error": false
+    }
+  ],
+  "scope": "SYNTHETIC_FIXTURES_AND_MOCK_SCORES_ONLY",
+  "date_kst": "2026-12-31",
+  "environment": {
+    "platform": "Linux",
+    "python": "3.12.16",
+    "pillow": "13.0.0"
+  },
+  "command": "python p07_lab/cpu_workshop.py",
+  "data_provenance": "P07 own generated fixture, no external assets",
+  "seed": null,
+  "expected_result": "two independent process outputs equal; group leak rejected, missing/corrupt ERROR",
+  "observed_result": {
+    "scope": "SYNTHETIC_FIXTURES_AND_MOCK_SCORES_ONLY",
+    "manifest_rows": 6,
+    "group_leak": "REJECTED",
+    "fixed_test": "PASS",
+    "changed_test": "REJECTED",
+    "image": [
+      "RGB",
+      [
+        32,
+        24
+      ],
+      [
+        224,
+        224
+      ]
+    ],
+    "boundaries": [
+      "OK",
+      "REVIEW",
+      "NG",
+      "ERROR"
+    ],
+    "metrics": {
+      "TP": 1,
+      "TN": 1,
+      "FP": 1,
+      "FN": 1,
+      "review": 1,
+      "error": 1,
+      "coverage": 0.6666666666666666,
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1": 0.5,
+      "miss_rate": 0.5,
+      "false_alarm_rate": 0.5
+    },
+    "bbox": [
+      "OK",
+      "NG",
+      "NG"
+    ],
+    "file": [
+      "OK",
+      "REVIEW",
+      "NG",
+      "ERROR",
+      "ERROR"
+    ]
+  },
+  "seconds": [
+    0.16484547000004568,
+    0.13170966000006956
+  ],
+  "measurement_scope": "Linux CPU subprocess wall time incl launch; not lesson or training time",
+  "execution_status": "PASS",
+  "reproducibility_status": "PASS",
+  "effectiveness_status": "NOT_RUN",
+  "rights_status": "own synthetic fixture",
+  "reviewer": "author self-review",
+  "limitations": "mock scores; not Colab, manufacturer performance or time rehearsal",
+  "public_candidate": true,
+  "output_sha256": {
+    "run_1.json": "ab661330a4e76e12bceff3d9406ea1de845d641ecfdf4f3d92911ffa8f4a780c",
+    "run_2.json": "ab661330a4e76e12bceff3d9406ea1de845d641ecfdf4f3d92911ffa8f4a780c"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "files": [
+    {
+      "file": "P08_R04_R02_24_PERIODS_KO.pptx",
+      "sha256": "bad211220b4ac84476edc564fae9944bf0a88c4b3a6893bde189cab52fd64c27",
+      "slides": 145,
+      "reopen": "PASS",
+      "geometry_findings": 0,
+      "package_findings": 0
+    },
+    {
+      "file": "P08_R04_R02_DAY1_KO.pptx",
+      "sha256": "d508c135bfd8a97abad7595e13fb6c281f1eadadff11b2fa1745e3b9c2febe4c",
+      "slides": 49,
+      "reopen": "PASS",
+      "geometry_findings": 0,
+      "package_findings": 0
+    },
+    {
+      "file": "P08_R04_R02_DAY2_KO.pptx",
+      "sha256": "ab29314ceb384658b1d6bedbaaa03c6c19e7757071a47b6fdc9d2c36a80fcebb",
+      "slides": 49,
+      "reopen": "PASS",
+      "geometry_findings": 0,
+      "package_findings": 0
+    },
+    {
+      "file": "P08_R04_R02_DAY3_KO.pptx",
+      "sha256": "bfef80a020a73dfda54421f287639a743109a46dc2be12bd659edac576b05431",
+      "slides": 49,
+      "reopen": "PASS",
+      "geometry_findings": 0,
+      "package_findings": 0
+    }
+  ],
+  "render_count": 292,
+  "render_dimensions": "1280×720 16:9",
+  "text_match": 144,
+  "pixel_match": 144,
+  "all_contact_sheet_review": "PASS 145/145 integrated thumbnails",
+  "pilot_full_size_review": "PASS 8 sampled mechanism/code slides",
+  "full_size_all": "NOT_RUN",
+  "native_powerpoint": "NOT_RUN",
+  "scope": "artifact-tool render / python-pptx reopen; not actual PowerPoint",
+  "acceptance": "HOLD"
+}

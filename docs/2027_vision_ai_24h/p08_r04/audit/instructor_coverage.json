@@ -1,0 +1,338 @@
+[
+  {
+    "period": "P01",
+    "coverage_flags": [
+      "R03 pedagogy",
+      "mechanism",
+      "code",
+      "prompt",
+      "limits",
+      "fallback"
+    ],
+    "evidence_ref": "E01",
+    "rights_status": "own teaching text; source private",
+    "review_status": "draft content; independent review NOT_RUN"
+  },
+  {
+    "period": "P02",
+    "coverage_flags": [
+      "R03 pedagogy",
+      "mechanism",
+      "code",
+      "prompt",
+      "limits",
+      "fallback"
+    ],
+    "evidence_ref": "E02",
+    "rights_status": "own teaching text; source private",
+    "review_status": "draft content; independent review NOT_RUN"
+  },
+  {
+    "period": "P03",
+    "coverage_flags": [
+      "R03 pedagogy",
+      "mechanism",
+      "code",
+      "prompt",
+      "limits",
+      "fallback"
+    ],
+    "evidence_ref": "E03",
+    "rights_status": "own teaching text; source private",
+    "review_status": "draft content; independent review NOT_RUN"
+  },
+  {
+    "period": "P04",
+    "coverage_flags": [
+      "R03 pedagogy",
+      "mechanism",
+      "code",
+      "prompt",
+      "limits",
+      "fallback"
+    ],
+    "evidence_ref": "E04",
+    "rights_status": "own teaching text; source private",
+    "review_status": "draft content; independent review NOT_RUN"
+  },
+  {
+    "period": "P05",
+    "coverage_flags": [
+      "R03 pedagogy",
+      "mechanism",
+      "code",
+      "prompt",
+      "limits",
+      "fallback"
+    ],
+    "evidence_ref": "E05",
+    "rights_status": "own teaching text; source private",
+    "review_status": "draft content; independent review NOT_RUN"
+  },
+  {
+    "period": "P06",
+    "coverage_flags": [
+      "R03 pedagogy",
+      "mechanism",
+      "code",
+      "prompt",
+      "limits",
+      "fallback"
+    ],
+    "evidence_ref": "E06",
+    "rights_status": "own teaching text; source private",
+    "review_status": "draft content; independent review NOT_RUN"
+  },
+  {
+    "period": "P07",
+    "coverage_flags": [
+      "R03 pedagogy",
+      "mechanism",
+      "code",
+      "prompt",
+      "limits",
+      "fallback"
+    ],
+    "evidence_ref": "E07",
+    "rights_status": "own teaching text; source private",
+    "review_status": "draft content; independent review NOT_RUN"
+  },
+  {
+    "period": "P08",
+    "coverage_flags": [
+      "R03 pedagogy",
+      "mechanism",
+      "code",
+      "prompt",
+      "limits",
+      "fallback"
+    ],
+    "evidence_ref": "E08",
+    "rights_status": "own teaching text; source private",
+    "review_status": "draft content; independent review NOT_RUN"
+  },
+  {
+    "period": "P09",
+    "coverage_flags": [
+      "R03 pedagogy",
+      "mechanism",
+      "code",
+      "prompt",
+      "limits",
+      "fallback"
+    ],
+    "evidence_ref": "E09",
+    "rights_status": "own teaching text; source private",
+    "review_status": "draft content; independent review NOT_RUN"
+  },
+  {
+    "period": "P10",
+    "coverage_flags": [
+      "R03 pedagogy",
+      "mechanism",
+      "code",
+      "prompt",
+      "limits",
+      "fallback"
+    ],
+    "evidence_ref": "E10",
+    "rights_status": "own teaching text; source private",
+    "review_status": "draft content; independent review NOT_RUN"
+  },
+  {
+    "period": "P11",
+    "coverage_flags": [
+      "R03 pedagogy",
+      "mechanism",
+      "code",
+      "prompt",
+      "limits",
+      "fallback"
+    ],
+    "evidence_ref": "E11",
+    "rights_status": "own teaching text; source private",
+    "review_status": "draft content; independent review NOT_RUN"
+  },
+  {
+    "period": "P12",
+    "coverage_flags": [
+      "R03 pedagogy",
+      "mechanism",
+      "code",
+      "prompt",
+      "limits",
+      "fallback"
+    ],
+    "evidence_ref": "E12",
+    "rights_status": "own teaching text; source private",
+    "review_status": "draft content; independent review NOT_RUN"
+  },
+  {
+    "period": "P13",
+    "coverage_flags": [
+      "R03 pedagogy",
+      "mechanism",
+      "code",
+      "prompt",
+      "limits",
+      "fallback"
+    ],
+    "evidence_ref": "E13",
+    "rights_status": "own teaching text; source private",
+    "review_status": "draft content; independent review NOT_RUN"
+  },
+  {
+    "period": "P14",
+    "coverage_flags": [
+      "R03 pedagogy",
+      "mechanism",
+      "code",
+      "prompt",
+      "limits",
+      "fallback"
+    ],
+    "evidence_ref": "E14",
+    "rights_status": "own teaching text; source private",
+    "review_status": "draft content; independent review NOT_RUN"
+  },
+  {
+    "period": "P15",
+    "coverage_flags": [
+      "R03 pedagogy",
+      "mechanism",
+      "code",
+      "prompt",
+      "limits",
+      "fallback"
+    ],
+    "evidence_ref": "E15",
+    "rights_status": "own teaching text; source private",
+    "review_status": "draft content; independent review NOT_RUN"
+  },
+  {
+    "period": "P16",
+    "coverage_flags": [
+      "R03 pedagogy",
+      "mechanism",
+      "code",
+      "prompt",
+      "limits",
+      "fallback"
+    ],
+    "evidence_ref": "E16",
+    "rights_status": "own teaching text; source private",
+    "review_status": "draft content; independent review NOT_RUN"
+  },
+  {
+    "period": "P17",
+    "coverage_flags": [
+      "R03 pedagogy",
+      "mechanism",
+      "code",
+      "prompt",
+      "limits",
+      "fallback"
+    ],
+    "evidence_ref": "E17",
+    "rights_status": "own teaching text; source private",
+    "review_status": "draft content; independent review NOT_RUN"
+  },
+  {
+    "period": "P18",
+    "coverage_flags": [
+      "R03 pedagogy",
+      "mechanism",
+      "code",
+      "prompt",
+      "limits",
+      "fallback"
+    ],
+    "evidence_ref": "E18",
+    "rights_status": "own teaching text; source private",
+    "review_status": "draft content; independent review NOT_RUN"
+  },
+  {
+    "period": "P19",
+    "coverage_flags": [
+      "R03 pedagogy",
+      "mechanism",
+      "code",
+      "prompt",
+      "limits",
+      "fallback"
+    ],
+    "evidence_ref": "E19",
+    "rights_status": "own teaching text; source private",
+    "review_status": "draft content; independent review NOT_RUN"
+  },
+  {
+    "period": "P20",
+    "coverage_flags": [
+      "R03 pedagogy",
+      "mechanism",
+      "code",
+      "prompt",
+      "limits",
+      "fallback"
+    ],
+    "evidence_ref": "E20",
+    "rights_status": "own teaching text; source private",
+    "review_status": "draft content; independent review NOT_RUN"
+  },
+  {
+    "period": "P21",
+    "coverage_flags": [
+      "R03 pedagogy",
+      "mechanism",
+      "code",
+      "prompt",
+      "limits",
+      "fallback"
+    ],
+    "evidence_ref": "E21",
+    "rights_status": "own teaching text; source private",
+    "review_status": "draft content; independent review NOT_RUN"
+  },
+  {
+    "period": "P22",
+    "coverage_flags": [
+      "R03 pedagogy",
+      "mechanism",
+      "code",
+      "prompt",
+      "limits",
+      "fallback"
+    ],
+    "evidence_ref": "E22",
+    "rights_status": "own teaching text; source private",
+    "review_status": "draft content; independent review NOT_RUN"
+  },
+  {
+    "period": "P23",
+    "coverage_flags": [
+      "R03 pedagogy",
+      "mechanism",
+      "code",
+      "prompt",
+      "limits",
+      "fallback"
+    ],
+    "evidence_ref": "E23",
+    "rights_status": "own teaching text; source private",
+    "review_status": "draft content; independent review NOT_RUN"
+  },
+  {
+    "period": "P24",
+    "coverage_flags": [
+      "R03 pedagogy",
+      "mechanism",
+      "code",
+      "prompt",
+      "limits",
+      "fallback"
+    ],
+    "evidence_ref": "E24",
+    "rights_status": "own teaching text; source private",
+    "review_status": "draft content; independent review NOT_RUN"
+  }
+]

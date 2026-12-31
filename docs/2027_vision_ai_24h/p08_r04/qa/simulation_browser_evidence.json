@@ -1,0 +1,125 @@
+{
+  "browser": "151.0.7922.34",
+  "scope": "Linux Chromium offline, not Colab/Windows",
+  "tests": [
+    {
+      "id": "SIM01",
+      "model": "PASS",
+      "browser": "PASS",
+      "scope": "one literal calculation; input/run/reset/export"
+    },
+    {
+      "id": "SIM02",
+      "model": "PASS",
+      "browser": "PASS",
+      "scope": "one literal calculation; input/run/reset/export"
+    },
+    {
+      "id": "SIM03",
+      "model": "PASS",
+      "browser": "PASS",
+      "scope": "one literal calculation; input/run/reset/export"
+    },
+    {
+      "id": "SIM04",
+      "model": "PASS",
+      "browser": "PASS",
+      "scope": "one literal calculation; input/run/reset/export"
+    },
+    {
+      "id": "SIM05",
+      "model": "PASS",
+      "browser": "PASS",
+      "scope": "one literal calculation; input/run/reset/export"
+    },
+    {
+      "id": "SIM06",
+      "model": "PASS",
+      "browser": "PASS",
+      "scope": "one literal calculation; input/run/reset/export"
+    },
+    {
+      "id": "SIM07",
+      "model": "PASS",
+      "browser": "PASS",
+      "scope": "one literal calculation; input/run/reset/export"
+    },
+    {
+      "id": "SIM08",
+      "model": "PASS",
+      "browser": "PASS",
+      "scope": "one literal calculation; input/run/reset/export"
+    },
+    {
+      "id": "SIM09",
+      "model": "PASS",
+      "browser": "PASS",
+      "scope": "one literal calculation; input/run/reset/export"
+    },
+    {
+      "id": "SIM10",
+      "model": "PASS",
+      "browser": "PASS",
+      "scope": "one literal calculation; input/run/reset/export"
+    },
+    {
+      "id": "SIM11",
+      "model": "PASS",
+      "browser": "PASS",
+      "scope": "one literal calculation; input/run/reset/export"
+    },
+    {
+      "id": "SIM12",
+      "model": "PASS",
+      "browser": "PASS",
+      "scope": "one literal calculation; input/run/reset/export"
+    },
+    {
+      "id": "SIM13",
+      "model": "PASS",
+      "browser": "PASS",
+      "scope": "one literal calculation; input/run/reset/export"
+    },
+    {
+      "id": "SIM14",
+      "model": "PASS",
+      "browser": "PASS",
+      "scope": "one literal calculation; input/run/reset/export"
+    },
+    {
+      "id": "SIM15",
+      "model": "PASS",
+      "browser": "PASS",
+      "scope": "one literal calculation; input/run/reset/export"
+    },
+    {
+      "id": "SIM16",
+      "model": "PASS",
+      "browser": "PASS",
+      "scope": "one literal calculation; input/run/reset/export"
+    },
+    {
+      "id": "SIM17",
+      "model": "PASS",
+      "browser": "PASS",
+      "scope": "one literal calculation; input/run/reset/export"
+    },
+    {
+      "id": "SIM18",
+      "model": "PASS",
+      "browser": "PASS",
+      "scope": "one literal calculation; input/run/reset/export"
+    }
+  ],
+  "external_requests": [],
+  "pageerrors": [],
+  "keyboard_accessibility": "NOT_RUN",
+  "full_size_human_review": "NOT_RUN",
+  "run_id": 52862952378,
+  "job_id": 163648839388,
+  "source_commit": "202c650599819ccc31d3463b0de8875a1fcd0643",
+  "artifact_id": 18287121959,
+  "artifact_sha256": "b7214917894d86b9d0392584c1bfa8ab31f59e8592535c580d1a0e66f6b9f2d9",
+  "artifact_url": "https://github.com/silverbjin/vision_AI/actions/runs/52862952378/artifacts/18287121959",
+  "source": "verified actual GitHub Actions job log"
+}

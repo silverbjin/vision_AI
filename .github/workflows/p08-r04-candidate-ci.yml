@@ -1,0 +1,54 @@
+name: P08-R04 candidate structure and model tests
+on:
+  pull_request:
+    paths:
+      - 'docs/2027_vision_ai_24h/p08_r04/**'
+      - '.github/workflows/p08-r04-candidate-ci.yml'
+  push:
+    branches: ['docs/p08-r04-education-quality-r01']
+permissions:
+  contents: read
+jobs:
+  candidate:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: docs/2027_vision_ai_24h/p08_r04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify candidate source contracts
+        run: |
+          python3 -m unittest discover -s qa -p 'test_*.py'
+          node qa/test_simulation_model.mjs
+          python3 r02/qa/test_examples.py
+          node r02/qa/test_simulation_regression.mjs
+          python3 r02/qa/validate_candidate.py
+          python3 qa/validate_r04.py --stage I
+          if python3 qa/validate_r04.py --stage I --strict-release; then
+            echo "Unexpected release authorization while mandatory gates are incomplete"
+            exit 1
+          fi
+  offline-browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: docs/2027_vision_ai_24h/p08_r04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install browser test runtime
+        run: |
+          python3 -m pip install playwright==1.62.0
+          python3 -m playwright install --with-deps chromium
+      - name: Offline browser interaction and calculation
+        run: python3 qa/test_simulations.py
+      - name: R02 offline browser interaction
+        run: python3 r02/qa/test_r02_browser.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r04-browser-evidence
+          path: |
+            docs/2027_vision_ai_24h/p08_r04/qa/simulation_browser_qa.json
+            docs/2027_vision_ai_24h/p08_r04/r02/qa/R02_P03_BROWSER_EVIDENCE.json
+          if-no-files-found: warn

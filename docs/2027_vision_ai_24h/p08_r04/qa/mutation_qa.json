@@ -1,0 +1,90 @@
+{
+  "scope": "11 conceptual fixtures, 1 real PIL decode with mock score; not Torch",
+  "results": [
+    {
+      "id": "M01",
+      "baseline_status": "PASS",
+      "mutant_contract_status": "FAIL_EXPECTED",
+      "restore_status": "PASS",
+      "scope": "conceptual fixture, not actual model"
+    },
+    {
+      "id": "M02",
+      "baseline_status": "PASS",
+      "mutant_contract_status": "FAIL_EXPECTED",
+      "restore_status": "PASS",
+      "scope": "conceptual fixture, not actual model"
+    },
+    {
+      "id": "M03",
+      "baseline_status": "PASS",
+      "mutant_contract_status": "FAIL_EXPECTED",
+      "restore_status": "PASS",
+      "scope": "conceptual fixture, not actual model"
+    },
+    {
+      "id": "M04",
+      "baseline_status": "PASS",
+      "mutant_contract_status": "FAIL_EXPECTED",
+      "restore_status": "PASS",
+      "scope": "conceptual fixture, not actual model"
+    },
+    {
+      "id": "M05",
+      "baseline_status": "PASS",
+      "mutant_contract_status": "FAIL_EXPECTED",
+      "restore_status": "PASS",
+      "scope": "conceptual fixture, not actual model"
+    },
+    {
+      "id": "M06",
+      "baseline_status": "PASS",
+      "mutant_contract_status": "FAIL_EXPECTED",
+      "restore_status": "PASS",
+      "scope": "conceptual fixture, not actual model"
+    },
+    {
+      "id": "M07",
+      "baseline_status": "PASS",
+      "mutant_contract_status": "FAIL_EXPECTED",
+      "restore_status": "PASS",
+      "scope": "conceptual fixture, not actual model"
+    },
+    {
+      "id": "M08",
+      "baseline_status": "PASS",
+      "mutant_contract_status": "FAIL_EXPECTED",
+      "restore_status": "PASS",
+      "scope": "conceptual fixture, not actual model"
+    },
+    {
+      "id": "M09",
+      "baseline_status": "PASS",
+      "mutant_contract_status": "FAIL_EXPECTED",
+      "restore_status": "PASS",
+      "scope": "conceptual fixture, not actual model"
+    },
+    {
+      "id": "M10",
+      "baseline_status": "PASS",
+      "mutant_contract_status": "FAIL_EXPECTED",
+      "restore_status": "PASS",
+      "scope": "conceptual fixture, not actual model"
+    },
+    {
+      "id": "M11",
+      "baseline_status": "PASS",
+      "mutant_contract_status": "FAIL_EXPECTED",
+      "restore_status": "PASS",
+      "scope": "conceptual fixture, not actual model"
+    },
+    {
+      "id": "M12",
+      "baseline_status": "PASS",
+      "mutant_contract_status": "FAIL_EXPECTED",
+      "restore_status": "PASS",
+      "scope": "P05 actual core and PIL, mock score"
+    }
+  ],
+  "private_evidence_sha256": "c186abd53d4f8f0d4822588d3323c9e99cf0938262050950ee298f87dbfac09e"
+}
