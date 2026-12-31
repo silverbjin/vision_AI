@@ -1,0 +1,43 @@
+{
+  "baseline": 72.19,
+  "target": 85,
+  "dimensions": {
+    "accuracy": {
+      "count": 144,
+      "mean": 4
+    },
+    "mechanism": {
+      "count": 72,
+      "mean": 3.361
+    },
+    "causality": {
+      "count": 144,
+      "mean": 3.785
+    },
+    "beginner": {
+      "count": 144,
+      "mean": 3.674
+    },
+    "visual": {
+      "count": 144,
+      "mean": 2.431
+    },
+    "lab": {
+      "count": 96,
+      "mean": 4
+    },
+    "debug": {
+      "count": 86,
+      "mean": 3.837
+    },
+    "repro": {
+      "count": 72,
+      "mean": 4
+    },
+    "assessment": {
+      "count": 48,
+      "mean": 4
+    }
+  },
+  "scope": "author scores; 5 reserved for independent validation"
+}
