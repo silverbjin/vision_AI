@@ -13,5 +13,5 @@
   ],
   "P07": "rehearsal/R02_P07_REHEARSAL_REPORT_KO.md",
   "P08": "audit/R02_P08_GATE_REGISTER.json",
-  "browser_ci": "GitHub workflow artifact R02_P03_BROWSER_EVIDENCE.json, pending"
+  "browser_ci": "qa/R02_P03_CI_BROWSER_EVIDENCE.json"
 }

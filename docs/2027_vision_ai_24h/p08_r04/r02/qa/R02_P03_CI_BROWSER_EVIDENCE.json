@@ -1,0 +1,25 @@
+{
+  "tested_sha": "3311468d44653d0f5e11c780f5d6e863a66f840e",
+  "run_id": 52893059085,
+  "job_id": 163749509827,
+  "run_conclusion": "success",
+  "browser": "Chromium 151.0.7922.34",
+  "r01_ui": "PASS 18/18",
+  "r02_ui": "PASS 24 baseline/mutation/restore, 23 direct, export/reset and Enter",
+  "remote_requests": 0,
+  "pageerrors": 0,
+  "scope": "Linux Chromium offline educational math; no full accessibility or manufacturer/Windows claim",
+  "artifact_id": 18299667817,
+  "artifact_zip_sha256": "7f411763c4f2d32b8216d67c2f53da3977b5fef7005e00c336d60387f648dfca",
+  "artifact_size": 1073,
+  "artifact_url": "https://github.com/silverbjin/vision_AI/actions/runs/52893059085/artifacts/18299667817",
+  "source": "GitHub Actions job success, decoded stdout and artifact metadata; raw artifact retained by Actions",
+  "first_attempt": {
+    "commit": "857b2f6824b1ef4747aa69956657c0499eb24bf3",
+    "run_id": 52892833561,
+    "job_id": 163748768325,
+    "status": "FAIL",
+    "reason": "UI JS string quoting"
+  },
+  "local_browser": "NOT_RUN"
+}

@@ -68,23 +68,23 @@
     },
     {
       "path": "audit/R02_P08_ACCEPTANCE_REPORT_KO.md",
-      "sha256": "d4e6d36456677b165f9d14e4e6599b18913a65db55f634b75ef09b8e0c79d0ba",
-      "git_blob_sha": "c5a47a5b1df9dd12ff54a89cb448fe207d4536f7",
-      "rights": "own educational candidate or inherited status metadata",
+      "sha256": "96ea43dd909c4894125fb73efcd7562cf9543fa4d16ed5506cb05c9639108454",
+      "git_blob_sha": "3d2ee04310d17262602039375dc149d88d50f00e",
+      "rights": "own education or verified CI metadata",
       "public_candidate": true
     },
     {
       "path": "audit/R02_P08_EVIDENCE_INDEX.json",
-      "sha256": "34e64f37e93e0622ce3452fe2dfb10867cfc5cf7df91509df97a337cf8346e72",
-      "git_blob_sha": "e9f2905f53a485f3ed826b2d635fe0fb7b793ea8",
-      "rights": "own educational candidate or inherited status metadata",
+      "sha256": "da763f1b8b91a64be21ac0223650731d15c122d9ca07f15afe792c6ea85eeb7a",
+      "git_blob_sha": "d16cbecfc14efadf3c9243c37de8f411ab657bc5",
+      "rights": "own education or verified CI metadata",
       "public_candidate": true
     },
     {
       "path": "audit/R02_P08_GATE_REGISTER.json",
-      "sha256": "5a6dded4015f59da0720150dd8f41ee575d4eac0d70ab240790c6eb8ed4a320f",
-      "git_blob_sha": "966c298f0d88c6df0bd4d0744ffc9d41cbbf7501",
-      "rights": "own educational candidate or inherited status metadata",
+      "sha256": "3453cc92f953b540b5a611de7869c3c2221287bf37299f45dd02bdb49f514a1f",
+      "git_blob_sha": "94e340d7ab4e4cf1b570f9ff4a82e198d6ead9a5",
+      "rights": "own education or verified CI metadata",
       "public_candidate": true
     },
     {
@@ -435,6 +435,13 @@
       "sha256": "0a80813a625e72439c6d43e733c5ddecf58711fabb82567e5abe64104d8cc324",
       "git_blob_sha": "03b6a1bf059cf63af024005f97e43badd85bc324",
       "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "qa/R02_P03_CI_BROWSER_EVIDENCE.json",
+      "sha256": "e79c2b3771935c0c18e54a553a27c4712be7dc5ce9c16372cdde38bf95dd5ada",
+      "git_blob_sha": "fb05fcf6940bc8da97c51e1a472b80aa08853bb2",
+      "rights": "own education or verified CI metadata",
       "public_candidate": true
     }
   ]
