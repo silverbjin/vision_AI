@@ -82,8 +82,8 @@
     },
     {
       "path": "audit/R02_P08_GATE_REGISTER.json",
-      "sha256": "e9ac67ad828372304ed3283fc7d8bf1876b5035be65b3a47c8cb689a6114849a",
-      "git_blob_sha": "b62056fe481b71738233a98974ebe73fb7a64371",
+      "sha256": "5a6dded4015f59da0720150dd8f41ee575d4eac0d70ab240790c6eb8ed4a320f",
+      "git_blob_sha": "966c298f0d88c6df0bd4d0744ffc9d41cbbf7501",
       "rights": "own educational candidate or inherited status metadata",
       "public_candidate": true
     },
@@ -152,8 +152,8 @@
     },
     {
       "path": "qa/test_examples.mjs",
-      "sha256": "991932e5115a0bf8d7dd7904bb0b1b6e06dc0a57c831c2e22d3279fa2838bf90",
-      "git_blob_sha": "e0638eecc6693c98208a02763b56a11078a1e190",
+      "sha256": "675982ffe64adc9353a6897ebafcc4b8282e06a94e6d126dea8b2b4742a62227",
+      "git_blob_sha": "c1bf044e029c4e8ddf30fc39e76b3eced68128e0",
       "rights": "own educational candidate or inherited status metadata",
       "public_candidate": true
     },
@@ -418,8 +418,8 @@
     },
     {
       "path": "student/simulations/Vision_AI_Interactive_Lab_KO_R02.html",
-      "sha256": "6aa12fc0f84652e72da69742aaea7b9b6d26bc0776f45cf6d98d34e2e8ff470f",
-      "git_blob_sha": "2b0339a829bbefb0f63c311c31661a555980a869",
+      "sha256": "e17a72eccac5db591e9ef60824f4cfb0467e24dd1cc88f38660fecb48fcc6b37",
+      "git_blob_sha": "7386ce336ebae8120bc03a64cc6b8ad72a48f0a4",
       "rights": "own educational candidate or inherited status metadata",
       "public_candidate": true
     },
@@ -427,6 +427,13 @@
       "path": "student/workbooks/R02_MUTATION_WORKBOOK_KO.md",
       "sha256": "b961771adcce66ef8395f404cd33a24170815b650769e8de3f4aaeef064d5eae",
       "git_blob_sha": "3638617b66331979cf7439aaf6c506ddbc3123a3",
+      "rights": "own educational candidate or inherited status metadata",
+      "public_candidate": true
+    },
+    {
+      "path": "qa/R02_P03_BROWSER_ATTEMPT01_KO.md",
+      "sha256": "0a80813a625e72439c6d43e733c5ddecf58711fabb82567e5abe64104d8cc324",
+      "git_blob_sha": "03b6a1bf059cf63af024005f97e43badd85bc324",
       "rights": "own educational candidate or inherited status metadata",
       "public_candidate": true
     }

@@ -59,7 +59,7 @@ const defs=[
 ['NMS','같은 클래스 중복 검출 제거','IoU>threshold이면 B 제거, 점수 동점 A 우선', {threshold:.5,shift:3}],
 ['검사 흐름','오류와 점수의 우선순위','decode→preprocess→score→policy; valid=0 ERROR', {score:.2,valid:1}],
 ['Domain shift','가상 점수 이동과 분리도','clip(base+shift±noise,0,1); 실제 추론 아님', {shift:0,noise:0}],
-['Logits·CE·SGD','두 logit의 확률·손실·기울기·갱신','z=w*x; p=sigmoid(z); CE=softplus(z)-y*z; g=(p-y)*x; w'=w-lr*g',{x:2,w:0,y:1,lr:.1}],
+['Logits·CE·SGD','두 logit의 확률·손실·기울기·갱신','z=w*x; p=sigmoid(z); CE=softplus(z)-y*z; g=(p-y)*x; w′=w-lr*g',{x:2,w:0,y:1,lr:.1}],
 ['부품 수량 규칙','각 클래스 후보 1개, 점수 필터 후 수량 대조','count=[bolt>=threshold,nut>=threshold]; required=[1,1]',{bolt:.9,nut:.3,threshold:.5}],
 ['직렬 지연 모델','캡처부터 표시까지 가상 지연 합','T=sum(stages); FPS=1000/T; valid=0 ERROR',{capture:20,pre:10,infer:40,post:10,display:20,valid:1}],
 ['클래스 매핑 계약','같은 target index, 다른 class map','target=1, map=[OK,NG]; swap은 계약 위반',{target:1,map_swap:0}],

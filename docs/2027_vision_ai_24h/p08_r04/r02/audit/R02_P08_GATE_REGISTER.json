@@ -90,7 +90,7 @@
     "P02_concept_math": "PASS",
     "P03_model": "PASS",
     "P03_local_browser": "NOT_RUN",
-    "P03_CI_browser": "NOT_RUN_PENDING_CI",
+    "P03_CI_browser": "NOT_RUN_PENDING_RETEST",
     "P04_candidate": "PASS",
     "P05_candidate": "PASS",
     "P06_author_QA": "PASS",
@@ -101,7 +101,8 @@
     "P07_time_plan": "PASS",
     "P07_teacher_learner_rehearsal": "NOT_RUN",
     "P08_conditional_candidate": "PASS",
-    "final_distribution": "HOLD"
+    "final_distribution": "HOLD",
+    "P03_CI_browser_attempt01": "FAIL"
   },
   "acceptance": "HOLD"
 }
